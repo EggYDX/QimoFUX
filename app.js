@@ -39,6 +39,7 @@
     selectedTypes: new Set(),
     countMode: 'all', // '10'|'20'|'30'|'50'|'all'|'custom'
     customCount: 20,
+    practiceMode: 'quiz', // 'quiz' | 'study'
     orderMode: 'seq', // 'seq' | 'random'
     favorites: new Set(),
     session: null,
@@ -84,12 +85,15 @@
     availableCountHint: $('available-count-hint'),
     countPresets: $('count-presets'),
     customCountInput: $('custom-count-input'),
+    setupModeSegmented: $('setup-mode-segmented'),
+    orderSegmented: $('order-segmented'),
     startSummary: $('start-summary'),
     startQuizBtn: $('start-quiz-btn'),
 
     exitPracticeBtn: $('exit-practice-btn'),
     qCounter: $('q-counter'),
     progressFill: $('progress-fill'),
+    practiceModeSwitch: $('practice-mode-switch'),
     saveProgressBtn: $('save-progress-btn'),
     sheetToggleBtn: $('sheet-toggle-btn'),
     finishQuizBtn: $('finish-quiz-btn'),
@@ -110,14 +114,17 @@
 
     answerSheet: $('answer-sheet'),
     sheetCloseBtn: $('sheet-close-btn'),
+    sheetLegend: $('sheet-legend'),
     sheetGrid: $('sheet-grid'),
     sheetBackdrop: $('sheet-backdrop'),
 
     favTotalLabel: $('fav-total-label'),
     favSubjectFilter: $('fav-subject-filter'),
+    studyFavsBtn: $('study-favs-btn'),
     practiceFavsBtn: $('practice-favs-btn'),
     favList: $('fav-list'),
 
+    summaryHeading: $('summary-heading'),
     summaryStats: $('summary-stats'),
     retryReviewBtn: $('retry-review-btn'),
     summarySheetBtn: $('summary-sheet-btn'),
@@ -396,8 +403,12 @@
       const r = sess.records && sess.records[id];
       return r && r.status && r.status !== 'pending';
     }).length;
-    els.resumeTitle.textContent = sess.title || '练习进度';
-    els.resumeMeta.textContent = `已作答 ${answeredCount} / ${validIds.length} 题 · 上次保存 ${formatTime(sess.updatedAt)}`;
+    const isStudy = sess.mode === 'study';
+    const tagEl = els.resumeBanner.querySelector('.resume-tag');
+    if (tagEl) tagEl.textContent = isStudy ? '未完成背题进度' : '未完成练习进度';
+    els.resumeContinueBtn.textContent = isStudy ? '继续背题' : '继续作答';
+    els.resumeTitle.textContent = sess.title || (isStudy ? '背题进度' : '练习进度');
+    els.resumeMeta.textContent = `${isStudy ? '已标记' : '已作答'} ${answeredCount} / ${validIds.length} 题 · 上次保存 ${formatTime(sess.updatedAt)}`;
     els.resumeBanner.classList.remove('hidden');
   }
 
@@ -603,6 +614,7 @@
       .map((s) => s.name);
     const subjSummary = subjNames.length > 2 ? `${subjNames.slice(0, 2).join('、')} 等 ${subjNames.length} 科` : subjNames.join('、');
     els.startSummary.textContent = `${subjSummary} · 共 ${targetCount} 题`;
+    els.startQuizBtn.textContent = state.practiceMode === 'study' ? '开始背题' : '开始练习';
     els.startQuizBtn.disabled = maxCount === 0;
   }
 
@@ -628,16 +640,17 @@
       .map((s) => s.name);
     const title = subjNames.length > 2 ? `${subjNames[0]} 等 ${subjNames.length} 科混合` : subjNames.join(' + ');
 
-    startSession(picked.map((q) => q.id), title);
+    startSession(picked.map((q) => q.id), title, state.practiceMode);
   }
 
-  function startSession(questionIds, title) {
+  function startSession(questionIds, title, mode = 'quiz') {
     const records = {};
     questionIds.forEach((id) => {
       records[id] = { status: 'pending', selected: null, textAnswer: null, revealed: false, wrongOnce: false };
     });
     state.session = {
       title,
+      mode,
       questionIds,
       currentIndex: 0,
       records,
@@ -647,6 +660,10 @@
     closeSheetDrawer();
     switchView('practice');
     renderPractice();
+  }
+
+  function isStudyMode() {
+    return Boolean(state.session && state.session.mode === 'study');
   }
 
   // ---------- Practice View ----------
@@ -677,11 +694,24 @@
       return;
     }
     const rec = currentRecord();
+    const study = isStudyMode();
     const total = sess.questionIds.length;
     const idx = sess.currentIndex;
 
     els.qCounter.textContent = `${idx + 1} / ${total}`;
     els.progressFill.style.width = `${((idx + 1) / total) * 100}%`;
+
+    if (els.practiceModeSwitch) {
+      els.practiceModeSwitch.querySelectorAll('.seg-btn').forEach((b) => {
+        b.classList.toggle('active', b.dataset.mode === (study ? 'study' : 'quiz'));
+      });
+    }
+
+    if (els.sheetLegend) {
+      els.sheetLegend.innerHTML = study
+        ? '<span><i class="dot dot-correct"></i>已记住</span><span><i class="dot dot-fuzzy"></i>模糊</span><span><i class="dot dot-pending"></i>未标记</span>'
+        : '<span><i class="dot dot-correct"></i>正确</span><span><i class="dot dot-wrong"></i>有误</span><span><i class="dot dot-fuzzy"></i>模糊</span><span><i class="dot dot-skipped"></i>跳过</span><span><i class="dot dot-pending"></i>未答</span>';
+    }
 
     // Re-trigger subtle swap animation
     els.questionCard.style.animation = 'none';
@@ -708,6 +738,10 @@
       els.qOptions.classList.remove('hidden');
       els.qSubjective.classList.add('hidden');
       renderObjectiveOptions(q, rec);
+    } else if (study) {
+      els.qOptions.classList.add('hidden');
+      els.qSubjective.classList.add('hidden');
+      showSubjectiveAnswer(q);
     } else {
       els.qOptions.classList.add('hidden');
       els.qSubjective.classList.remove('hidden');
@@ -721,6 +755,7 @@
 
   function renderObjectiveOptions(q, rec) {
     els.qOptions.innerHTML = '';
+    const study = isStudyMode();
     const isMulti = q.type === 'multiple';
     const selectedSet = new Set(
       Array.isArray(rec.selected) ? rec.selected : rec.selected ? [rec.selected] : []
@@ -731,7 +766,13 @@
       btn.type = 'button';
       btn.className = 'opt-btn';
 
-      if (isMulti) {
+      if (study) {
+        btn.classList.add('study-opt');
+        btn.disabled = true;
+        if (q.answer.includes(opt.key)) {
+          btn.classList.add('correct');
+        }
+      } else if (isMulti) {
         if (selectedSet.has(opt.key)) btn.classList.add('selected');
         if (rec.revealed || rec.status === 'correct') {
           if (q.answer.includes(opt.key) && (rec.revealed || selectedSet.has(opt.key))) {
@@ -756,11 +797,15 @@
         <span class="opt-text">${escapeHtml(opt.text)}</span>
       `;
 
-      btn.addEventListener('click', () => handleOptionClick(q, rec, opt.key, btn));
+      if (!study) {
+        btn.addEventListener('click', () => handleOptionClick(q, rec, opt.key, btn));
+      }
       els.qOptions.appendChild(btn);
     });
 
-    if (rec.revealed || (rec.selected && ((!isMulti && rec.selected === q.answer) || (isMulti && rec.status === 'correct')))) {
+    if (study) {
+      showObjectiveFeedback(q, true, true);
+    } else if (rec.revealed || (rec.selected && ((!isMulti && rec.selected === q.answer) || (isMulti && rec.status === 'correct')))) {
       const isRight = isMulti
         ? Array.from(selectedSet).sort().join('') === q.answer.split('').sort().join('')
         : rec.selected === q.answer;
@@ -930,6 +975,39 @@
   function renderPracticeActions(q, rec) {
     els.qActionsRight.innerHTML = '';
     const isLast = state.session.currentIndex === state.session.questionIds.length - 1;
+
+    if (isStudyMode()) {
+      const fuzzyBtn = document.createElement('button');
+      fuzzyBtn.type = 'button';
+      fuzzyBtn.className = 'btn btn-amber';
+      fuzzyBtn.textContent = '模糊';
+      fuzzyBtn.addEventListener('click', () => {
+        rec.status = 'fuzzy';
+        saveSession(true);
+        goNextQuestion();
+      });
+
+      const knownBtn = document.createElement('button');
+      knownBtn.type = 'button';
+      knownBtn.className = 'btn btn-emerald';
+      knownBtn.textContent = '已记住';
+      knownBtn.addEventListener('click', () => {
+        rec.status = 'correct';
+        saveSession(true);
+        goNextQuestion();
+      });
+
+      const nextBtn = document.createElement('button');
+      nextBtn.type = 'button';
+      nextBtn.className = 'btn btn-secondary';
+      nextBtn.textContent = isLast ? '结算' : '下一题';
+      nextBtn.addEventListener('click', goNextQuestion);
+
+      els.qActionsRight.appendChild(fuzzyBtn);
+      els.qActionsRight.appendChild(knownBtn);
+      els.qActionsRight.appendChild(nextBtn);
+      return;
+    }
 
     if (isObjective(q)) {
       if (q.type === 'multiple' && !rec.revealed) {
@@ -1113,21 +1191,38 @@
     });
 
     const total = sess.questionIds.length;
-    const attempted = correct + wrong + fuzzy;
-    const acc = attempted > 0 ? Math.round((correct / attempted) * 100) : 0;
+    const study = sess.mode === 'study';
+    if (els.summaryHeading) {
+      els.summaryHeading.textContent = study ? '背题完成' : '练习完成';
+    }
 
-    els.summaryStats.innerHTML = `
-      <div class="stat-box"><div class="stat-val">${total}</div><div class="stat-lbl">总题数</div></div>
-      <div class="stat-box"><div class="stat-val" style="color:var(--emerald)">${correct}</div><div class="stat-lbl">答对</div></div>
-      <div class="stat-box"><div class="stat-val" style="color:var(--rose)">${wrong}</div><div class="stat-lbl">有误</div></div>
-      <div class="stat-box"><div class="stat-val" style="color:var(--amber)">${fuzzy}</div><div class="stat-lbl">模糊</div></div>
-      <div class="stat-box"><div class="stat-val">${skipped + pending}</div><div class="stat-lbl">跳过/未答</div></div>
-      <div class="stat-box"><div class="stat-val" style="color:var(--primary)">${acc}%</div><div class="stat-lbl">正确率</div></div>
-    `;
+    if (study) {
+      const marked = correct + fuzzy;
+      const rate = marked > 0 ? Math.round((correct / marked) * 100) : 0;
+      els.summaryStats.innerHTML = `
+        <div class="stat-box"><div class="stat-val">${total}</div><div class="stat-lbl">总题数</div></div>
+        <div class="stat-box"><div class="stat-val" style="color:var(--emerald)">${correct}</div><div class="stat-lbl">已记住</div></div>
+        <div class="stat-box"><div class="stat-val" style="color:var(--amber)">${fuzzy}</div><div class="stat-lbl">模糊</div></div>
+        <div class="stat-box"><div class="stat-val">${skipped + pending + wrong}</div><div class="stat-lbl">未标记</div></div>
+        <div class="stat-box"><div class="stat-val" style="color:var(--primary)">${rate}%</div><div class="stat-lbl">掌握率</div></div>
+      `;
+    } else {
+      const attempted = correct + wrong + fuzzy;
+      const acc = attempted > 0 ? Math.round((correct / attempted) * 100) : 0;
+      els.summaryStats.innerHTML = `
+        <div class="stat-box"><div class="stat-val">${total}</div><div class="stat-lbl">总题数</div></div>
+        <div class="stat-box"><div class="stat-val" style="color:var(--emerald)">${correct}</div><div class="stat-lbl">答对</div></div>
+        <div class="stat-box"><div class="stat-val" style="color:var(--rose)">${wrong}</div><div class="stat-lbl">有误</div></div>
+        <div class="stat-box"><div class="stat-val" style="color:var(--amber)">${fuzzy}</div><div class="stat-lbl">模糊</div></div>
+        <div class="stat-box"><div class="stat-val">${skipped + pending}</div><div class="stat-lbl">跳过/未答</div></div>
+        <div class="stat-box"><div class="stat-val" style="color:var(--primary)">${acc}%</div><div class="stat-lbl">正确率</div></div>
+      `;
+    }
 
+    els.retryReviewBtn.textContent = study ? '巩固模糊题' : '巩固错题与模糊题';
     els.retryReviewBtn.classList.toggle('hidden', reviewIds.length === 0);
     els.retryReviewBtn.onclick = () => {
-      startSession(reviewIds, `${sess.title} · 巩固练习`);
+      startSession(reviewIds, `${sess.title} · 巩固`, sess.mode || 'quiz');
     };
 
     switchView('summary');
@@ -1154,10 +1249,16 @@
       return q && q.subjectId === curFilter;
     });
 
+    els.studyFavsBtn.disabled = filteredIds.length === 0;
+    els.studyFavsBtn.onclick = () => {
+      if (!filteredIds.length) return;
+      startSession(filteredIds, '收藏夹背题', 'study');
+    };
+
     els.practiceFavsBtn.disabled = filteredIds.length === 0;
     els.practiceFavsBtn.onclick = () => {
       if (!filteredIds.length) return;
-      startSession(filteredIds, '收藏夹巩固');
+      startSession(filteredIds, '收藏夹巩固', 'quiz');
     };
 
     els.favList.innerHTML = '';
@@ -1438,12 +1539,38 @@
       renderStep2();
     });
 
-    document.querySelectorAll('.seg-btn').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        state.orderMode = btn.dataset.order;
-        document.querySelectorAll('.seg-btn').forEach((b) => b.classList.toggle('active', b === btn));
+    if (els.setupModeSegmented) {
+      els.setupModeSegmented.querySelectorAll('.seg-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.practiceMode = btn.dataset.mode;
+          els.setupModeSegmented.querySelectorAll('.seg-btn').forEach((b) => b.classList.toggle('active', b === btn));
+          renderStep2();
+        });
       });
-    });
+    }
+
+    if (els.orderSegmented) {
+      els.orderSegmented.querySelectorAll('.seg-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.orderMode = btn.dataset.order;
+          els.orderSegmented.querySelectorAll('.seg-btn').forEach((b) => b.classList.toggle('active', b === btn));
+        });
+      });
+    }
+
+    if (els.practiceModeSwitch) {
+      els.practiceModeSwitch.querySelectorAll('.seg-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          if (!state.session) return;
+          const nextMode = btn.dataset.mode;
+          if (state.session.mode === nextMode) return;
+          state.session.mode = nextMode;
+          saveSession(true);
+          renderPractice();
+          showToast(nextMode === 'study' ? '已切换为背题模式' : '已切换为刷题模式', 'default', 1200);
+        });
+      });
+    }
 
     els.startQuizBtn.addEventListener('click', startQuizFromSetup);
 
@@ -1487,6 +1614,9 @@
       } else if (e.key === 'ArrowLeft') {
         e.preventDefault();
         goPrevQuestion();
+      } else if (e.key === 'ArrowRight' && isStudyMode()) {
+        e.preventDefault();
+        goNextQuestion();
       }
     });
   }

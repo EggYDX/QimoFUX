@@ -694,7 +694,13 @@ button:focus:not(:focus-visible) {
   font-size: 13px;
   font-weight: 500;
   color: var(--text-muted);
+  white-space: nowrap;
   transition: all 0.18s var(--ease);
+}
+
+.segmented-sm .seg-btn {
+  padding: 4px 10px;
+  font-size: 12.5px;
 }
 
 .preset-btn.active, .seg-btn.active {
@@ -741,14 +747,16 @@ button:focus:not(:focus-visible) {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 10px;
+  gap: 8px 10px;
   margin-bottom: 10px;
+  flex-wrap: wrap;
 }
 
 .practice-left, .practice-right {
   display: flex;
   align-items: center;
   gap: 8px;
+  flex-wrap: wrap;
 }
 
 .progress-text {
@@ -958,6 +966,10 @@ button:focus:not(:focus-visible) {
 .opt-btn.wrong .opt-key {
   background: var(--rose);
   color: #fff;
+}
+
+.opt-btn.study-opt {
+  cursor: default;
 }
 
 @keyframes shakeX {

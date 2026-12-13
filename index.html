@@ -136,8 +136,16 @@
               </div>
 
               <div class="control-group">
+                <div class="control-label">模式</div>
+                <div id="setup-mode-segmented" class="segmented" role="group" aria-label="练习模式">
+                  <button type="button" class="seg-btn active" data-mode="quiz">刷题</button>
+                  <button type="button" class="seg-btn" data-mode="study">背题</button>
+                </div>
+              </div>
+
+              <div class="control-group">
                 <div class="control-label">出题顺序</div>
-                <div class="segmented" role="group" aria-label="出题顺序">
+                <div id="order-segmented" class="segmented" role="group" aria-label="出题顺序">
                   <button type="button" class="seg-btn active" data-order="seq">顺序</button>
                   <button type="button" class="seg-btn" data-order="random">随机</button>
                 </div>
@@ -168,6 +176,10 @@
           </div>
 
           <div class="practice-right">
+            <div id="practice-mode-switch" class="segmented segmented-sm" role="group" aria-label="切换模式">
+              <button type="button" class="seg-btn active" data-mode="quiz">刷题</button>
+              <button type="button" class="seg-btn" data-mode="study">背题</button>
+            </div>
             <button type="button" id="save-progress-btn" class="btn btn-secondary btn-sm">保存进度</button>
             <button type="button" id="sheet-toggle-btn" class="btn btn-secondary btn-sm">
               答题卡
@@ -232,7 +244,7 @@
                 </svg>
               </button>
             </div>
-            <div class="sheet-legend">
+            <div id="sheet-legend" class="sheet-legend">
               <span><i class="dot dot-correct"></i>正确</span>
               <span><i class="dot dot-wrong"></i>有误</span>
               <span><i class="dot dot-fuzzy"></i>模糊</span>
@@ -257,6 +269,7 @@
               <select id="fav-subject-filter" class="select-sm" aria-label="按学科筛选收藏">
                 <option value="all">全部学科</option>
               </select>
+              <button type="button" id="study-favs-btn" class="btn btn-secondary btn-sm">背收藏题</button>
               <button type="button" id="practice-favs-btn" class="btn btn-primary btn-sm">刷收藏题</button>
             </div>
           </div>
@@ -267,7 +280,7 @@
       <!-- Summary View -->
       <section id="summary-view" class="view">
         <div class="panel summary-panel">
-          <h2>练习完成</h2>
+          <h2 id="summary-heading">练习完成</h2>
           <div id="summary-stats" class="summary-stats"></div>
           <div class="summary-actions">
             <button type="button" id="retry-review-btn" class="btn btn-primary hidden">巩固错题与模糊题</button>
