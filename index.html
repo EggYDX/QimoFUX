@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>期末刷题</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- Top Header -->
+    <header class="topbar">
+      <div class="topbar-inner">
+        <button type="button" id="brand-btn" class="brand" aria-label="返回首页">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>
+              <path d="m9 10 2 2 4-4"/>
+            </svg>
+          </span>
+          <span class="brand-title">期末题库</span>
+        </button>
+
+        <nav class="topbar-actions" aria-label="主导航">
+          <button type="button" id="nav-setup-btn" class="nav-pill active">练习</button>
+          <button type="button" id="nav-fav-btn" class="nav-pill">
+            收藏夹
+            <span id="fav-badge" class="badge hidden">0</span>
+          </button>
+          <button type="button" id="backup-btn" class="icon-btn" title="备份与导入" aria-label="备份与导入">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <polyline points="7 10 12 15 17 10"/>
+              <line x1="12" y1="15" x2="12" y2="3"/>
+            </svg>
+          </button>
+          <button type="button" id="theme-btn" class="icon-btn" title="切换主题" aria-label="切换主题">
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+            </svg>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="main-wrap">
+      <!-- Setup / Home View -->
+      <section id="setup-view" class="view active">
+        <!-- Resume Card -->
+        <div id="resume-banner" class="resume-card hidden">
+          <div class="resume-info">
+            <div class="resume-tag">未完成进度</div>
+            <div id="resume-title" class="resume-title"></div>
+            <div id="resume-meta" class="resume-meta"></div>
+          </div>
+          <div class="resume-actions">
+            <button type="button" id="resume-continue-btn" class="btn btn-primary">继续作答</button>
+            <button type="button" id="resume-discard-btn" class="btn btn-ghost">清除</button>
+          </div>
+        </div>
+
+        <!-- Local file:// Fallback Notice -->
+        <div id="file-protocol-notice" class="notice-card hidden">
+          <div class="notice-body">
+            <strong>本地离线加载</strong>
+            <span>当前以本地文件方式打开，请选择项目内的 <code>data</code> 文件夹或上传题库 <code>.json</code> 文件加载题目。</span>
+          </div>
+          <div class="notice-actions">
+            <label class="btn btn-primary btn-sm">
+              选择 data 文件夹
+              <input type="file" id="dir-fallback-input" webkitdirectory multiple hidden />
+            </label>
+            <label class="btn btn-secondary btn-sm">
+              导入 JSON
+              <input type="file" id="json-fallback-input" accept=".json" multiple hidden />
+            </label>
+          </div>
+        </div>
+
+        <!-- Step 1: Select Subject(s) -->
+        <div class="panel">
+          <div class="panel-head">
+            <div class="step-label">
+              <span class="step-num">1</span>
+              <h2>选择学科</h2>
+            </div>
+            <div class="panel-head-actions">
+              <button type="button" id="select-all-subjects-btn" class="text-btn">全选</button>
+              <button type="button" id="clear-subjects-btn" class="text-btn">清空</button>
+            </div>
+          </div>
+          <div id="subject-grid" class="subject-grid"></div>
+        </div>
+
+        <!-- Step 2: Select Types & Count (revealed when >=1 subject selected) -->
+        <div id="step2-panel" class="panel step2-panel disabled">
+          <div class="panel-head">
+            <div class="step-label">
+              <span class="step-num">2</span>
+              <h2>题型与题量</h2>
+            </div>
+            <div class="panel-head-actions">
+              <button type="button" id="select-all-types-btn" class="text-btn">全选题型</button>
+            </div>
+          </div>
+
+          <div id="step2-placeholder" class="empty-hint">请先选择至少一个学科</div>
+
+          <div id="step2-controls" class="step2-controls hidden">
+            <div class="control-group">
+              <div class="control-label">题目类型</div>
+              <div id="type-chips" class="chip-grid"></div>
+            </div>
+
+            <div class="control-row">
+              <div class="control-group flex-1">
+                <div class="control-label">
+                  题量
+                  <span id="available-count-hint" class="muted-inline"></span>
+                </div>
+                <div class="count-row">
+                  <div id="count-presets" class="preset-group">
+                    <button type="button" class="preset-btn" data-count="10">10</button>
+                    <button type="button" class="preset-btn" data-count="20">20</button>
+                    <button type="button" class="preset-btn" data-count="30">30</button>
+                    <button type="button" class="preset-btn" data-count="50">50</button>
+                    <button type="button" class="preset-btn active" data-count="all">全部</button>
+                  </div>
+                  <input type="number" id="custom-count-input" class="num-input" min="1" placeholder="自定义" aria-label="自定义题量" />
+                </div>
+              </div>
+
+              <div class="control-group">
+                <div class="control-label">出题顺序</div>
+                <div class="segmented" role="group" aria-label="出题顺序">
+                  <button type="button" class="seg-btn active" data-order="seq">顺序</button>
+                  <button type="button" class="seg-btn" data-order="random">随机</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="start-bar">
+              <div id="start-summary" class="start-summary"></div>
+              <button type="button" id="start-quiz-btn" class="btn btn-primary btn-lg">开始练习</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Practice View -->
+      <section id="practice-view" class="view">
+        <div class="practice-top">
+          <div class="practice-left">
+            <button type="button" id="exit-practice-btn" class="btn btn-ghost btn-sm">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m15 18-6-6 6-6"/>
+              </svg>
+              返回
+            </button>
+            <div class="progress-text">
+              <span id="q-counter">1 / 10</span>
+            </div>
+          </div>
+
+          <div class="practice-right">
+            <button type="button" id="save-progress-btn" class="btn btn-secondary btn-sm">保存进度</button>
+            <button type="button" id="sheet-toggle-btn" class="btn btn-secondary btn-sm">
+              答题卡
+            </button>
+            <button type="button" id="finish-quiz-btn" class="btn btn-ghost btn-sm">结算</button>
+          </div>
+        </div>
+
+        <div class="progress-track" aria-hidden="true">
+          <div id="progress-fill" class="progress-fill"></div>
+        </div>
+
+        <div class="practice-layout">
+          <!-- Question Card Column -->
+          <div class="question-col">
+            <article id="question-card" class="q-card">
+              <div class="q-meta-row">
+                <div class="q-tags">
+                  <span id="q-subject-tag" class="q-tag tag-subject"></span>
+                  <span id="q-chapter-tag" class="q-tag tag-chapter hidden"></span>
+                  <span id="q-type-tag" class="q-tag tag-type"></span>
+                </div>
+                <button type="button" id="q-fav-btn" class="fav-btn" aria-label="收藏题目" title="收藏题目 (F)">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+                  </svg>
+                  <span class="fav-label">收藏</span>
+                </button>
+              </div>
+
+              <div id="q-stem" class="q-stem"></div>
+
+              <!-- Objective Options -->
+              <div id="q-options" class="q-options hidden"></div>
+
+              <!-- Subjective Inputs -->
+              <div id="q-subjective" class="q-subjective hidden">
+                <div id="fill-inputs" class="fill-inputs hidden"></div>
+                <textarea id="subj-textarea" class="subj-textarea hidden" rows="4" placeholder="在此处填写你的作答..."></textarea>
+              </div>
+
+              <!-- Inline Feedback / Answer Reveal -->
+              <div id="q-feedback" class="q-feedback hidden"></div>
+
+              <!-- Action Bar -->
+              <div class="q-actions">
+                <div class="q-actions-left">
+                  <button type="button" id="prev-q-btn" class="btn btn-secondary">上一题</button>
+                </div>
+                <div id="q-actions-right" class="q-actions-right"></div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Desktop Persistent / Mobile Drawer Answer Sheet -->
+          <aside id="answer-sheet" class="sheet-panel" aria-label="答题卡">
+            <div class="sheet-header">
+              <h3>答题卡</h3>
+              <button type="button" id="sheet-close-btn" class="icon-btn sheet-close" aria-label="关闭答题卡">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 6 6 18M6 6l12 12"/>
+                </svg>
+              </button>
+            </div>
+            <div class="sheet-legend">
+              <span><i class="dot dot-correct"></i>正确</span>
+              <span><i class="dot dot-wrong"></i>有误</span>
+              <span><i class="dot dot-fuzzy"></i>模糊</span>
+              <span><i class="dot dot-skipped"></i>跳过</span>
+              <span><i class="dot dot-pending"></i>未答</span>
+            </div>
+            <div id="sheet-grid" class="sheet-grid"></div>
+          </aside>
+        </div>
+        <div id="sheet-backdrop" class="sheet-backdrop hidden"></div>
+      </section>
+
+      <!-- Favorites View -->
+      <section id="favorites-view" class="view">
+        <div class="panel">
+          <div class="panel-head">
+            <div class="step-label">
+              <h2>收藏夹</h2>
+              <span id="fav-total-label" class="muted-inline"></span>
+            </div>
+            <div class="panel-head-actions">
+              <select id="fav-subject-filter" class="select-sm" aria-label="按学科筛选收藏">
+                <option value="all">全部学科</option>
+              </select>
+              <button type="button" id="practice-favs-btn" class="btn btn-primary btn-sm">刷收藏题</button>
+            </div>
+          </div>
+          <div id="fav-list" class="fav-list"></div>
+        </div>
+      </section>
+
+      <!-- Summary View -->
+      <section id="summary-view" class="view">
+        <div class="panel summary-panel">
+          <h2>练习完成</h2>
+          <div id="summary-stats" class="summary-stats"></div>
+          <div class="summary-actions">
+            <button type="button" id="retry-review-btn" class="btn btn-primary hidden">巩固错题与模糊题</button>
+            <button type="button" id="summary-sheet-btn" class="btn btn-secondary">回看题目</button>
+            <button type="button" id="summary-home-btn" class="btn btn-ghost">返回首页</button>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Toast Stack -->
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <!-- Modal -->
+  <div id="modal-overlay" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="modal-title"></h3>
+        <button type="button" id="modal-close-btn" class="icon-btn" aria-label="关闭弹窗">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 6 6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+      <div id="modal-footer" class="modal-footer"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

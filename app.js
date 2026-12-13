@@ -1,0 +1,1489 @@
+(() => {
+  'use strict';
+
+  const STORAGE_KEYS = {
+    THEME: 'qbank_theme_v1',
+    FAVS: 'qbank_favorites_v1',
+    SESSION: 'qbank_session_v1',
+    CUSTOM_SUBJECTS: 'qbank_custom_subjects_v1',
+  };
+
+  const TYPE_ORDER = [
+    'single',
+    'multiple',
+    'judge',
+    'fill',
+    'term',
+    'short',
+    'essay',
+    'comprehensive',
+  ];
+
+  const TYPE_LABELS = {
+    single: '单选题',
+    multiple: '多选题',
+    judge: '判断题',
+    fill: '填空题',
+    term: '名词解释',
+    short: '简答题',
+    essay: '论述题',
+    comprehensive: '综合题',
+  };
+
+  const state = {
+    subjects: [], // { id, name, subtitle, chapters, questions, accent }
+    questionMap: new Map(),
+    selectedSubjectIds: new Set(),
+    selectedChapters: new Map(), // subjectId -> Set<chapter>
+    expandedChapters: new Set(),
+    selectedTypes: new Set(),
+    countMode: 'all', // '10'|'20'|'30'|'50'|'all'|'custom'
+    customCount: 20,
+    orderMode: 'seq', // 'seq' | 'random'
+    favorites: new Set(),
+    session: null,
+    autoAdvanceTimer: null,
+    view: 'setup',
+  };
+
+  // DOM helpers
+  const $ = (id) => document.getElementById(id);
+
+  const els = {
+    brandBtn: $('brand-btn'),
+    navSetupBtn: $('nav-setup-btn'),
+    navFavBtn: $('nav-fav-btn'),
+    favBadge: $('fav-badge'),
+    backupBtn: $('backup-btn'),
+    themeBtn: $('theme-btn'),
+
+    setupView: $('setup-view'),
+    practiceView: $('practice-view'),
+    favoritesView: $('favorites-view'),
+    summaryView: $('summary-view'),
+
+    resumeBanner: $('resume-banner'),
+    resumeTitle: $('resume-title'),
+    resumeMeta: $('resume-meta'),
+    resumeContinueBtn: $('resume-continue-btn'),
+    resumeDiscardBtn: $('resume-discard-btn'),
+
+    fileProtocolNotice: $('file-protocol-notice'),
+    dirFallbackInput: $('dir-fallback-input'),
+    jsonFallbackInput: $('json-fallback-input'),
+
+    subjectGrid: $('subject-grid'),
+    selectAllSubjectsBtn: $('select-all-subjects-btn'),
+    clearSubjectsBtn: $('clear-subjects-btn'),
+
+    step2Panel: $('step2-panel'),
+    step2Placeholder: $('step2-placeholder'),
+    step2Controls: $('step2-controls'),
+    selectAllTypesBtn: $('select-all-types-btn'),
+    typeChips: $('type-chips'),
+    availableCountHint: $('available-count-hint'),
+    countPresets: $('count-presets'),
+    customCountInput: $('custom-count-input'),
+    startSummary: $('start-summary'),
+    startQuizBtn: $('start-quiz-btn'),
+
+    exitPracticeBtn: $('exit-practice-btn'),
+    qCounter: $('q-counter'),
+    progressFill: $('progress-fill'),
+    saveProgressBtn: $('save-progress-btn'),
+    sheetToggleBtn: $('sheet-toggle-btn'),
+    finishQuizBtn: $('finish-quiz-btn'),
+
+    questionCard: $('question-card'),
+    qSubjectTag: $('q-subject-tag'),
+    qChapterTag: $('q-chapter-tag'),
+    qTypeTag: $('q-type-tag'),
+    qFavBtn: $('q-fav-btn'),
+    qStem: $('q-stem'),
+    qOptions: $('q-options'),
+    qSubjective: $('q-subjective'),
+    fillInputs: $('fill-inputs'),
+    subjTextarea: $('subj-textarea'),
+    qFeedback: $('q-feedback'),
+    prevQBtn: $('prev-q-btn'),
+    qActionsRight: $('q-actions-right'),
+
+    answerSheet: $('answer-sheet'),
+    sheetCloseBtn: $('sheet-close-btn'),
+    sheetGrid: $('sheet-grid'),
+    sheetBackdrop: $('sheet-backdrop'),
+
+    favTotalLabel: $('fav-total-label'),
+    favSubjectFilter: $('fav-subject-filter'),
+    practiceFavsBtn: $('practice-favs-btn'),
+    favList: $('fav-list'),
+
+    summaryStats: $('summary-stats'),
+    retryReviewBtn: $('retry-review-btn'),
+    summarySheetBtn: $('summary-sheet-btn'),
+    summaryHomeBtn: $('summary-home-btn'),
+
+    toastContainer: $('toast-container'),
+    modalOverlay: $('modal-overlay'),
+    modalTitle: $('modal-title'),
+    modalBody: $('modal-body'),
+    modalFooter: $('modal-footer'),
+    modalCloseBtn: $('modal-close-btn'),
+  };
+
+  // ---------- Utilities ----------
+  function showToast(msg, type = 'default', duration = 1800) {
+    const t = document.createElement('div');
+    t.className = `toast ${type !== 'default' ? 'toast-' + type : ''}`;
+    t.textContent = msg;
+    els.toastContainer.appendChild(t);
+    setTimeout(() => {
+      t.style.opacity = '0';
+      t.style.transform = 'translateY(-6px)';
+      t.style.transition = 'all 0.2s ease';
+      setTimeout(() => t.remove(), 220);
+    }, duration);
+  }
+
+  function openModal({ title, bodyHtml, bodyEl, buttons = [] }) {
+    els.modalTitle.textContent = title;
+    els.modalBody.innerHTML = '';
+    if (bodyEl) {
+      els.modalBody.appendChild(bodyEl);
+    } else if (bodyHtml) {
+      els.modalBody.innerHTML = bodyHtml;
+    }
+    els.modalFooter.innerHTML = '';
+    buttons.forEach((b) => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = `btn ${b.cls || 'btn-secondary'}`;
+      btn.textContent = b.text;
+      btn.addEventListener('click', () => {
+        if (b.onClick) b.onClick();
+        if (b.close !== false) closeModal();
+      });
+      els.modalFooter.appendChild(btn);
+    });
+    els.modalOverlay.classList.remove('hidden');
+  }
+
+  function closeModal() {
+    els.modalOverlay.classList.add('hidden');
+  }
+
+  function clearAutoAdvance() {
+    if (state.autoAdvanceTimer) {
+      clearTimeout(state.autoAdvanceTimer);
+      state.autoAdvanceTimer = null;
+    }
+  }
+
+  function shuffle(arr) {
+    const a = arr.slice();
+    for (let i = a.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [a[i], a[j]] = [a[j], a[i]];
+    }
+    return a;
+  }
+
+  function isObjective(q) {
+    return q.type === 'single' || q.type === 'multiple' || q.type === 'judge';
+  }
+
+  function formatTime(ts) {
+    if (!ts) return '';
+    const d = new Date(ts);
+    const pad = (n) => String(n).padStart(2, '0');
+    return `${d.getMonth() + 1}/${d.getDate()} ${pad(d.getHours())}:${pad(d.getMinutes())}`;
+  }
+
+  // ---------- Theme ----------
+  function initTheme() {
+    const saved = localStorage.getItem(STORAGE_KEYS.THEME);
+    const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    const theme = saved || (prefersDark ? 'dark' : 'light');
+    document.documentElement.setAttribute('data-theme', theme);
+  }
+
+  function toggleTheme() {
+    const cur = document.documentElement.getAttribute('data-theme');
+    const next = cur === 'dark' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', next);
+    localStorage.setItem(STORAGE_KEYS.THEME, next);
+  }
+
+  // ---------- Storage ----------
+  function loadStoredState() {
+    try {
+      const favRaw = JSON.parse(localStorage.getItem(STORAGE_KEYS.FAVS) || '[]');
+      if (Array.isArray(favRaw)) {
+        state.favorites = new Set(favRaw);
+      }
+    } catch (_) {}
+
+    try {
+      const sessRaw = JSON.parse(localStorage.getItem(STORAGE_KEYS.SESSION) || 'null');
+      if (sessRaw && Array.isArray(sessRaw.questionIds) && sessRaw.questionIds.length > 0) {
+        state.session = sessRaw;
+      }
+    } catch (_) {}
+  }
+
+  function saveFavorites() {
+    localStorage.setItem(STORAGE_KEYS.FAVS, JSON.stringify(Array.from(state.favorites)));
+    updateFavBadge();
+  }
+
+  function saveSession(silent = true) {
+    if (!state.session) {
+      localStorage.removeItem(STORAGE_KEYS.SESSION);
+      return;
+    }
+    state.session.updatedAt = Date.now();
+    localStorage.setItem(STORAGE_KEYS.SESSION, JSON.stringify(state.session));
+    if (!silent) {
+      showToast('进度已保存', 'success');
+    }
+  }
+
+  function updateFavBadge() {
+    const validCount = Array.from(state.favorites).filter((id) => state.questionMap.has(id)).length;
+    const count = state.questionMap.size > 0 ? validCount : state.favorites.size;
+    els.favBadge.textContent = String(count);
+    els.favBadge.classList.toggle('hidden', count === 0);
+  }
+
+  // ---------- Data Loading ----------
+  function registerSubjects(subjectList) {
+    const byId = new Map(state.subjects.map((s) => [s.id, s]));
+    subjectList.forEach((subj) => {
+      if (!subj || !subj.id || !Array.isArray(subj.questions)) return;
+      const chapters = Array.isArray(subj.chapters) && subj.chapters.length > 0
+        ? subj.chapters
+        : Array.from(new Set(subj.questions.map((q) => q.chapter || '默认章节')));
+      const normalized = {
+        id: subj.id,
+        name: subj.name || subj.id,
+        subtitle: subj.subtitle || '',
+        accent: subj.accent || '#2563eb',
+        chapters,
+        questions: subj.questions.map((q) => ({
+          ...q,
+          subjectId: subj.id,
+          subjectName: subj.name || subj.id,
+          typeLabel: q.typeLabel || TYPE_LABELS[q.type] || q.type,
+        })),
+      };
+      byId.set(normalized.id, normalized);
+    });
+
+    state.subjects = Array.from(byId.values());
+    state.questionMap.clear();
+    state.subjects.forEach((s) => {
+      s.questions.forEach((q) => state.questionMap.set(q.id, q));
+    });
+    updateFavBadge();
+  }
+
+  async function loadAllBanks() {
+    let customList = [];
+    try {
+      const raw = JSON.parse(localStorage.getItem(STORAGE_KEYS.CUSTOM_SUBJECTS) || '[]');
+      if (Array.isArray(raw)) customList = raw;
+    } catch (_) {}
+
+    try {
+      const res = await fetch('data/manifest.json', { cache: 'no-cache' });
+      if (!res.ok) throw new Error('manifest load failed');
+      const manifest = await res.json();
+      const loaded = await Promise.all(
+        (manifest.subjects || []).map(async (entry) => {
+          const r = await fetch(entry.file, { cache: 'no-cache' });
+          if (!r.ok) throw new Error(`load failed: ${entry.file}`);
+          const d = await r.json();
+          return { ...d, accent: entry.accent || d.accent };
+        })
+      );
+      registerSubjects([...loaded, ...customList]);
+      els.fileProtocolNotice.classList.add('hidden');
+    } catch (err) {
+      if (customList.length > 0) {
+        registerSubjects(customList);
+      }
+      els.fileProtocolNotice.classList.remove('hidden');
+    }
+
+    renderSetup();
+    renderResumeBanner();
+  }
+
+  // Fallback local file loader
+  async function handleLocalFiles(files) {
+    const fileArr = Array.from(files).filter((f) => f.name.endsWith('.json') && f.name !== 'manifest.json');
+    if (!fileArr.length) {
+      showToast('未检测到题库 JSON 文件', 'warn');
+      return;
+    }
+    const parsed = [];
+    for (const f of fileArr) {
+      try {
+        const text = await f.text();
+        const json = JSON.parse(text);
+        if (json && json.id && Array.isArray(json.questions)) {
+          parsed.push(json);
+        }
+      } catch (_) {}
+    }
+    if (!parsed.length) {
+      showToast('JSON 格式不匹配题库结构', 'error');
+      return;
+    }
+    registerSubjects(parsed);
+    els.fileProtocolNotice.classList.add('hidden');
+    renderSetup();
+    renderResumeBanner();
+    showToast(`已加载 ${parsed.length} 个学科题库`, 'success');
+  }
+
+  // ---------- Views ----------
+  function switchView(viewName) {
+    clearAutoAdvance();
+    state.view = viewName;
+    [els.setupView, els.practiceView, els.favoritesView, els.summaryView].forEach((v) =>
+      v.classList.remove('active')
+    );
+
+    els.navSetupBtn.classList.toggle('active', viewName === 'setup' || viewName === 'practice' || viewName === 'summary');
+    els.navFavBtn.classList.toggle('active', viewName === 'favorites');
+
+    if (viewName === 'setup') {
+      els.setupView.classList.add('active');
+      renderResumeBanner();
+    } else if (viewName === 'practice') {
+      els.practiceView.classList.add('active');
+    } else if (viewName === 'favorites') {
+      els.favoritesView.classList.add('active');
+      renderFavoritesView();
+    } else if (viewName === 'summary') {
+      els.summaryView.classList.add('active');
+    }
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  // ---------- Setup View ----------
+  function renderResumeBanner() {
+    const sess = state.session;
+    if (!sess || !Array.isArray(sess.questionIds)) {
+      els.resumeBanner.classList.add('hidden');
+      return;
+    }
+    const validIds = sess.questionIds.filter((id) => state.questionMap.has(id));
+    if (!validIds.length) {
+      els.resumeBanner.classList.add('hidden');
+      return;
+    }
+    const answeredCount = validIds.filter((id) => {
+      const r = sess.records && sess.records[id];
+      return r && r.status && r.status !== 'pending';
+    }).length;
+    els.resumeTitle.textContent = sess.title || '练习进度';
+    els.resumeMeta.textContent = `已作答 ${answeredCount} / ${validIds.length} 题 · 上次保存 ${formatTime(sess.updatedAt)}`;
+    els.resumeBanner.classList.remove('hidden');
+  }
+
+  function getFilteredPool(ignoreTypeFilter = false) {
+    const pool = [];
+    state.subjects.forEach((subj) => {
+      if (!state.selectedSubjectIds.has(subj.id)) return;
+      const activeCh = state.selectedChapters.get(subj.id);
+      subj.questions.forEach((q) => {
+        if (activeCh && activeCh.size > 0 && !activeCh.has(q.chapter)) return;
+        if (!ignoreTypeFilter && state.selectedTypes.size > 0 && !state.selectedTypes.has(q.type)) return;
+        pool.push(q);
+      });
+    });
+    return pool;
+  }
+
+  function renderSetup() {
+    renderSubjectGrid();
+    renderStep2();
+  }
+
+  function renderSubjectGrid() {
+    els.subjectGrid.innerHTML = '';
+    if (!state.subjects.length) {
+      els.subjectGrid.innerHTML = '<div class="empty-hint">暂无题库数据</div>';
+      return;
+    }
+
+    state.subjects.forEach((subj) => {
+      const isSelected = state.selectedSubjectIds.has(subj.id);
+      const hasMultiChapters = subj.chapters.length > 1;
+      const isExpanded = state.expandedChapters.has(subj.id);
+
+      const card = document.createElement('div');
+      card.className = `subject-card ${isSelected ? 'selected' : ''}`;
+
+      const top = document.createElement('div');
+      top.className = 'subject-card-top';
+      top.innerHTML = `
+        <div>
+          <div class="subject-name">${escapeHtml(subj.name)}</div>
+          ${subj.subtitle ? `<div class="subject-sub">${escapeHtml(subj.subtitle)}</div>` : ''}
+        </div>
+        <div class="subject-check" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12"/>
+          </svg>
+        </div>
+      `;
+      top.addEventListener('click', () => toggleSubject(subj.id));
+      card.appendChild(top);
+
+      const foot = document.createElement('div');
+      foot.className = 'subject-foot';
+      const activeCh = state.selectedChapters.get(subj.id);
+      const selectedCount = isSelected && activeCh && activeCh.size > 0
+        ? subj.questions.filter((q) => activeCh.has(q.chapter)).length
+        : subj.questions.length;
+      foot.innerHTML = `<span>${selectedCount} 题${hasMultiChapters ? ` · ${subj.chapters.length} 章` : ''}</span>`;
+
+      if (hasMultiChapters) {
+        const chBtn = document.createElement('button');
+        chBtn.type = 'button';
+        chBtn.className = 'chapter-toggle-btn';
+        chBtn.textContent = isExpanded ? '收起章节' : '筛选章节';
+        chBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          if (state.expandedChapters.has(subj.id)) {
+            state.expandedChapters.delete(subj.id);
+          } else {
+            state.expandedChapters.add(subj.id);
+          }
+          renderSubjectGrid();
+        });
+        foot.appendChild(chBtn);
+      }
+      card.appendChild(foot);
+
+      if (hasMultiChapters && isExpanded) {
+        const chBox = document.createElement('div');
+        chBox.className = 'chapter-box';
+        const curSet = state.selectedChapters.get(subj.id) || new Set(subj.chapters);
+        subj.chapters.forEach((ch) => {
+          const pill = document.createElement('button');
+          pill.type = 'button';
+          pill.className = `chapter-pill ${curSet.has(ch) ? 'active' : ''}`;
+          pill.textContent = ch;
+          pill.addEventListener('click', (e) => {
+            e.stopPropagation();
+            if (!state.selectedSubjectIds.has(subj.id)) {
+              state.selectedSubjectIds.add(subj.id);
+            }
+            let set = state.selectedChapters.get(subj.id);
+            if (!set) {
+              set = new Set(subj.chapters);
+              state.selectedChapters.set(subj.id, set);
+            }
+            const prevAvail = new Set(getFilteredPool(true).map((q) => q.type));
+            if (set.has(ch)) {
+              if (set.size > 1) set.delete(ch);
+              else showToast('至少保留一个章节', 'warn');
+            } else {
+              set.add(ch);
+            }
+            syncTypesOnSubjectChange(prevAvail);
+            renderSetup();
+          });
+          chBox.appendChild(pill);
+        });
+        card.appendChild(chBox);
+      }
+
+      els.subjectGrid.appendChild(card);
+    });
+  }
+
+  function syncTypesOnSubjectChange(prevAvailableTypes = new Set()) {
+    const pool = getFilteredPool(true);
+    const availableTypes = new Set(pool.map((q) => q.type));
+    const kept = new Set(Array.from(state.selectedTypes).filter((t) => availableTypes.has(t)));
+    if (kept.size === 0) {
+      state.selectedTypes = availableTypes;
+      return;
+    }
+    availableTypes.forEach((t) => {
+      if (!prevAvailableTypes.has(t)) kept.add(t);
+    });
+    state.selectedTypes = kept;
+  }
+
+  function toggleSubject(subjId) {
+    const prevAvailable = new Set(getFilteredPool(true).map((q) => q.type));
+    if (state.selectedSubjectIds.has(subjId)) {
+      state.selectedSubjectIds.delete(subjId);
+    } else {
+      state.selectedSubjectIds.add(subjId);
+      const subj = state.subjects.find((s) => s.id === subjId);
+      if (subj && !state.selectedChapters.has(subjId)) {
+        state.selectedChapters.set(subjId, new Set(subj.chapters));
+      }
+    }
+    syncTypesOnSubjectChange(prevAvailable);
+    renderSetup();
+  }
+
+  function renderStep2() {
+    const hasSubjects = state.selectedSubjectIds.size > 0;
+    els.step2Panel.classList.toggle('disabled', !hasSubjects);
+    els.step2Placeholder.classList.toggle('hidden', hasSubjects);
+    els.step2Controls.classList.toggle('hidden', !hasSubjects);
+    if (!hasSubjects) return;
+
+    const fullPool = getFilteredPool(true);
+    const typeCounts = new Map();
+    fullPool.forEach((q) => {
+      typeCounts.set(q.type, (typeCounts.get(q.type) || 0) + 1);
+    });
+
+    els.typeChips.innerHTML = '';
+    const orderedTypes = TYPE_ORDER.filter((t) => typeCounts.has(t));
+    // Include any custom types not in TYPE_ORDER
+    Array.from(typeCounts.keys()).forEach((t) => {
+      if (!orderedTypes.includes(t)) orderedTypes.push(t);
+    });
+
+    orderedTypes.forEach((t) => {
+      const active = state.selectedTypes.has(t);
+      const chip = document.createElement('button');
+      chip.type = 'button';
+      chip.className = `type-chip ${active ? 'active' : ''}`;
+      chip.innerHTML = `<span>${escapeHtml(TYPE_LABELS[t] || t)}</span><span class="chip-count">${typeCounts.get(t)}</span>`;
+      chip.addEventListener('click', () => {
+        if (state.selectedTypes.has(t)) {
+          if (state.selectedTypes.size > 1) {
+            state.selectedTypes.delete(t);
+          } else {
+            showToast('至少保留一种题型', 'warn');
+            return;
+          }
+        } else {
+          state.selectedTypes.add(t);
+        }
+        renderStep2();
+      });
+      els.typeChips.appendChild(chip);
+    });
+
+    const filteredPool = getFilteredPool(false);
+    const maxCount = filteredPool.length;
+    els.availableCountHint.textContent = `（可选 ${maxCount} 题）`;
+    els.customCountInput.max = String(Math.max(1, maxCount));
+
+    let targetCount = maxCount;
+    if (state.countMode === 'custom') {
+      targetCount = Math.min(maxCount, Math.max(1, Number(state.customCount) || 1));
+    } else if (state.countMode !== 'all') {
+      targetCount = Math.min(maxCount, Number(state.countMode));
+    }
+
+    const subjNames = state.subjects
+      .filter((s) => state.selectedSubjectIds.has(s.id))
+      .map((s) => s.name);
+    const subjSummary = subjNames.length > 2 ? `${subjNames.slice(0, 2).join('、')} 等 ${subjNames.length} 科` : subjNames.join('、');
+    els.startSummary.textContent = `${subjSummary} · 共 ${targetCount} 题`;
+    els.startQuizBtn.disabled = maxCount === 0;
+  }
+
+  function startQuizFromSetup() {
+    const pool = getFilteredPool(false);
+    if (!pool.length) {
+      showToast('当前筛选下没有题目', 'warn');
+      return;
+    }
+    const maxCount = pool.length;
+    let targetCount = maxCount;
+    if (state.countMode === 'custom') {
+      targetCount = Math.min(maxCount, Math.max(1, Number(state.customCount) || 1));
+    } else if (state.countMode !== 'all') {
+      targetCount = Math.min(maxCount, Number(state.countMode));
+    }
+
+    const ordered = state.orderMode === 'random' ? shuffle(pool) : pool;
+    const picked = ordered.slice(0, targetCount);
+
+    const subjNames = state.subjects
+      .filter((s) => state.selectedSubjectIds.has(s.id))
+      .map((s) => s.name);
+    const title = subjNames.length > 2 ? `${subjNames[0]} 等 ${subjNames.length} 科混合` : subjNames.join(' + ');
+
+    startSession(picked.map((q) => q.id), title);
+  }
+
+  function startSession(questionIds, title) {
+    const records = {};
+    questionIds.forEach((id) => {
+      records[id] = { status: 'pending', selected: null, textAnswer: null, revealed: false, wrongOnce: false };
+    });
+    state.session = {
+      title,
+      questionIds,
+      currentIndex: 0,
+      records,
+      updatedAt: Date.now(),
+    };
+    saveSession(true);
+    switchView('practice');
+    renderPractice();
+  }
+
+  // ---------- Practice View ----------
+  function currentQuestion() {
+    if (!state.session) return null;
+    const id = state.session.questionIds[state.session.currentIndex];
+    return state.questionMap.get(id) || null;
+  }
+
+  function currentRecord() {
+    if (!state.session) return null;
+    const id = state.session.questionIds[state.session.currentIndex];
+    if (!state.session.records[id]) {
+      state.session.records[id] = { status: 'pending', selected: null, textAnswer: null, revealed: false, wrongOnce: false };
+    }
+    return state.session.records[id];
+  }
+
+  function renderPractice() {
+    clearAutoAdvance();
+    if (document.activeElement && typeof document.activeElement.blur === 'function') {
+      document.activeElement.blur();
+    }
+    const sess = state.session;
+    const q = currentQuestion();
+    if (!sess || !q) {
+      switchView('setup');
+      return;
+    }
+    const rec = currentRecord();
+    const total = sess.questionIds.length;
+    const idx = sess.currentIndex;
+
+    els.qCounter.textContent = `${idx + 1} / ${total}`;
+    els.progressFill.style.width = `${((idx + 1) / total) * 100}%`;
+
+    // Re-trigger subtle swap animation
+    els.questionCard.style.animation = 'none';
+    void els.questionCard.offsetWidth;
+    els.questionCard.style.animation = '';
+
+    els.qSubjectTag.textContent = q.subjectName || '';
+    if (q.chapter && q.chapter !== '期末复习题库' && q.chapter !== '期末复习题' && q.chapter !== '总复习题库') {
+      els.qChapterTag.textContent = q.chapter;
+      els.qChapterTag.classList.remove('hidden');
+    } else {
+      els.qChapterTag.classList.add('hidden');
+    }
+    els.qTypeTag.textContent = q.typeLabel;
+
+    const isFav = state.favorites.has(q.id);
+    els.qFavBtn.classList.toggle('active', isFav);
+
+    els.qStem.textContent = q.stem;
+    els.qFeedback.className = 'q-feedback hidden';
+    els.qFeedback.innerHTML = '';
+
+    if (isObjective(q)) {
+      els.qOptions.classList.remove('hidden');
+      els.qSubjective.classList.add('hidden');
+      renderObjectiveOptions(q, rec);
+    } else {
+      els.qOptions.classList.add('hidden');
+      els.qSubjective.classList.remove('hidden');
+      renderSubjectiveArea(q, rec);
+    }
+
+    els.prevQBtn.disabled = idx === 0;
+    renderPracticeActions(q, rec);
+    renderAnswerSheet();
+  }
+
+  function renderObjectiveOptions(q, rec) {
+    els.qOptions.innerHTML = '';
+    const isMulti = q.type === 'multiple';
+    const selectedSet = new Set(
+      Array.isArray(rec.selected) ? rec.selected : rec.selected ? [rec.selected] : []
+    );
+
+    q.options.forEach((opt) => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'opt-btn';
+
+      if (isMulti) {
+        if (selectedSet.has(opt.key)) btn.classList.add('selected');
+        if (rec.revealed || rec.status === 'correct') {
+          if (q.answer.includes(opt.key) && selectedSet.has(opt.key)) {
+            btn.classList.remove('selected');
+            btn.classList.add('correct');
+          } else if (selectedSet.has(opt.key) && !q.answer.includes(opt.key)) {
+            btn.classList.remove('selected');
+            btn.classList.add('wrong');
+          }
+        }
+      } else {
+        if (rec.selected === opt.key) {
+          if (opt.key === q.answer) btn.classList.add('correct');
+          else btn.classList.add('wrong');
+        } else if (rec.revealed && opt.key === q.answer) {
+          btn.classList.add('correct');
+        }
+      }
+
+      btn.innerHTML = `
+        <span class="opt-key">${escapeHtml(opt.key)}</span>
+        <span class="opt-text">${escapeHtml(opt.text)}</span>
+      `;
+
+      btn.addEventListener('click', () => handleOptionClick(q, rec, opt.key, btn));
+      els.qOptions.appendChild(btn);
+    });
+
+    if (rec.revealed || (rec.selected && ((!isMulti && rec.selected === q.answer) || (isMulti && rec.status === 'correct')))) {
+      const isRight = isMulti
+        ? Array.from(selectedSet).sort().join('') === q.answer.split('').sort().join('')
+        : rec.selected === q.answer;
+      showObjectiveFeedback(q, isRight || rec.revealed, rec.revealed && !isRight);
+    } else if (!isMulti && rec.selected && rec.selected !== q.answer) {
+      showObjectiveFeedback(q, false, false);
+    }
+  }
+
+  function handleOptionClick(q, rec, key, btnEl) {
+    clearAutoAdvance();
+    if (q.type === 'multiple') {
+      const cur = new Set(Array.isArray(rec.selected) ? rec.selected : []);
+      if (cur.has(key)) cur.delete(key);
+      else cur.add(key);
+      rec.selected = Array.from(cur).sort();
+      rec.revealed = false;
+      saveSession(true);
+      renderObjectiveOptions(q, rec);
+      return;
+    }
+
+    // Single or Judge
+    rec.selected = key;
+    if (key === q.answer) {
+      if (!rec.wrongOnce) rec.status = 'correct';
+      rec.revealed = true;
+      saveSession(true);
+      renderObjectiveOptions(q, rec);
+      renderAnswerSheet();
+      showToast('回答正确', 'success', 1100);
+      state.autoAdvanceTimer = setTimeout(() => {
+        goNextQuestion();
+      }, 650);
+    } else {
+      rec.wrongOnce = true;
+      rec.status = 'wrong';
+      rec.revealed = false;
+      saveSession(true);
+      renderObjectiveOptions(q, rec);
+      renderAnswerSheet();
+      showToast('回答有误，请再想想', 'error', 1400);
+      // Force shake re-run on clicked wrong button
+      const buttons = els.qOptions.querySelectorAll('.opt-btn');
+      const idx = q.options.findIndex((o) => o.key === key);
+      if (buttons[idx]) {
+        buttons[idx].classList.remove('wrong');
+        void buttons[idx].offsetWidth;
+        buttons[idx].classList.add('wrong');
+      }
+      renderPracticeActions(q, rec);
+    }
+  }
+
+  function submitMultipleChoice() {
+    const q = currentQuestion();
+    const rec = currentRecord();
+    if (!q || !rec) return;
+    const picked = Array.isArray(rec.selected) ? rec.selected.slice().sort().join('') : '';
+    if (!picked) {
+      showToast('请先选择选项', 'warn');
+      return;
+    }
+    const target = q.answer.split('').sort().join('');
+    if (picked === target) {
+      if (!rec.wrongOnce) rec.status = 'correct';
+      rec.revealed = true;
+      saveSession(true);
+      renderObjectiveOptions(q, rec);
+      renderAnswerSheet();
+      showToast('回答正确', 'success', 1100);
+      state.autoAdvanceTimer = setTimeout(() => {
+        goNextQuestion();
+      }, 700);
+    } else {
+      rec.wrongOnce = true;
+      rec.status = 'wrong';
+      saveSession(true);
+      renderObjectiveOptions(q, rec);
+      renderAnswerSheet();
+      showObjectiveFeedback(q, false, false);
+      showToast('选项有误或不完整，请修改后再试', 'error', 1500);
+      renderPracticeActions(q, rec);
+    }
+  }
+
+  function showObjectiveFeedback(q, isCorrect, peekOnly) {
+    els.qFeedback.classList.remove('hidden', 'fb-correct', 'fb-wrong', 'fb-reveal');
+    if (isCorrect && !peekOnly) {
+      els.qFeedback.classList.add('fb-correct');
+      els.qFeedback.innerHTML = `
+        <div class="fb-title">回答正确 · 答案：${escapeHtml(q.answer)}</div>
+        ${q.explanation ? `<div class="fb-exp">${escapeHtml(q.explanation)}</div>` : ''}
+      `;
+    } else if (peekOnly) {
+      els.qFeedback.classList.add('fb-reveal');
+      els.qFeedback.innerHTML = `
+        <div class="fb-title">参考答案：${escapeHtml(q.answer)}</div>
+        ${q.explanation ? `<div class="fb-exp">${escapeHtml(q.explanation)}</div>` : ''}
+      `;
+    } else {
+      els.qFeedback.classList.add('fb-wrong');
+      els.qFeedback.innerHTML = `<div class="fb-title">回答有误，请重新选择</div>`;
+    }
+  }
+
+  function renderSubjectiveArea(q, rec) {
+    if (q.type === 'fill') {
+      els.fillInputs.classList.remove('hidden');
+      els.subjTextarea.classList.add('hidden');
+      const count = Math.max(1, q.blanks || 1);
+      const savedArr = Array.isArray(rec.textAnswer) ? rec.textAnswer : new Array(count).fill('');
+      els.fillInputs.innerHTML = '';
+      for (let i = 0; i < count; i++) {
+        const wrap = document.createElement('div');
+        wrap.className = 'fill-item';
+        const label = document.createElement('label');
+        label.textContent = count > 1 ? `第 ${i + 1} 空` : '填写答案';
+        const input = document.createElement('input');
+        input.type = 'text';
+        input.className = 'fill-input';
+        input.placeholder = '在此处填写你的作答...';
+        input.value = savedArr[i] || '';
+        input.addEventListener('input', () => {
+          const cur = Array.isArray(rec.textAnswer) ? rec.textAnswer.slice() : new Array(count).fill('');
+          cur[i] = input.value;
+          rec.textAnswer = cur;
+          saveSession(true);
+        });
+        wrap.appendChild(label);
+        wrap.appendChild(input);
+        els.fillInputs.appendChild(wrap);
+      }
+    } else {
+      els.fillInputs.classList.add('hidden');
+      els.subjTextarea.classList.remove('hidden');
+      els.subjTextarea.value = typeof rec.textAnswer === 'string' ? rec.textAnswer : '';
+      els.subjTextarea.oninput = () => {
+        rec.textAnswer = els.subjTextarea.value;
+        saveSession(true);
+      };
+    }
+
+    if (rec.revealed) {
+      showSubjectiveAnswer(q);
+    }
+  }
+
+  function hasSubjectiveInput(q, rec) {
+    if (q.type === 'fill') {
+      return Array.isArray(rec.textAnswer) && rec.textAnswer.some((v) => String(v || '').trim().length > 0);
+    }
+    return typeof rec.textAnswer === 'string' && rec.textAnswer.trim().length > 0;
+  }
+
+  function showSubjectiveAnswer(q) {
+    els.qFeedback.classList.remove('hidden', 'fb-correct', 'fb-wrong', 'fb-reveal');
+    els.qFeedback.classList.add('fb-reveal');
+    els.qFeedback.innerHTML = `
+      <div class="fb-title">参考答案</div>
+      <div class="fb-answer">${escapeHtml(q.answer)}</div>
+      ${q.explanation ? `<div class="fb-exp">${escapeHtml(q.explanation)}</div>` : ''}
+    `;
+  }
+
+  function renderPracticeActions(q, rec) {
+    els.qActionsRight.innerHTML = '';
+    const isLast = state.session.currentIndex === state.session.questionIds.length - 1;
+
+    if (isObjective(q)) {
+      if (q.type === 'multiple' && !rec.revealed) {
+        const subBtn = document.createElement('button');
+        subBtn.type = 'button';
+        subBtn.className = 'btn btn-primary';
+        subBtn.textContent = '提交答案';
+        subBtn.addEventListener('click', submitMultipleChoice);
+        els.qActionsRight.appendChild(subBtn);
+      }
+      if (rec.wrongOnce && !rec.revealed) {
+        const peekBtn = document.createElement('button');
+        peekBtn.type = 'button';
+        peekBtn.className = 'btn btn-ghost';
+        peekBtn.textContent = '查看答案';
+        peekBtn.addEventListener('click', () => {
+          rec.revealed = true;
+          saveSession(true);
+          renderObjectiveOptions(q, rec);
+          renderPracticeActions(q, rec);
+        });
+        els.qActionsRight.appendChild(peekBtn);
+      }
+      const nextBtn = document.createElement('button');
+      nextBtn.type = 'button';
+      nextBtn.className = 'btn btn-secondary';
+      nextBtn.textContent = isLast ? '完成' : '跳过';
+      if (rec.revealed) nextBtn.textContent = isLast ? '完成结算' : '下一题';
+      nextBtn.addEventListener('click', () => {
+        if (rec.status === 'pending') {
+          rec.status = 'skipped';
+          saveSession(true);
+        }
+        goNextQuestion();
+      });
+      els.qActionsRight.appendChild(nextBtn);
+      return;
+    }
+
+    // Subjective Actions
+    if (!rec.revealed) {
+      const nextBtn = document.createElement('button');
+      nextBtn.type = 'button';
+      nextBtn.className = 'btn btn-primary';
+      nextBtn.textContent = isLast ? '下一题 / 完成' : '下一题';
+      nextBtn.addEventListener('click', () => {
+        if (!hasSubjectiveInput(q, rec)) {
+          rec.status = 'skipped';
+          saveSession(true);
+          goNextQuestion();
+        } else {
+          rec.revealed = true;
+          saveSession(true);
+          showSubjectiveAnswer(q);
+          renderPracticeActions(q, rec);
+        }
+      });
+      els.qActionsRight.appendChild(nextBtn);
+    } else {
+      const fuzzyBtn = document.createElement('button');
+      fuzzyBtn.type = 'button';
+      fuzzyBtn.className = 'btn btn-amber';
+      fuzzyBtn.textContent = '模糊';
+      fuzzyBtn.addEventListener('click', () => {
+        rec.status = 'fuzzy';
+        saveSession(true);
+        goNextQuestion();
+      });
+
+      const okBtn = document.createElement('button');
+      okBtn.type = 'button';
+      okBtn.className = 'btn btn-emerald';
+      okBtn.textContent = '答对了';
+      okBtn.addEventListener('click', () => {
+        rec.status = 'correct';
+        saveSession(true);
+        goNextQuestion();
+      });
+
+      els.qActionsRight.appendChild(fuzzyBtn);
+      els.qActionsRight.appendChild(okBtn);
+
+      if (rec.status === 'correct' || rec.status === 'fuzzy') {
+        const goBtn = document.createElement('button');
+        goBtn.type = 'button';
+        goBtn.className = 'btn btn-secondary';
+        goBtn.textContent = isLast ? '结算' : '下一题';
+        goBtn.addEventListener('click', goNextQuestion);
+        els.qActionsRight.appendChild(goBtn);
+      }
+    }
+  }
+
+  function goNextQuestion() {
+    clearAutoAdvance();
+    if (!state.session) return;
+    if (state.session.currentIndex < state.session.questionIds.length - 1) {
+      state.session.currentIndex += 1;
+      saveSession(true);
+      renderPractice();
+    } else {
+      openSummary();
+    }
+  }
+
+  function goPrevQuestion() {
+    clearAutoAdvance();
+    if (!state.session || state.session.currentIndex <= 0) return;
+    state.session.currentIndex -= 1;
+    saveSession(true);
+    renderPractice();
+  }
+
+  function toggleFavoriteCurrent() {
+    const q = currentQuestion();
+    if (!q) return;
+    if (state.favorites.has(q.id)) {
+      state.favorites.delete(q.id);
+      showToast('已移出收藏夹');
+    } else {
+      state.favorites.add(q.id);
+      showToast('已加入收藏夹', 'success');
+    }
+    saveFavorites();
+    els.qFavBtn.classList.toggle('active', state.favorites.has(q.id));
+    renderAnswerSheet();
+  }
+
+  // ---------- Answer Sheet ----------
+  function renderAnswerSheet() {
+    const sess = state.session;
+    if (!sess) return;
+    els.sheetGrid.innerHTML = '';
+    sess.questionIds.forEach((id, idx) => {
+      const rec = sess.records[id] || { status: 'pending' };
+      const cell = document.createElement('button');
+      cell.type = 'button';
+      cell.className = `sheet-cell ${idx === sess.currentIndex ? 'current' : ''} st-${rec.status || 'pending'}`;
+      cell.textContent = String(idx + 1);
+      if (state.favorites.has(id)) {
+        const dot = document.createElement('span');
+        dot.className = 'fav-dot';
+        cell.appendChild(dot);
+      }
+      cell.addEventListener('click', () => {
+        clearAutoAdvance();
+        sess.currentIndex = idx;
+        saveSession(true);
+        closeSheetDrawer();
+        renderPractice();
+      });
+      els.sheetGrid.appendChild(cell);
+    });
+  }
+
+  function openSheetDrawer() {
+    els.answerSheet.classList.add('open');
+    els.sheetBackdrop.classList.remove('hidden');
+  }
+
+  function closeSheetDrawer() {
+    els.answerSheet.classList.remove('open');
+    els.sheetBackdrop.classList.add('hidden');
+  }
+
+  // ---------- Summary ----------
+  function openSummary() {
+    clearAutoAdvance();
+    const sess = state.session;
+    if (!sess) return;
+    let correct = 0, wrong = 0, fuzzy = 0, skipped = 0, pending = 0;
+    const reviewIds = [];
+
+    sess.questionIds.forEach((id) => {
+      const st = (sess.records[id] && sess.records[id].status) || 'pending';
+      if (st === 'correct') correct++;
+      else if (st === 'wrong') { wrong++; reviewIds.push(id); }
+      else if (st === 'fuzzy') { fuzzy++; reviewIds.push(id); }
+      else if (st === 'skipped') skipped++;
+      else pending++;
+    });
+
+    const total = sess.questionIds.length;
+    const attempted = correct + wrong + fuzzy;
+    const acc = attempted > 0 ? Math.round((correct / attempted) * 100) : 0;
+
+    els.summaryStats.innerHTML = `
+      <div class="stat-box"><div class="stat-val">${total}</div><div class="stat-lbl">总题数</div></div>
+      <div class="stat-box"><div class="stat-val" style="color:var(--emerald)">${correct}</div><div class="stat-lbl">答对</div></div>
+      <div class="stat-box"><div class="stat-val" style="color:var(--rose)">${wrong}</div><div class="stat-lbl">有误</div></div>
+      <div class="stat-box"><div class="stat-val" style="color:var(--amber)">${fuzzy}</div><div class="stat-lbl">模糊</div></div>
+      <div class="stat-box"><div class="stat-val">${skipped + pending}</div><div class="stat-lbl">跳过/未答</div></div>
+      <div class="stat-box"><div class="stat-val" style="color:var(--primary)">${acc}%</div><div class="stat-lbl">正确率</div></div>
+    `;
+
+    els.retryReviewBtn.classList.toggle('hidden', reviewIds.length === 0);
+    els.retryReviewBtn.onclick = () => {
+      startSession(reviewIds, `${sess.title} · 巩固练习`);
+    };
+
+    switchView('summary');
+  }
+
+  // ---------- Favorites View ----------
+  function renderFavoritesView() {
+    const validIds = Array.from(state.favorites).filter((id) => state.questionMap.has(id));
+    els.favTotalLabel.textContent = `${validIds.length} 题`;
+
+    const curFilter = els.favSubjectFilter.value || 'all';
+    els.favSubjectFilter.innerHTML = '<option value="all">全部学科</option>';
+    state.subjects.forEach((s) => {
+      const opt = document.createElement('option');
+      opt.value = s.id;
+      opt.textContent = s.name;
+      els.favSubjectFilter.appendChild(opt);
+    });
+    els.favSubjectFilter.value = curFilter;
+
+    const filteredIds = validIds.filter((id) => {
+      if (curFilter === 'all') return true;
+      const q = state.questionMap.get(id);
+      return q && q.subjectId === curFilter;
+    });
+
+    els.practiceFavsBtn.disabled = filteredIds.length === 0;
+    els.practiceFavsBtn.onclick = () => {
+      if (!filteredIds.length) return;
+      startSession(filteredIds, '收藏夹巩固');
+    };
+
+    els.favList.innerHTML = '';
+    if (!filteredIds.length) {
+      els.favList.innerHTML = '<div class="empty-hint">暂无收藏题目</div>';
+      return;
+    }
+
+    filteredIds.forEach((id) => {
+      const q = state.questionMap.get(id);
+      const card = document.createElement('div');
+      card.className = 'fav-card';
+
+      const head = document.createElement('div');
+      head.className = 'fav-card-head';
+      head.innerHTML = `
+        <div class="q-tags">
+          <span class="q-tag tag-subject">${escapeHtml(q.subjectName || '')}</span>
+          ${q.chapter ? `<span class="q-tag tag-chapter">${escapeHtml(q.chapter)}</span>` : ''}
+          <span class="q-tag tag-type">${escapeHtml(q.typeLabel)}</span>
+        </div>
+      `;
+
+      const rmBtn = document.createElement('button');
+      rmBtn.type = 'button';
+      rmBtn.className = 'text-btn';
+      rmBtn.textContent = '取消收藏';
+      rmBtn.addEventListener('click', () => {
+        state.favorites.delete(id);
+        saveFavorites();
+        renderFavoritesView();
+        showToast('已移出收藏夹');
+      });
+      head.appendChild(rmBtn);
+      card.appendChild(head);
+
+      const stem = document.createElement('div');
+      stem.className = 'fav-card-stem';
+      stem.textContent = q.stem;
+      card.appendChild(stem);
+
+      const ansBox = document.createElement('div');
+      ansBox.className = 'fav-card-ans';
+      let ansText = `答案：${q.answer}`;
+      if (q.options && q.type !== 'judge') {
+        const matched = q.options.filter((o) => q.answer.includes(o.key)).map((o) => `${o.key}. ${o.text}`).join('  ');
+        if (matched) ansText = `答案：${matched}`;
+      } else if (q.type === 'judge') {
+        ansText = `答案：${q.answer === 'A' ? '对（√）' : '错（×）'}`;
+      }
+      if (q.explanation) ansText += `\n解析：${q.explanation}`;
+      ansBox.textContent = ansText;
+      card.appendChild(ansBox);
+
+      els.favList.appendChild(card);
+    });
+  }
+
+  // ---------- Backup & Custom Bank Modal ----------
+  function openBackupModal() {
+    const wrap = document.createElement('div');
+    wrap.style.display = 'flex';
+    wrap.style.flexDirection = 'column';
+    wrap.style.gap = '12px';
+
+    const desc = document.createElement('div');
+    desc.textContent = '可在手机与电脑间导出/导入收藏和作答进度，也可临时导入自定义题库 JSON。';
+    wrap.appendChild(desc);
+
+    const btnGrid = document.createElement('div');
+    btnGrid.style.display = 'flex';
+    btnGrid.style.flexWrap = 'wrap';
+    btnGrid.style.gap = '8px';
+
+    const expBtn = document.createElement('button');
+    expBtn.type = 'button';
+    expBtn.className = 'btn btn-primary btn-sm';
+    expBtn.textContent = '导出进度与收藏';
+    expBtn.addEventListener('click', () => {
+      const payload = {
+        version: 1,
+        exportedAt: new Date().toISOString(),
+        favorites: Array.from(state.favorites),
+        session: state.session,
+      };
+      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `qbank-backup-${new Date().toISOString().slice(0, 10)}.json`;
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast('已导出备份文件', 'success');
+    });
+
+    const impLabel = document.createElement('label');
+    impLabel.className = 'btn btn-secondary btn-sm';
+    impLabel.textContent = '导入进度备份';
+    const impInput = document.createElement('input');
+    impInput.type = 'file';
+    impInput.accept = '.json';
+    impInput.hidden = true;
+    impInput.addEventListener('change', async () => {
+      const f = impInput.files[0];
+      if (!f) return;
+      try {
+        const d = JSON.parse(await f.text());
+        if (Array.isArray(d.favorites)) {
+          state.favorites = new Set(d.favorites);
+          saveFavorites();
+        }
+        if (d.session && Array.isArray(d.session.questionIds)) {
+          state.session = d.session;
+          saveSession(true);
+        }
+        renderResumeBanner();
+        if (state.view === 'favorites') renderFavoritesView();
+        closeModal();
+        showToast('备份恢复成功', 'success');
+      } catch (_) {
+        showToast('备份文件格式有误', 'error');
+      }
+    });
+    impLabel.appendChild(impInput);
+
+    const bankLabel = document.createElement('label');
+    bankLabel.className = 'btn btn-secondary btn-sm';
+    bankLabel.textContent = '追加学科题库 JSON';
+    const bankInput = document.createElement('input');
+    bankInput.type = 'file';
+    bankInput.accept = '.json';
+    bankInput.multiple = true;
+    bankInput.hidden = true;
+    bankInput.addEventListener('change', async () => {
+      const files = Array.from(bankInput.files || []);
+      const added = [];
+      for (const f of files) {
+        try {
+          const json = JSON.parse(await f.text());
+          if (json && json.id && Array.isArray(json.questions)) {
+            added.push(json);
+          }
+        } catch (_) {}
+      }
+      if (!added.length) {
+        showToast('未识别到有效题库 JSON', 'error');
+        return;
+      }
+      let existing = [];
+      try {
+        existing = JSON.parse(localStorage.getItem(STORAGE_KEYS.CUSTOM_SUBJECTS) || '[]');
+      } catch (_) {}
+      const map = new Map(existing.map((s) => [s.id, s]));
+      added.forEach((s) => map.set(s.id, s));
+      localStorage.setItem(STORAGE_KEYS.CUSTOM_SUBJECTS, JSON.stringify(Array.from(map.values())));
+      registerSubjects(added);
+      renderSetup();
+      closeModal();
+      showToast(`已导入 ${added.length} 个学科`, 'success');
+    });
+    bankLabel.appendChild(bankInput);
+
+    btnGrid.appendChild(expBtn);
+    btnGrid.appendChild(impLabel);
+    btnGrid.appendChild(bankLabel);
+    wrap.appendChild(btnGrid);
+
+    openModal({
+      title: '数据备份与题库导入',
+      bodyEl: wrap,
+      buttons: [{ text: '关闭', cls: 'btn-ghost' }],
+    });
+  }
+
+  function escapeHtml(str) {
+    return String(str)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
+
+  // ---------- Event Binding ----------
+  function bindEvents() {
+    els.brandBtn.addEventListener('click', () => {
+      if (state.view === 'practice') saveSession(true);
+      switchView('setup');
+    });
+
+    els.navSetupBtn.addEventListener('click', () => {
+      if (state.view === 'practice') saveSession(true);
+      switchView('setup');
+    });
+
+    els.navFavBtn.addEventListener('click', () => {
+      if (state.view === 'practice') saveSession(true);
+      switchView('favorites');
+    });
+
+    els.themeBtn.addEventListener('click', toggleTheme);
+    els.backupBtn.addEventListener('click', openBackupModal);
+    els.modalCloseBtn.addEventListener('click', closeModal);
+    els.modalOverlay.addEventListener('click', (e) => {
+      if (e.target === els.modalOverlay) closeModal();
+    });
+
+    els.dirFallbackInput.addEventListener('change', () => handleLocalFiles(els.dirFallbackInput.files));
+    els.jsonFallbackInput.addEventListener('change', () => handleLocalFiles(els.jsonFallbackInput.files));
+
+    els.resumeContinueBtn.addEventListener('click', () => {
+      switchView('practice');
+      renderPractice();
+    });
+
+    els.resumeDiscardBtn.addEventListener('click', () => {
+      openModal({
+        title: '清除未完成进度',
+        bodyHtml: '确定清除当前保存的作答进度吗？收藏夹内容不会受到影响。',
+        buttons: [
+          { text: '取消', cls: 'btn-ghost' },
+          {
+            text: '确定清除',
+            cls: 'btn-primary',
+            onClick: () => {
+              state.session = null;
+              saveSession(true);
+              renderResumeBanner();
+              showToast('已清除进度');
+            },
+          },
+        ],
+      });
+    });
+
+    els.selectAllSubjectsBtn.addEventListener('click', () => {
+      state.subjects.forEach((s) => {
+        state.selectedSubjectIds.add(s.id);
+        if (!state.selectedChapters.has(s.id)) {
+          state.selectedChapters.set(s.id, new Set(s.chapters));
+        }
+      });
+      syncTypesOnSubjectChange();
+      renderSetup();
+    });
+
+    els.clearSubjectsBtn.addEventListener('click', () => {
+      state.selectedSubjectIds.clear();
+      state.selectedTypes.clear();
+      renderSetup();
+    });
+
+    els.selectAllTypesBtn.addEventListener('click', () => {
+      const pool = getFilteredPool(true);
+      state.selectedTypes = new Set(pool.map((q) => q.type));
+      renderStep2();
+    });
+
+    els.countPresets.addEventListener('click', (e) => {
+      const btn = e.target.closest('.preset-btn');
+      if (!btn) return;
+      state.countMode = btn.dataset.count;
+      els.countPresets.querySelectorAll('.preset-btn').forEach((b) => b.classList.toggle('active', b === btn));
+      els.customCountInput.value = '';
+      renderStep2();
+    });
+
+    els.customCountInput.addEventListener('input', () => {
+      const val = parseInt(els.customCountInput.value, 10);
+      if (val > 0) {
+        state.countMode = 'custom';
+        state.customCount = val;
+        els.countPresets.querySelectorAll('.preset-btn').forEach((b) => b.classList.remove('active'));
+      } else {
+        state.countMode = 'all';
+        const allBtn = els.countPresets.querySelector('[data-count="all"]');
+        if (allBtn) allBtn.classList.add('active');
+      }
+      renderStep2();
+    });
+
+    document.querySelectorAll('.seg-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        state.orderMode = btn.dataset.order;
+        document.querySelectorAll('.seg-btn').forEach((b) => b.classList.toggle('active', b === btn));
+      });
+    });
+
+    els.startQuizBtn.addEventListener('click', startQuizFromSetup);
+
+    els.exitPracticeBtn.addEventListener('click', () => {
+      saveSession(true);
+      switchView('setup');
+    });
+
+    els.saveProgressBtn.addEventListener('click', () => saveSession(false));
+    els.prevQBtn.addEventListener('click', goPrevQuestion);
+    els.qFavBtn.addEventListener('click', toggleFavoriteCurrent);
+
+    els.sheetToggleBtn.addEventListener('click', () => {
+      if (window.innerWidth <= 960) {
+        openSheetDrawer();
+      } else {
+        els.answerSheet.classList.toggle('hidden');
+      }
+    });
+    els.sheetCloseBtn.addEventListener('click', closeSheetDrawer);
+    els.sheetBackdrop.addEventListener('click', closeSheetDrawer);
+
+    els.finishQuizBtn.addEventListener('click', openSummary);
+    els.summarySheetBtn.addEventListener('click', () => {
+      switchView('practice');
+      renderPractice();
+    });
+    els.summaryHomeBtn.addEventListener('click', () => switchView('setup'));
+
+    els.favSubjectFilter.addEventListener('change', renderFavoritesView);
+
+    // Keyboard shortcuts on PC
+    document.addEventListener('keydown', (e) => {
+      if (state.view !== 'practice') return;
+      const tag = document.activeElement && document.activeElement.tagName;
+      if (tag === 'INPUT' || tag === 'TEXTAREA') return;
+
+      if (e.key === 'f' || e.key === 'F') {
+        e.preventDefault();
+        toggleFavoriteCurrent();
+      } else if (e.key === 'ArrowLeft') {
+        e.preventDefault();
+        goPrevQuestion();
+      }
+    });
+  }
+
+  // ---------- Init ----------
+  initTheme();
+  loadStoredState();
+  bindEvents();
+  loadAllBanks();
+})();
