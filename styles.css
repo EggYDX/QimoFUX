@@ -78,6 +78,11 @@ button {
   cursor: pointer;
   border: none;
   background: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:focus:not(:focus-visible) {
+  outline: none;
 }
 
 .hidden {
@@ -160,9 +165,11 @@ button {
   transition: background-color 0.2s var(--ease), color 0.2s var(--ease);
 }
 
-.nav-pill:hover {
-  background: var(--surface-2);
-  color: var(--text);
+@media (hover: hover) and (pointer: fine) {
+  .nav-pill:hover {
+    background: var(--surface-2);
+    color: var(--text);
+  }
 }
 
 .nav-pill.active {
@@ -191,9 +198,11 @@ button {
   transition: background-color 0.2s var(--ease), color 0.2s var(--ease);
 }
 
-.icon-btn:hover {
-  background: var(--surface-2);
-  color: var(--text);
+@media (hover: hover) and (pointer: fine) {
+  .icon-btn:hover {
+    background: var(--surface-2);
+    color: var(--text);
+  }
 }
 
 .icon-btn svg {
@@ -288,8 +297,10 @@ button {
   transition: background-color 0.2s var(--ease);
 }
 
-.text-btn:hover {
-  background: var(--primary-soft);
+@media (hover: hover) and (pointer: fine) {
+  .text-btn:hover {
+    background: var(--primary-soft);
+  }
 }
 
 /* Resume Card & Notice Card */
@@ -386,8 +397,10 @@ button {
   color: #fff;
 }
 
-.btn-primary:hover {
-  background: var(--primary-hover);
+@media (hover: hover) and (pointer: fine) {
+  .btn-primary:hover {
+    background: var(--primary-hover);
+  }
 }
 
 .btn-primary:disabled {
@@ -402,17 +415,21 @@ button {
   border: 1px solid var(--border);
 }
 
-.btn-secondary:hover {
-  border-color: var(--border-strong);
+@media (hover: hover) and (pointer: fine) {
+  .btn-secondary:hover {
+    border-color: var(--border-strong);
+  }
 }
 
 .btn-ghost {
   color: var(--text-muted);
 }
 
-.btn-ghost:hover {
-  background: var(--surface-2);
-  color: var(--text);
+@media (hover: hover) and (pointer: fine) {
+  .btn-ghost:hover {
+    background: var(--surface-2);
+    color: var(--text);
+  }
 }
 
 .btn-emerald {
@@ -420,8 +437,10 @@ button {
   color: #fff;
 }
 
-.btn-emerald:hover {
-  filter: brightness(1.06);
+@media (hover: hover) and (pointer: fine) {
+  .btn-emerald:hover {
+    filter: brightness(1.06);
+  }
 }
 
 .btn-amber {
@@ -429,8 +448,10 @@ button {
   color: #fff;
 }
 
-.btn-amber:hover {
-  filter: brightness(1.06);
+@media (hover: hover) and (pointer: fine) {
+  .btn-amber:hover {
+    filter: brightness(1.06);
+  }
 }
 
 /* Subject Grid */
@@ -452,9 +473,11 @@ button {
   gap: 8px;
 }
 
-.subject-card:hover {
-  border-color: var(--border-strong);
-  transform: translateY(-1px);
+@media (hover: hover) and (pointer: fine) {
+  .subject-card:hover {
+    border-color: var(--border-strong);
+    transform: translateY(-1px);
+  }
 }
 
 .subject-card.selected {
@@ -529,8 +552,10 @@ button {
   border-radius: 6px;
 }
 
-.chapter-toggle-btn:hover {
-  background: var(--primary-soft);
+@media (hover: hover) and (pointer: fine) {
+  .chapter-toggle-btn:hover {
+    background: var(--primary-soft);
+  }
 }
 
 .chapter-box {
@@ -610,8 +635,10 @@ button {
   transition: all 0.18s var(--ease);
 }
 
-.type-chip:hover {
-  border-color: var(--border-strong);
+@media (hover: hover) and (pointer: fine) {
+  .type-chip:hover {
+    border-color: var(--border-strong);
+  }
 }
 
 .type-chip.active {
@@ -822,9 +849,11 @@ button {
   height: 15px;
 }
 
-.fav-btn:hover {
-  border-color: var(--amber);
-  color: var(--amber);
+@media (hover: hover) and (pointer: fine) {
+  .fav-btn:hover {
+    border-color: var(--amber);
+    color: var(--amber);
+  }
 }
 
 .fav-btn.active {
@@ -868,9 +897,11 @@ button {
   transition: border-color 0.18s var(--ease), background-color 0.18s var(--ease), transform 0.12s var(--ease);
 }
 
-.opt-btn:hover:not(:disabled) {
-  border-color: var(--primary);
-  background: color-mix(in srgb, var(--primary-soft) 35%, var(--surface));
+@media (hover: hover) and (pointer: fine) {
+  .opt-btn:hover:not(:disabled) {
+    border-color: var(--primary);
+    background: color-mix(in srgb, var(--primary-soft) 35%, var(--surface));
+  }
 }
 
 .opt-btn:active:not(:disabled) {
@@ -1135,8 +1166,10 @@ button {
   transition: all 0.16s var(--ease);
 }
 
-.sheet-cell:hover {
-  border-color: var(--primary);
+@media (hover: hover) and (pointer: fine) {
+  .sheet-cell:hover {
+    border-color: var(--primary);
+  }
 }
 
 .sheet-cell.current {
@@ -1373,6 +1406,7 @@ button {
   }
 
   .sheet-panel {
+    display: none;
     position: fixed;
     top: auto;
     left: 0;
@@ -1381,12 +1415,16 @@ button {
     z-index: 50;
     max-height: 75dvh;
     border-radius: var(--radius-lg) var(--radius-lg) 0 0;
-    transform: translateY(105%);
-    transition: transform 0.28s var(--ease);
   }
 
   .sheet-panel.open {
-    transform: translateY(0);
+    display: flex;
+    animation: sheetSlideUp 0.24s var(--ease);
+  }
+
+  @keyframes sheetSlideUp {
+    from { transform: translateY(100%); }
+    to { transform: translateY(0); }
   }
 
   .sheet-close {

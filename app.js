@@ -357,6 +357,7 @@
   // ---------- Views ----------
   function switchView(viewName) {
     clearAutoAdvance();
+    closeSheetDrawer();
     state.view = viewName;
     [els.setupView, els.practiceView, els.favoritesView, els.summaryView].forEach((v) =>
       v.classList.remove('active')
@@ -643,6 +644,7 @@
       updatedAt: Date.now(),
     };
     saveSession(true);
+    closeSheetDrawer();
     switchView('practice');
     renderPractice();
   }
@@ -732,7 +734,7 @@
       if (isMulti) {
         if (selectedSet.has(opt.key)) btn.classList.add('selected');
         if (rec.revealed || rec.status === 'correct') {
-          if (q.answer.includes(opt.key) && selectedSet.has(opt.key)) {
+          if (q.answer.includes(opt.key) && (rec.revealed || selectedSet.has(opt.key))) {
             btn.classList.remove('selected');
             btn.classList.add('correct');
           } else if (selectedSet.has(opt.key) && !q.answer.includes(opt.key)) {
@@ -769,7 +771,7 @@
   }
 
   function handleOptionClick(q, rec, key, btnEl) {
-    clearAutoAdvance();
+    if (state.autoAdvanceTimer) return;
     if (q.type === 'multiple') {
       const cur = new Set(Array.isArray(rec.selected) ? rec.selected : []);
       if (cur.has(key)) cur.delete(key);
@@ -814,6 +816,7 @@
   }
 
   function submitMultipleChoice() {
+    if (state.autoAdvanceTimer) return;
     const q = currentQuestion();
     const rec = currentRecord();
     if (!q || !rec) return;
