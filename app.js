@@ -312,6 +312,13 @@
       if (customList.length > 0) {
         registerSubjects(customList);
       }
+      const isFileProto = window.location.protocol === 'file:';
+      const noticeBody = els.fileProtocolNotice.querySelector('.notice-body');
+      if (noticeBody) {
+        noticeBody.innerHTML = isFileProto
+          ? '<strong>本地离线加载</strong><span>当前以本地文件方式打开，请选择项目内的 <code>data</code> 文件夹或上传题库 <code>.json</code> 文件加载题目。</span>'
+          : '<strong>未检测到题库文件</strong><span>未能读取 <code>data/manifest.json</code>，可手动选择 <code>data</code> 文件夹或导入题库 <code>.json</code> 文件。</span>';
+      }
       els.fileProtocolNotice.classList.remove('hidden');
     }
 

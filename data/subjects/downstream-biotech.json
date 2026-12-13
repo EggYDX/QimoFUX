@@ -1,0 +1,2122 @@
+{
+  "id": "downstream-biotech",
+  "name": "生物工程下游技术",
+  "subtitle": "期末复习题",
+  "chapters": [
+    "期末复习题"
+  ],
+  "questions": [
+    {
+      "id": "db-single-1",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "生物分离技术又常称为（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "生物工程上游技术"
+        },
+        {
+          "key": "B",
+          "text": "生物工程下游技术"
+        },
+        {
+          "key": "C",
+          "text": "生物反应技术"
+        },
+        {
+          "key": "D",
+          "text": "生物检测技术"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-single-2",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "按生产过程划分，生物产品分离纯化一般四个阶段的正确顺序是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "精制—预处理—初步分离—成品加工"
+        },
+        {
+          "key": "B",
+          "text": "预处理—初步分离—精制—成品加工"
+        },
+        {
+          "key": "C",
+          "text": "初步分离—预处理—精制—成品加工"
+        },
+        {
+          "key": "D",
+          "text": "预处理—精制—初步分离—成品加工"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-single-3",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "发酵液中细胞或菌体表面通常带有（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正电荷"
+        },
+        {
+          "key": "B",
+          "text": "负电荷"
+        },
+        {
+          "key": "C",
+          "text": "中性电荷"
+        },
+        {
+          "key": "D",
+          "text": "不定电荷"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-single-4",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "凝聚作用依靠的是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "高分子架桥作用"
+        },
+        {
+          "key": "B",
+          "text": "相反电荷电解质中和双电层"
+        },
+        {
+          "key": "C",
+          "text": "氢键作用"
+        },
+        {
+          "key": "D",
+          "text": "疏水作用"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-single-5",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "絮凝作用的关键机理是高分子聚合物的链节分别吸附在不同颗粒表面，产生（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "架桥连接"
+        },
+        {
+          "key": "B",
+          "text": "电性中和"
+        },
+        {
+          "key": "C",
+          "text": "脱水凝集"
+        },
+        {
+          "key": "D",
+          "text": "氧化分解"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-single-6",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "下列属于非机械细胞破碎方法的是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "高压匀浆法"
+        },
+        {
+          "key": "B",
+          "text": "珠磨法"
+        },
+        {
+          "key": "C",
+          "text": "酶溶法"
+        },
+        {
+          "key": "D",
+          "text": "超声波破碎法"
+        }
+      ],
+      "answer": "C",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-single-7",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "高压匀浆法最适用于（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "团状或丝状真菌"
+        },
+        {
+          "key": "B",
+          "text": "含有包含体的基因工程菌"
+        },
+        {
+          "key": "C",
+          "text": "酵母和大多数细菌细胞"
+        },
+        {
+          "key": "D",
+          "text": "坚硬的植物种子"
+        }
+      ],
+      "answer": "C",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-single-8",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "分离细菌、酵母等微粒时，一般选用效果较好的方法是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "过滤分离"
+        },
+        {
+          "key": "B",
+          "text": "离心分离"
+        },
+        {
+          "key": "C",
+          "text": "自然沉降"
+        },
+        {
+          "key": "D",
+          "text": "结晶分离"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-single-9",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "萃取是利用溶质在互不相溶的两相之间（ ）的不同，使溶质得到纯化或浓缩。",
+      "options": [
+        {
+          "key": "A",
+          "text": "密度"
+        },
+        {
+          "key": "B",
+          "text": "分配系数"
+        },
+        {
+          "key": "C",
+          "text": "颜色"
+        },
+        {
+          "key": "D",
+          "text": "黏度"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-single-10",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "在同一萃取体系内，两种溶质在同样条件下分配系数的比值称为（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "分配系数 K"
+        },
+        {
+          "key": "B",
+          "text": "分离因素 β"
+        },
+        {
+          "key": "C",
+          "text": "溶解度"
+        },
+        {
+          "key": "D",
+          "text": "萃取率"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-single-11",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "下列萃取流程中，收率最高、溶剂用量最少、工业上普遍采用的是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "单级萃取"
+        },
+        {
+          "key": "B",
+          "text": "多级错流萃取"
+        },
+        {
+          "key": "C",
+          "text": "多级逆流萃取"
+        },
+        {
+          "key": "D",
+          "text": "分批萃取"
+        }
+      ],
+      "answer": "C",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-single-12",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "双水相体系中最常见的高聚物—高聚物体系是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "乙醇—水"
+        },
+        {
+          "key": "B",
+          "text": "聚乙二醇/葡聚糖"
+        },
+        {
+          "key": "C",
+          "text": "丙酮—水"
+        },
+        {
+          "key": "D",
+          "text": "硫酸铵—水"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-single-13",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "超临界流体萃取最常用的萃取剂是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "乙醇"
+        },
+        {
+          "key": "B",
+          "text": "二氧化碳"
+        },
+        {
+          "key": "C",
+          "text": "丙酮"
+        },
+        {
+          "key": "D",
+          "text": "乙烷"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-single-14",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "有机溶剂萃取特别适合萃取（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "极性很强的物质"
+        },
+        {
+          "key": "B",
+          "text": "非极性或弱极性物质"
+        },
+        {
+          "key": "C",
+          "text": "大分子核酸"
+        },
+        {
+          "key": "D",
+          "text": "多糖"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-single-15",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "向蛋白质溶液中加入中性盐，使蛋白质溶解度减小而沉淀析出的方法称为（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "等电点沉淀"
+        },
+        {
+          "key": "B",
+          "text": "盐析"
+        },
+        {
+          "key": "C",
+          "text": "有机溶剂沉淀"
+        },
+        {
+          "key": "D",
+          "text": "变性沉淀"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-single-16",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "大多数实验室和生产上进行盐析时常采用的盐是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "氯化钠"
+        },
+        {
+          "key": "B",
+          "text": "硫酸铵"
+        },
+        {
+          "key": "C",
+          "text": "氯化钾"
+        },
+        {
+          "key": "D",
+          "text": "硫酸钠"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-single-17",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "调节溶液 pH 至两性溶质的等电点，使其溶解度下降而析出沉淀的方法称为（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "盐析法"
+        },
+        {
+          "key": "B",
+          "text": "等电点沉淀法"
+        },
+        {
+          "key": "C",
+          "text": "结晶法"
+        },
+        {
+          "key": "D",
+          "text": "吸附法"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-single-18",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "按照吸附剂和吸附物之间作用力的不同，吸附可分为（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "物理吸附和化学吸附"
+        },
+        {
+          "key": "B",
+          "text": "单层吸附和多层吸附"
+        },
+        {
+          "key": "C",
+          "text": "极性吸附和非极性吸附"
+        },
+        {
+          "key": "D",
+          "text": "常温吸附和低温吸附"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-single-19",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "下列吸附剂中吸附能力很强、属于非极性吸附剂的是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "硅胶"
+        },
+        {
+          "key": "B",
+          "text": "氧化铝"
+        },
+        {
+          "key": "C",
+          "text": "活性炭"
+        },
+        {
+          "key": "D",
+          "text": "白陶土"
+        }
+      ],
+      "answer": "C",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-single-20",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "对蛋白质或酶类等两性物质，一般在（ ）附近吸附量最大。",
+      "options": [
+        {
+          "key": "A",
+          "text": "等电点"
+        },
+        {
+          "key": "B",
+          "text": "中性盐浓度最高处"
+        },
+        {
+          "key": "C",
+          "text": "碱性最强处"
+        },
+        {
+          "key": "D",
+          "text": "酸性最强处"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-single-21",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "大孔网状聚合物吸附剂按骨架极性强弱分类，不包括（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "非极性"
+        },
+        {
+          "key": "B",
+          "text": "中等极性"
+        },
+        {
+          "key": "C",
+          "text": "极性"
+        },
+        {
+          "key": "D",
+          "text": "强氧化性"
+        }
+      ],
+      "answer": "D",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-single-22",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "凝胶层析又称为（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "分配层析"
+        },
+        {
+          "key": "B",
+          "text": "分子筛层析"
+        },
+        {
+          "key": "C",
+          "text": "离子交换层析"
+        },
+        {
+          "key": "D",
+          "text": "亲和层析"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-single-23",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "凝胶层析中最先流出、分子量最大、完全不能进入凝胶颗粒内部的物质称为（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "全渗入"
+        },
+        {
+          "key": "B",
+          "text": "部分排阻"
+        },
+        {
+          "key": "C",
+          "text": "全排阻"
+        },
+        {
+          "key": "D",
+          "text": "部分渗入"
+        }
+      ],
+      "answer": "C",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-single-24",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "用于脱盐和类分离（如蛋白质与盐类分开）时常选用的凝胶是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sephadex G-25"
+        },
+        {
+          "key": "B",
+          "text": "Sephadex G-200"
+        },
+        {
+          "key": "C",
+          "text": "琼脂糖凝胶 6B"
+        },
+        {
+          "key": "D",
+          "text": "聚丙烯酰胺 P-300"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-single-25",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "离子交换剂由基质、电荷基团和（ ）构成。",
+      "options": [
+        {
+          "key": "A",
+          "text": "配基"
+        },
+        {
+          "key": "B",
+          "text": "反离子（平衡离子）"
+        },
+        {
+          "key": "C",
+          "text": "载体"
+        },
+        {
+          "key": "D",
+          "text": "孔道"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-single-26",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "功能基团为酸性、用于交换阳离子的是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "阴离子交换剂"
+        },
+        {
+          "key": "B",
+          "text": "阳离子交换剂"
+        },
+        {
+          "key": "C",
+          "text": "吸附树脂"
+        },
+        {
+          "key": "D",
+          "text": "凝胶"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-single-27",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "被分离物质带正电荷时，应选择（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "阳离子交换剂"
+        },
+        {
+          "key": "B",
+          "text": "阴离子交换剂"
+        },
+        {
+          "key": "C",
+          "text": "疏水树脂"
+        },
+        {
+          "key": "D",
+          "text": "凝胶"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-single-28",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "亲和层析利用的是生物分子之间的（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "密度差异"
+        },
+        {
+          "key": "B",
+          "text": "专一亲和力"
+        },
+        {
+          "key": "C",
+          "text": "分子量大小"
+        },
+        {
+          "key": "D",
+          "text": "电荷差异"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-single-29",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "亲和层析中最常用的载体是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "纤维素"
+        },
+        {
+          "key": "B",
+          "text": "琼脂糖"
+        },
+        {
+          "key": "C",
+          "text": "硅胶"
+        },
+        {
+          "key": "D",
+          "text": "多孔玻璃"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-single-30",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "冷冻干燥又称升华干燥，其除去水分的原理是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "水分受热蒸发"
+        },
+        {
+          "key": "B",
+          "text": "冰在较高真空下直接升华成蒸气"
+        },
+        {
+          "key": "C",
+          "text": "溶剂萃取脱水"
+        },
+        {
+          "key": "D",
+          "text": "膜过滤脱水"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-judge-1",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "生物分离技术也常称为生物工程下游技术。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-judge-2",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "生物产品的质量与分离纯化技术水平没有关系。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-judge-3",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "预处理的目的之一是去除发酵液中的不溶性固体杂质和菌体细胞。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-judge-4",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "凝聚作用依靠高分子聚合物的架桥作用。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-judge-5",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "絮凝剂分子质量越大、线性分子链越长，絮凝效果一般越好。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-judge-6",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "絮凝剂用量越多，絮凝效果一定越好。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-judge-7",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "板框过滤机是加压过滤机的代表。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-judge-8",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "离心分离适合固体颗粒小、液体黏度大、过滤速度慢及忌用助滤剂的场合。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-judge-9",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "高压匀浆法不宜破碎易造成堵塞的团状或丝状真菌以及含有包含体的基因工程菌。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-judge-10",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "超声波破碎法主要适合工业规模的大批量细胞破碎。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-judge-11",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "酶溶法属于机械破碎法。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-judge-12",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "萃取剂是萃取操作中至少有一相为流体的那一流体。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-judge-13",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "分离因素体现两种溶质分配平衡的差异，是决定两种溶质能否分开的基础。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-judge-14",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "温度升高，有机溶剂与水之间的互溶度增大，会使萃取效果升高。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-judge-15",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "双水相萃取在接近生物物质生理环境的条件下进行，不易引起生物活性物质失活或变性。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-judge-16",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "双水相萃取体系存在有机溶剂残留问题。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-judge-17",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "超临界流体既有气体的性质，又有液体的性质。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-judge-18",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "升高压力或降低温度，可使超临界流体密度升高、溶解能力增强。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-judge-19",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "盐析时中性盐的亲水性比蛋白质大，可使蛋白质脱去水合膜而聚集沉淀。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-judge-20",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "使用有机溶剂沉淀生物大分子时，必须控制在低温下进行。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-judge-21",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "结晶过程只有同类分子或离子才能排列成晶体，因此结晶具有良好的选择性。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-judge-22",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "物理吸附具有选择性、吸附速度慢、吸附后稳定且不易解吸。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-judge-23",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "极性吸附剂易吸附极性物质，非极性吸附剂易吸附非极性物质。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-judge-24",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "凝胶层析中分子量越小的物质越先流出。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-judge-25",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "凝胶层析分离条件缓和、产品收率高，可用于脱盐和蛋白质分子量测定。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-judge-26",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "阳离子交换剂所带的功能基团为酸性基团。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-judge-27",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "离子交换层析中，与活性基团结合力弱的组分先被洗脱下来。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-judge-28",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "亲和配基与被分离大分子之间的亲和作用必须是可逆的。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-judge-29",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "膜分离过程中会发生相变，挥发性物质损失较大。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-judge-30",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "物料干燥时首先去除结合力较弱的游离水，其次再去除较难去除的结合水。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-fill-1",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "生物分离技术也常称为（    ）。",
+      "blanks": 1,
+      "answer": "生物工程下游技术",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-fill-2",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "生物产品分离纯化一般分为（    ）、（    ）、（    ）和成品加工四个阶段。",
+      "blanks": 3,
+      "answer": "预处理；初步分离；精制",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-fill-3",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "絮凝剂按所带电性可分为（    ）、（    ）和非离子型三类。",
+      "blanks": 2,
+      "answer": "阴离子型；阳离子型",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-fill-4",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "固液分离技术主要包括（    ）和（    ）。",
+      "blanks": 2,
+      "answer": "过滤技术；离心技术",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-fill-5",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "离心分离按原理不同分为（    ）和（    ）两种方式。",
+      "blanks": 2,
+      "answer": "离心沉降；离心过滤",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-fill-6",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "细胞破碎方法根据作用方式不同分为机械法和（    ）两大类。",
+      "blanks": 1,
+      "answer": "非机械法",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-fill-7",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "机械破碎中细胞所受的机械作用力主要有（    ）和（    ）。",
+      "blanks": 2,
+      "answer": "压缩力；剪切力",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-fill-8",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "萃取操作中被萃取出来溶质后的原料（液体或固体）称为（    ）。",
+      "blanks": 1,
+      "answer": "萃余相",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-fill-9",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "恒温恒压下，溶质在互不相溶两相中的平衡浓度之比称为（    ），用 K 表示。",
+      "blanks": 1,
+      "answer": "分配系数",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-fill-10",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "双水相萃取工艺流程主要由目的产物萃取、（    ）的循环和（    ）的循环三部分构成。",
+      "blanks": 2,
+      "answer": "PEG；无机盐",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-fill-11",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "超临界流体最重要的性质是密度和（    ），二者直接决定其溶解能力与溶解速度。",
+      "blanks": 1,
+      "answer": "黏度",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-fill-12",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "固相析出物为晶体时称为（    ），析出物为无定形固体则称为沉淀。",
+      "blanks": 1,
+      "answer": "结晶法",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-fill-13",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "向蛋白质溶液加入中性盐，使其溶解度减小而析出的过程称为（    ）。",
+      "blanks": 1,
+      "answer": "盐析",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-fill-14",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "两性物质在溶液 pH 处于（    ）时，分子表面静电荷为零，溶解度相对最低。",
+      "blanks": 1,
+      "answer": "等电点（pI）",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-fill-15",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "物质从流体相浓缩到固体表面从而达到分离的过程称为（    ）。",
+      "blanks": 1,
+      "answer": "吸附作用",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-fill-16",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "在表面上能发生吸附作用的固体微粒称为（    ），被吸附的物质称为（    ）。",
+      "blanks": 2,
+      "answer": "吸附剂；吸附物（吸附质）",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-fill-17",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "生化药品生产中常用的无机吸附剂有白陶土、氧化铝、（    ）、硅藻土、碳酸钙等。",
+      "blanks": 1,
+      "answer": "硅胶",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-fill-18",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "凝胶层析中完全不能进入颗粒内部、流经体积等于外水体积 V0 的状态称为（    ）。",
+      "blanks": 1,
+      "answer": "全排阻",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-fill-19",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "凝胶干胶使用前必须（    ），使其充分吸收溶剂介质并达到平衡。",
+      "blanks": 1,
+      "answer": "溶胀",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-fill-20",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "离子交换剂由基质、（    ）基团和反离子（平衡离子）构成。",
+      "blanks": 1,
+      "answer": "电荷（功能）",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-fill-21",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "按所带电荷基团不同，离子交换剂分为（    ）和（    ）。",
+      "blanks": 2,
+      "answer": "阳离子交换剂；阴离子交换剂",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-fill-22",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "离子交换层析操作流程为预处理、装柱、（    ）、上柱、洗脱、检测与收集、再生和保存。",
+      "blanks": 1,
+      "answer": "平衡",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-fill-23",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "亲和层析中能进行专一结合的两个分子一般都可作为（    ）。",
+      "blanks": 1,
+      "answer": "配基（配体）",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-fill-24",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "亲和层析的洗脱方法分为特异性洗脱和（    ）两种。",
+      "blanks": 1,
+      "answer": "非特异性洗脱",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-fill-25",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "膜分离常用技术有透析、超滤、反渗透、（    ）和电渗析。",
+      "blanks": 1,
+      "answer": "纳滤",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-fill-26",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "透析时大分子不能透过半透膜，（    ）（包括溶剂）可透过膜相互交换。",
+      "blanks": 1,
+      "answer": "小分子溶质",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-fill-27",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "根据水分在物料中的存在状态和去除难易，物料中的水分分为游离水和（    ）两类。",
+      "blanks": 1,
+      "answer": "结合水",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-fill-28",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "冷冻干燥又称（    ），利用冰的升华原理除去水分。",
+      "blanks": 1,
+      "answer": "升华干燥",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-fill-29",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "溶液全部凝结的温度称为凝固点，对于溶液又称为（    ）。",
+      "blanks": 1,
+      "answer": "共熔点",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-fill-30",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "喷雾干燥按雾化方式可分为压力喷雾、气流喷雾和（    ）。",
+      "blanks": 1,
+      "answer": "离心喷雾",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-fill-31",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "离子交换层析洗脱时，与活性基团结合力（    ）的组分先被洗脱下来。",
+      "blanks": 1,
+      "answer": "弱",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-fill-32",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "新购进的大孔网状聚合物树脂使用前，通常用（    ）洗涤进行预处理。",
+      "blanks": 1,
+      "answer": "甲醇",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-fill-33",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "盐析用盐应盐析作用强、溶解度大且受温度影响小、溶液密度不高、生物学上呈（    ），并来源丰富、经济。",
+      "blanks": 1,
+      "answer": "惰性",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-fill-34",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "有机溶剂沉淀中，（    ）的沉淀作用大于乙醇，但其沸点低、挥发损失大且有一定毒性，应用不及乙醇广泛。",
+      "blanks": 1,
+      "answer": "丙酮",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-fill-35",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "活性炭按种类可分为粉末活性炭和（    ）（锦纶活性炭）。",
+      "blanks": 1,
+      "answer": "颗粒活性炭",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-fill-36",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "凝胶柱总体积 VA 包括填料骨架体积 VG、填料孔体积 Vi 和颗粒之间的（    ）。",
+      "blanks": 1,
+      "answer": "外水体积 V0",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-fill-37",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "离子交换剂按基质组成可分为疏水性离子交换剂（离子交换树脂）和（    ）离子交换剂。",
+      "blanks": 1,
+      "answer": "亲水性",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-fill-38",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "真空干燥在低温下即可使水分汽化，特别适用于（    ）、高温易氧化物料的干燥。",
+      "blanks": 1,
+      "answer": "热敏性物料",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-fill-39",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "凝胶层析中将分子量相差不大的大分子物质加以分离，称为（    ）。",
+      "blanks": 1,
+      "answer": "分级分离",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-fill-40",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "亲和配基与被分离物质之间应具有适当的亲和力和较强的（    ），以保证高分辨率。",
+      "blanks": 1,
+      "answer": "特异性",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-short-1",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "short",
+      "typeLabel": "简答题",
+      "stem": "简述生物分离一般工艺流程的四个阶段及各阶段的主要任务。",
+      "answer": "① 预处理：除去发酵液中不溶性固体杂质和菌体细胞；\n② 初步分离（提取）：除去与产物性质差异较大的杂质，为精制创造条件；\n③ 精制（纯化）：进一步除去杂质，常采用高选择性技术如色谱层析；\n④ 成品加工：如干燥等得到成品。",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-short-2",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "short",
+      "typeLabel": "简答题",
+      "stem": "简述凝聚作用与絮凝作用的区别。",
+      "answer": "① 凝聚：在电解质作用下，中和胶粒表面电性、降低双电层电位，使胶体颗粒聚集；所用电解质为凝聚剂。\n② 絮凝：在高分子化合物存在下，通过链节活性官能团吸附在不同颗粒表面产生架桥连接，形成粗大松散絮团；所用高分子为絮凝剂。",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-short-3",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "short",
+      "typeLabel": "简答题",
+      "stem": "影响有机溶剂萃取的主要因素有哪些？",
+      "answer": "① 溶液 pH：影响分配系数；\n② 温度：升温增大有机溶剂与水互溶度、降低萃取效果；\n③ 盐析：降低溶质在水中溶解度并有助于分相；\n④ 操作时间：应尽量缩短操作时间（防活性损失）；\n⑤ 带溶剂与乳化：带溶剂，以及乳化与去乳化等。",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-short-4",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "short",
+      "typeLabel": "简答题",
+      "stem": "简述盐析法沉淀蛋白质的基本原理。",
+      "answer": "① 中和电荷：高盐浓度下，盐离子与蛋白质表面相反电性基团结合形成离子对，部分中和蛋白质电性，使分子间静电排斥减弱而靠拢聚集；\n② 脱去水合膜：中性盐亲水性比蛋白质强，发生水合作用使蛋白质脱去水合膜、暴露疏水区域，经疏水相互作用而沉淀。",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-short-5",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "short",
+      "typeLabel": "简答题",
+      "stem": "简述物理吸附与化学吸附在选择性、吸附速度和解吸难易上的区别。",
+      "answer": "① 物理吸附：无选择性，吸附速度快（吸附量与吸附剂表面积、温度等有关），一般为多分子层吸附，较易解吸。\n② 化学吸附：有选择性，吸附速度较慢，吸附后较稳定、不易解吸，属于单分子层吸附。",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-short-6",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "short",
+      "typeLabel": "简答题",
+      "stem": "简述凝胶层析的分离原理，并说明不同分子量组分的流出顺序。",
+      "answer": "① 分离原理：样品通过一定孔径的凝胶固定相，大分子不能进入凝胶颗粒内部，只能从颗粒间隙流过；小分子可自由进出颗粒孔隙，流经路径长；中等大小分子部分进入颗粒，介于两者之间。\n② 流出顺序：分子量越大越先流出，越小越后流出（大分子最先流出 → 中等分子居中 → 小分子最后流出）。",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-short-7",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "short",
+      "typeLabel": "简答题",
+      "stem": "离子交换剂应满足哪些基本条件？",
+      "answer": "① 高度不溶性：在各种溶剂中不溶解；\n② 疏松多孔结构：使离子能在空隙中自由扩散和交换；\n③ 较多的交换基团：保证足够交换容量；\n④ 稳定的物理化学性质：使用中不分解、不变形。",
+      "explanation": "图解口诀：不溶-多孔-多基-稳定。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-short-8",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "short",
+      "typeLabel": "简答题",
+      "stem": "简述亲和层析对配基和载体的基本要求。",
+      "answer": "① 配基：与待分离物质有适当亲和力和较强特异性，能与载体稳定共价结合，自身稳定性好，亲和作用可逆。\n② 载体：具有较好的物理化学稳定性，能与配基稳定结合，具有均匀的多孔网状结构，并有较好的亲水性和水不溶性。",
+      "explanation": "图解口诀：配基（特异性 + 可逆 + 稳定）；载体（稳 + 偶联 + 孔 + 亲水不溶）。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-comp-1",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "comprehensive",
+      "typeLabel": "综合题",
+      "stem": "试比较有机溶剂萃取、双水相萃取、超临界流体萃取在分离原理、主要特点和适用对象上的异同。",
+      "answer": "① 有机溶剂萃取：利用溶质在水相与有机溶剂相溶解度差异分离；适合非极性或弱极性物质，处理量大、易连续操作，但存在有机溶剂残留与乳化问题。\n② 双水相萃取：依据物质在两种互不相溶的高聚物（或高聚物/盐）水溶液中的分配差异分离；条件温和、接近生理环境、不易使生物活性物质失活、无有机溶剂残留、收率高易放大，适合蛋白质、酶等生物大分子。\n③ 超临界流体萃取：以超临界流体（常用 CO2）作萃取剂，利用其密度、溶解度随压力温度变化的特性分离；产物不含或极少含有机溶剂、温度低，能较好保持生物活性，特别适合热敏性、易氧化物质。",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-comp-2",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "comprehensive",
+      "typeLabel": "综合题",
+      "stem": "试述影响吸附分离的主要因素（从吸附剂特性、吸附物性质、吸附条件以及吸附物浓度与吸附剂用量等方面说明）。",
+      "answer": "① 吸附剂特性：材质、制备与活化方法决定性能，比表面积大则吸附容量大，颗粒度越小吸附越快但柱流速越低；\n② 吸附物性质：极性吸附剂易吸附极性物质（反之亦然）；溶质越易溶于溶剂则吸附量越少；同系列物质分子越大、极性越差，越易被非极性吸附剂吸附；能与溶剂形成氢键则不易被吸附，能与吸附剂形成氢键则吸附量提高；\n③ 吸附条件：升温不利于溶解度随温度升高而增大的物质的吸附，宜低温；pH 影响解离，两性物质在等电点附近吸附量最大；盐浓度、溶剂种类（单溶剂易吸附、混合溶剂不易吸附）均有影响；\n④ 吸附物浓度与吸附剂用量：平衡浓度越大吸附量越大但选择性下降，分离蛋白质或酶时常要求浓度在 1% 以下以增强选择性。",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-comp-3",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "comprehensive",
+      "typeLabel": "综合题",
+      "stem": "试比较真空干燥、冷冻干燥、喷雾干燥的干燥原理、主要特点与适用物料。",
+      "answer": "① 真空干燥：在密闭干燥室抽真空同时加热，水分借压力差或浓度差扩散到表面并被真空泵抽走；低温即可汽化，适合热敏性、易氧化及排放气体有价值或有毒的物料；产品多孔松脆、易粉碎、溶解性好，但真空度要求高、设备与能耗较高。\n② 冷冻干燥（升华干燥）：先将物料冷冻到冰点以下使水成冰，再在较高真空下使冰直接升华除去；低温低压、最大限度保留有效成分与原有结构，脱水彻底、产品海绵状易复溶，能保护易氧化物质，适合热敏性、易氧化及需保持结构的生物制品。\n③ 喷雾干燥：将料液雾化后与热空气迅速换热，直接得到粉状或颗粒状产品；干燥快、时间短、温度较低、成品流动性分散性溶解性好、活性损失少，可省去蒸发粉碎工序，适合热敏性生物制品快速干燥并制备微胶囊，但设备复杂、占地与一次投资大、耗气量多、热效率不高。",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "db-comp-4",
+      "subjectId": "downstream-biotech",
+      "chapter": "期末复习题",
+      "type": "comprehensive",
+      "typeLabel": "综合题",
+      "stem": "结合膜分离技术，说明透析与超滤的原理差别，并列举超滤技术在生物分离中的主要应用。",
+      "answer": "① 透析：以半透膜隔开两种溶液，大分子不能透过，小分子溶质（含溶剂）借扩散速度差透过膜相互交换，属扩散分离，用于脱除小分子杂质、缓冲液置换。\n② 超滤：属筛孔分离过程，在静压差推动下，溶剂和小溶质粒子透过膜成为透过液，大粒子被膜阻拦并在滤剩液中浓缩，以孔径大小和相对分子质量范围截留大分子。\n③ 超滤应用：蛋白质、酶、核酸、多糖的浓缩；脱盐与纯化；分子量相差约 10 倍物质的梯度分离；清洗细胞、纯化病毒；除去胶体、病毒和热源等。",
+      "explanation": "",
+      "isReferenceAnswer": false
+    }
+  ]
+}

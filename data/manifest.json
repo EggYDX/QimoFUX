@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "subjects": [
+    {
+      "id": "molecular-biology",
+      "name": "分子生物学应用技术",
+      "subtitle": "期末复习题库",
+      "file": "data/subjects/molecular-biology.json",
+      "accent": "#2563eb"
+    },
+    {
+      "id": "downstream-biotech",
+      "name": "生物工程下游技术",
+      "subtitle": "期末复习题",
+      "file": "data/subjects/downstream-biotech.json",
+      "accent": "#0d9488"
+    },
+    {
+      "id": "intro-biotech",
+      "name": "生物技术导论",
+      "subtitle": "总复习题库",
+      "file": "data/subjects/intro-biotech.json",
+      "accent": "#7c3aed"
+    },
+    {
+      "id": "anatomy-physiology",
+      "name": "人体解剖生理学",
+      "subtitle": "线上作业原题（第1–8章）",
+      "file": "data/subjects/anatomy-physiology.json",
+      "accent": "#e11d48"
+    },
+    {
+      "id": "food-chemistry",
+      "name": "食品化学",
+      "subtitle": "章节练习（第4–8、12章）",
+      "file": "data/subjects/food-chemistry.json",
+      "accent": "#d97706"
+    }
+  ]
+}

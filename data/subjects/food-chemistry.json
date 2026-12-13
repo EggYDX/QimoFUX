@@ -1,0 +1,3195 @@
+{
+  "id": "food-chemistry",
+  "name": "食品化学",
+  "subtitle": "章节练习题库（第4-8章、第12章）",
+  "chapters": [
+    "第四章 脂质",
+    "第五章 蛋白质",
+    "第六章 维生素",
+    "第七章 矿物质",
+    "第八章 酶",
+    "第十二章 食品添加剂"
+  ],
+  "questions": [
+    {
+      "id": "fc-c4-fill-1",
+      "subjectId": "food-chemistry",
+      "chapter": "第四章 脂质",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "油脂在高温下主要发生的反应有（    ）、（    ）、（    ）、（    ）。",
+      "blanks": 4,
+      "answer": "水解；热聚合；热氧化；裂解",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c4-fill-2",
+      "subjectId": "food-chemistry",
+      "chapter": "第四章 脂质",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "碘值是反映油脂（    ）程度的指标，可用（    ）样品吸收碘的质量（单位：g）来表示。",
+      "blanks": 2,
+      "answer": "不饱和；100g",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c4-fill-3",
+      "subjectId": "food-chemistry",
+      "chapter": "第四章 脂质",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "油脂氢化后，熔点（    ）、碘值（    ）、色泽（    ）、稳定性（    ）。",
+      "blanks": 4,
+      "answer": "升高；降低；变浅；提高",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c4-fill-4",
+      "subjectId": "food-chemistry",
+      "chapter": "第四章 脂质",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "油脂可以通过（    ）、（    ）、（    ）三种方法改性。",
+      "blanks": 3,
+      "answer": "氢化；酯交换；分提",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c4-fill-5",
+      "subjectId": "food-chemistry",
+      "chapter": "第四章 脂质",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "同种油脂的纯度越高，皂化值（    ）；油脂分子中所含碳链越长，皂化值（    ）。",
+      "blanks": 2,
+      "answer": "越高；越小（越低）",
+      "explanation": "同种油脂纯度高、不含皂化物少，甘油酯相对含量高则皂化值越高；脂肪酸碳链越长、平均相对分子质量越大，1g 油脂中酯键数越少，皂化值越小。"
+    },
+    {
+      "id": "fc-c4-fill-6",
+      "subjectId": "food-chemistry",
+      "chapter": "第四章 脂质",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "随着油脂的贮藏期延长，其酸值会（    ）。",
+      "blanks": 1,
+      "answer": "升高（增大）",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c4-fill-7",
+      "subjectId": "food-chemistry",
+      "chapter": "第四章 脂质",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "反复使用的油炸油品质降低，表现为烟点（    ）、酸值（    ）、过氧化值（    ）、黏度（    ）、色泽（    ）。",
+      "blanks": 5,
+      "answer": "降低；升高；升高；增大；加深",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c4-fill-8",
+      "subjectId": "food-chemistry",
+      "chapter": "第四章 脂质",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "油脂的自动氧化可以分为三个阶段：（    ）、（    ）、（    ）。",
+      "blanks": 3,
+      "answer": "引发期；传播期；终止期",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c4-fill-9",
+      "subjectId": "food-chemistry",
+      "chapter": "第四章 脂质",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "油脂的熔点与其消化率有关，熔点（    ）、消化率越（    ），消化的油脂一般熔点低于（    ）。",
+      "blanks": 3,
+      "answer": "越低；高；37℃（人体体温）",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c4-fill-10",
+      "subjectId": "food-chemistry",
+      "chapter": "第四章 脂质",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "牛乳属于（    ）型乳化体系，冰淇淋属于（    ）型乳化体系。",
+      "blanks": 2,
+      "answer": "O/W（水包油）；O/W（水包油）",
+      "explanation": "牛乳脂肪球分散于水相中，为 O/W 型；冰淇淋在乳化液体系上亦以水相为连续相（同时包含气泡和冰晶等复合相）。"
+    },
+    {
+      "id": "fc-c4-single-1",
+      "subjectId": "food-chemistry",
+      "chapter": "第四章 脂质",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "下列判断油脂不饱和度的是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "酸价"
+        },
+        {
+          "key": "B",
+          "text": "碘值"
+        },
+        {
+          "key": "C",
+          "text": "酯值"
+        },
+        {
+          "key": "D",
+          "text": "皂化值"
+        }
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c4-single-2",
+      "subjectId": "food-chemistry",
+      "chapter": "第四章 脂质",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "下列有关油脂的性质说法正确的是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "油脂的烟点越高品质越差"
+        },
+        {
+          "key": "B",
+          "text": "油脂具有很好的溶解性"
+        },
+        {
+          "key": "C",
+          "text": "油脂有固定的熔点"
+        },
+        {
+          "key": "D",
+          "text": "塑性和起酥性是油脂的加工特性"
+        }
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c4-single-3",
+      "subjectId": "food-chemistry",
+      "chapter": "第四章 脂质",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "油脂老化后会发生很多变化，下列哪一种变化是老化油脂不会发生的（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "颜色加深"
+        },
+        {
+          "key": "B",
+          "text": "烟点上升"
+        },
+        {
+          "key": "C",
+          "text": "黏度增大"
+        },
+        {
+          "key": "D",
+          "text": "产生异味"
+        }
+      ],
+      "answer": "B",
+      "explanation": "油脂老化、反复煎炸后游离脂肪酸增加，烟点应下降而非上升。"
+    },
+    {
+      "id": "fc-c4-single-4",
+      "subjectId": "food-chemistry",
+      "chapter": "第四章 脂质",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "油脂氢化时，碳链上的双键可发生（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "饱和化"
+        },
+        {
+          "key": "B",
+          "text": "位置异构"
+        },
+        {
+          "key": "C",
+          "text": "几何异构"
+        },
+        {
+          "key": "D",
+          "text": "不变化"
+        }
+      ],
+      "answer": "A",
+      "explanation": "氢化主要使不饱和双键加氢饱和，反应中也可伴随部分双键的位置异构与几何（顺反）异构。"
+    },
+    {
+      "id": "fc-c4-single-5",
+      "subjectId": "food-chemistry",
+      "chapter": "第四章 脂质",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "适合作为煎炸油的天然油最好为（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "猪油"
+        },
+        {
+          "key": "B",
+          "text": "芝麻油"
+        },
+        {
+          "key": "C",
+          "text": "花生油"
+        },
+        {
+          "key": "D",
+          "text": "棕榈油"
+        }
+      ],
+      "answer": "D",
+      "explanation": "棕榈油饱和脂肪酸比例较高，热稳定性和抗氧化性较好，最适合煎炸。"
+    },
+    {
+      "id": "fc-c4-single-6",
+      "subjectId": "food-chemistry",
+      "chapter": "第四章 脂质",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "精炼后的油脂其烟点一般高于（ ）℃。",
+      "options": [
+        {
+          "key": "A",
+          "text": "150"
+        },
+        {
+          "key": "B",
+          "text": "180"
+        },
+        {
+          "key": "C",
+          "text": "220"
+        },
+        {
+          "key": "D",
+          "text": "240"
+        }
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c4-single-7",
+      "subjectId": "food-chemistry",
+      "chapter": "第四章 脂质",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "乳脂中的主要脂肪酸是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "硬脂酸、软脂酸和亚油酸"
+        },
+        {
+          "key": "B",
+          "text": "棕榈酸、油酸和硬脂酸"
+        },
+        {
+          "key": "C",
+          "text": "硬脂酸、棕榈酸和亚油酸"
+        },
+        {
+          "key": "D",
+          "text": "棕榈酸、油酸和软脂酸"
+        }
+      ],
+      "answer": "B",
+      "explanation": "软脂酸即棕榈酸，乳脂中最主要的脂肪酸为棕榈酸、油酸和硬脂酸。"
+    },
+    {
+      "id": "fc-c4-single-8",
+      "subjectId": "food-chemistry",
+      "chapter": "第四章 脂质",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "海产动物油脂中含大量的（ ）脂肪酸，富含维生素 A 和维生素 D。",
+      "options": [
+        {
+          "key": "A",
+          "text": "长链饱和"
+        },
+        {
+          "key": "B",
+          "text": "短链饱和"
+        },
+        {
+          "key": "C",
+          "text": "长链多不饱和"
+        },
+        {
+          "key": "D",
+          "text": "短链不饱和"
+        }
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c4-multi-9",
+      "subjectId": "food-chemistry",
+      "chapter": "第四章 脂质",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "油脂经长时间加热可以使其（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "黏度增加"
+        },
+        {
+          "key": "B",
+          "text": "黏度下降"
+        },
+        {
+          "key": "C",
+          "text": "碘值上升"
+        },
+        {
+          "key": "D",
+          "text": "碘值下降"
+        }
+      ],
+      "answer": "AD",
+      "explanation": "长时间高温加热引发热聚合使黏度增加，同时双键氧化/聚合导致不饱和度下降、碘值下降。"
+    },
+    {
+      "id": "fc-c4-multi-10",
+      "subjectId": "food-chemistry",
+      "chapter": "第四章 脂质",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "油脂在食品中的作用有（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "提供热量"
+        },
+        {
+          "key": "B",
+          "text": "提供润滑口感"
+        },
+        {
+          "key": "C",
+          "text": "传热介质"
+        },
+        {
+          "key": "D",
+          "text": "赋予食品香酥风味"
+        }
+      ],
+      "answer": "ABCD",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c5-fill-1",
+      "subjectId": "food-chemistry",
+      "chapter": "第五章 蛋白质",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "组成蛋白质的基本单位是（    ）。",
+      "blanks": 1,
+      "answer": "氨基酸",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c5-fill-2",
+      "subjectId": "food-chemistry",
+      "chapter": "第五章 蛋白质",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "透析的方法是利用蛋白质的（    ）性质。",
+      "blanks": 1,
+      "answer": "胶体（半透膜不能透过大分子）",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c5-fill-3",
+      "subjectId": "food-chemistry",
+      "chapter": "第五章 蛋白质",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "组成天然蛋白质的氨基酸有（    ）种。",
+      "blanks": 1,
+      "answer": "20",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c5-fill-4",
+      "subjectId": "food-chemistry",
+      "chapter": "第五章 蛋白质",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "碱性氨基酸主要有（    ）、（    ）、（    ）。",
+      "blanks": 3,
+      "answer": "赖氨酸；精氨酸；组氨酸",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c5-fill-5",
+      "subjectId": "food-chemistry",
+      "chapter": "第五章 蛋白质",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "维持蛋白质三级和四级结构的主要作用力是（    ）。",
+      "blanks": 1,
+      "answer": "疏水相互作用（疏水键）",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c5-fill-6",
+      "subjectId": "food-chemistry",
+      "chapter": "第五章 蛋白质",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "蛋白质胶体溶液稳定的因素是分子表面的水化膜和（    ）。",
+      "blanks": 1,
+      "answer": "同性电荷（电荷层）",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c5-fill-7",
+      "subjectId": "food-chemistry",
+      "chapter": "第五章 蛋白质",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "蛋白质二级结构中常见的有（    ）、（    ）两种形式。",
+      "blanks": 2,
+      "answer": "α-螺旋；β-折叠",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c5-fill-8",
+      "subjectId": "food-chemistry",
+      "chapter": "第五章 蛋白质",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "氨基酸处于等电点时，主要以（    ）形式存在，此时它的溶解度最小。",
+      "blanks": 1,
+      "answer": "两性离子（兼性离子）",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c5-fill-9",
+      "subjectId": "food-chemistry",
+      "chapter": "第五章 蛋白质",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "蛋白质的 α-螺旋结构，其主链上所有的羰基氧和亚氨基氢都参与了链内（    ）键的形成，因此构象相当稳定。",
+      "blanks": 1,
+      "answer": "氢",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c5-fill-10",
+      "subjectId": "food-chemistry",
+      "chapter": "第五章 蛋白质",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "在 20 种氨基酸中，能形成二硫键的氨基酸是（    ）。",
+      "blanks": 1,
+      "answer": "半胱氨酸",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c5-fill-11",
+      "subjectId": "food-chemistry",
+      "chapter": "第五章 蛋白质",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "各种蛋白质的含氮量比较恒定，平均值为（    ）左右。",
+      "blanks": 1,
+      "answer": "16%",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c5-fill-12",
+      "subjectId": "food-chemistry",
+      "chapter": "第五章 蛋白质",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "维持蛋白质二级结构的化学键主要为（    ）。",
+      "blanks": 1,
+      "answer": "氢键",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c5-fill-13",
+      "subjectId": "food-chemistry",
+      "chapter": "第五章 蛋白质",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "蛋白质的水溶液在 280nm 有强烈的吸收，主要是由于（    ）、（    ）和（    ）等氨基酸侧链基团起作用。",
+      "blanks": 3,
+      "answer": "酪氨酸；色氨酸；苯丙氨酸",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c5-fill-14",
+      "subjectId": "food-chemistry",
+      "chapter": "第五章 蛋白质",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "盐的加入使蛋白质的溶解度（    ），称为（    ）现象。当盐的加入使蛋白质的溶解度（    ），称为（    ）现象。",
+      "blanks": 4,
+      "answer": "增大（升高）；盐溶；降低（减小）；盐析",
+      "explanation": "低盐浓度下加入中性盐可增加蛋白质溶解度（盐溶现象）；高盐浓度下则使蛋白质溶解度降低而沉淀（盐析现象）。"
+    },
+    {
+      "id": "fc-c5-fill-15",
+      "subjectId": "food-chemistry",
+      "chapter": "第五章 蛋白质",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "构成天然蛋白质的三种芳香族氨基酸为（    ）、（    ）和（    ）。",
+      "blanks": 3,
+      "answer": "苯丙氨酸；酪氨酸；色氨酸",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c5-judge-1",
+      "subjectId": "food-chemistry",
+      "chapter": "第五章 蛋白质",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "蛋白质在小于等电点的 pH 溶液中，向阳极移动，而在大于等电点的 pH 溶液中向阴极移动。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "B",
+      "explanation": "pH < pI 时蛋白质带正电荷，向阴极移动；pH > pI 时带负电荷，向阳极移动。"
+    },
+    {
+      "id": "fc-c5-judge-2",
+      "subjectId": "food-chemistry",
+      "chapter": "第五章 蛋白质",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "所有蛋白质中氮元素的含量都是 16%。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "B",
+      "explanation": "蛋白质平均含氮量约为 16%，不同蛋白质存在一定差异。"
+    },
+    {
+      "id": "fc-c5-judge-3",
+      "subjectId": "food-chemistry",
+      "chapter": "第五章 蛋白质",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "变性后的蛋白质其分子质量也发生改变。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "B",
+      "explanation": "变性只破坏空间构象而不切断肽键，一级结构和相对分子质量一般不改变。"
+    },
+    {
+      "id": "fc-c5-judge-4",
+      "subjectId": "food-chemistry",
+      "chapter": "第五章 蛋白质",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "肌红蛋白和血红蛋白都具有四级结构。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "B",
+      "explanation": "肌红蛋白由单条肽链组成，只具有三级结构；血红蛋白由 4 个亚基组成，具有四级结构。"
+    },
+    {
+      "id": "fc-c5-judge-5",
+      "subjectId": "food-chemistry",
+      "chapter": "第五章 蛋白质",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "蛋白质分子中氨基酸之间是通过肽键连接的。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c5-judge-6",
+      "subjectId": "food-chemistry",
+      "chapter": "第五章 蛋白质",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "蛋白质的前体激活过程说明蛋白质的一级结构变化和蛋白质的功能无关。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "B",
+      "explanation": "前体激活通过酶切改变一级结构从而获得活性，说明一级结构决定高级结构与功能。"
+    },
+    {
+      "id": "fc-c5-judge-7",
+      "subjectId": "food-chemistry",
+      "chapter": "第五章 蛋白质",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "维持蛋白质三级结构的最重要的作用力是氢键。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "B",
+      "explanation": "维持蛋白质三级结构最主要的作用力是疏水相互作用。"
+    },
+    {
+      "id": "fc-c5-judge-8",
+      "subjectId": "food-chemistry",
+      "chapter": "第五章 蛋白质",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "蛋白质的变性是指在变性因素作用下，一级结构的改变。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "B",
+      "explanation": "变性是指空间结构（高级结构）的破坏，一级结构不改变。"
+    },
+    {
+      "id": "fc-c5-judge-9",
+      "subjectId": "food-chemistry",
+      "chapter": "第五章 蛋白质",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "高温、低温都能使蛋白质失去活性。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "B",
+      "explanation": "高温使蛋白质不可逆变性失活；低温通常仅抑制生物活性而不使蛋白质变性（部分冷敏蛋白除外）。"
+    },
+    {
+      "id": "fc-c5-judge-10",
+      "subjectId": "food-chemistry",
+      "chapter": "第五章 蛋白质",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "中性氨基酸的等电点等于 7。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "B",
+      "explanation": "中性氨基酸的等电点一般在 pH 5.0~6.3 左右，不等于 7。"
+    },
+    {
+      "id": "fc-c5-judge-11",
+      "subjectId": "food-chemistry",
+      "chapter": "第五章 蛋白质",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "蛋白质持水性与所带净电荷多少直接相关。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c5-judge-12",
+      "subjectId": "food-chemistry",
+      "chapter": "第五章 蛋白质",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "氨基酸在等电点时不带电荷。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "B",
+      "explanation": "等电点时净电荷为零，但仍以两性离子形式同时带有正、负电荷。"
+    },
+    {
+      "id": "fc-c5-judge-13",
+      "subjectId": "food-chemistry",
+      "chapter": "第五章 蛋白质",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "蛋白质变性后溶解性降低。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c5-judge-14",
+      "subjectId": "food-chemistry",
+      "chapter": "第五章 蛋白质",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "蛋白质的二级结构主要是靠氢键维持的。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c5-judge-15",
+      "subjectId": "food-chemistry",
+      "chapter": "第五章 蛋白质",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "蛋白质溶液的 pH 处于等电点，溶解度最小。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c5-single-1",
+      "subjectId": "food-chemistry",
+      "chapter": "第五章 蛋白质",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "蛋白质的平均含氮量为（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "26%"
+        },
+        {
+          "key": "B",
+          "text": "16%"
+        },
+        {
+          "key": "C",
+          "text": "26%"
+        },
+        {
+          "key": "D",
+          "text": "66%"
+        }
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c5-single-2",
+      "subjectId": "food-chemistry",
+      "chapter": "第五章 蛋白质",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "下面氨基酸属于酸性氨基酸的是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "精氨酸和赖氨酸"
+        },
+        {
+          "key": "B",
+          "text": "谷氨酸和精氨酸"
+        },
+        {
+          "key": "C",
+          "text": "谷氨酸和天冬氨酸"
+        },
+        {
+          "key": "D",
+          "text": "赖氨酸和谷氨酸"
+        }
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c5-single-3",
+      "subjectId": "food-chemistry",
+      "chapter": "第五章 蛋白质",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "蛋白质处于等电点时可使蛋白质的（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "颜色加深"
+        },
+        {
+          "key": "B",
+          "text": "表面净电荷增加"
+        },
+        {
+          "key": "C",
+          "text": "表面净电荷不变"
+        },
+        {
+          "key": "D",
+          "text": "溶解度最小"
+        }
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c5-single-4",
+      "subjectId": "food-chemistry",
+      "chapter": "第五章 蛋白质",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "蛋白质不同于氨基酸的理化性质（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "等电点"
+        },
+        {
+          "key": "B",
+          "text": "两性解离"
+        },
+        {
+          "key": "C",
+          "text": "胶体性"
+        },
+        {
+          "key": "D",
+          "text": "呈色反应"
+        }
+      ],
+      "answer": "C",
+      "explanation": "蛋白质为生物大分子，具有胶体性质，而氨基酸为小分子不具备胶体性。"
+    },
+    {
+      "id": "fc-c5-single-5",
+      "subjectId": "food-chemistry",
+      "chapter": "第五章 蛋白质",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "天然蛋白质中含有的 20 种氨基酸的结构（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "都是 L-型"
+        },
+        {
+          "key": "B",
+          "text": "都是 D-型"
+        },
+        {
+          "key": "C",
+          "text": "部分 L-型部分 D-型"
+        },
+        {
+          "key": "D",
+          "text": "除甘氨酸外都是 L-型"
+        }
+      ],
+      "answer": "D",
+      "explanation": "甘氨酸 α-碳上连有两个氢原子，无手性碳，不存在 L/D 构型。"
+    },
+    {
+      "id": "fc-c5-single-6",
+      "subjectId": "food-chemistry",
+      "chapter": "第五章 蛋白质",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "蛋白质的一级结构决定于（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "分子中的氢键"
+        },
+        {
+          "key": "B",
+          "text": "分子中的盐键"
+        },
+        {
+          "key": "C",
+          "text": "氨基酸的组成和顺序"
+        },
+        {
+          "key": "D",
+          "text": "分子内部的疏水键"
+        }
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c5-single-7",
+      "subjectId": "food-chemistry",
+      "chapter": "第五章 蛋白质",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "变性蛋白质其（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "一级结构破坏，理化性质改变"
+        },
+        {
+          "key": "B",
+          "text": "空间结构改变，理化性质不变"
+        },
+        {
+          "key": "C",
+          "text": "一级结构和空间结构同时破坏，溶解度降低"
+        },
+        {
+          "key": "D",
+          "text": "空间结构破坏，生物学活性丧失"
+        }
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c5-single-8",
+      "subjectId": "food-chemistry",
+      "chapter": "第五章 蛋白质",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "测得某一蛋白质样品的氮含量为 0.40g，则此样品约含蛋白质（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "2.00"
+        },
+        {
+          "key": "B",
+          "text": "2.50"
+        },
+        {
+          "key": "C",
+          "text": "3.00"
+        },
+        {
+          "key": "D",
+          "text": "6.25"
+        }
+      ],
+      "answer": "B",
+      "explanation": "蛋白质含量 = 0.40 × 6.25 = 2.50 g。"
+    },
+    {
+      "id": "fc-c6-fill-1",
+      "subjectId": "food-chemistry",
+      "chapter": "第六章 维生素",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "维生素 D 原和维生素 D 分子中，均含有相同的由（    ）组成的环状结构，（    ）上带有羟基及特有的共轭三烯结构。",
+      "blanks": 2,
+      "answer": "19 碳原子；3 位碳",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c6-fill-2",
+      "subjectId": "food-chemistry",
+      "chapter": "第六章 维生素",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "维生素 E 又名生育酚，为具有（    ）结构的与生育有关的维生素总称。",
+      "blanks": 1,
+      "answer": "苯并二氢吡喃",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c6-fill-3",
+      "subjectId": "food-chemistry",
+      "chapter": "第六章 维生素",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "天然的维生素 K 有两种形式，维生素 K1 和维生素 K2。（    ）仅存在于绿色植物中、如菠菜和卷心菜等叶菜中含量较多；（    ）则可由许多微生物和动物的肠道中的细菌合成。",
+      "blanks": 2,
+      "answer": "维生素 K1；维生素 K2",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c6-fill-4",
+      "subjectId": "food-chemistry",
+      "chapter": "第六章 维生素",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "维生素 B2 有氧化型和还原型两种形式，是因为维生素 B2 分子结构中异咯嗪环的（    ）和（    ）间存在共轭双键，因而容易发生氧化还原反应。",
+      "blanks": 2,
+      "answer": "C1 位；C5 位",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c6-fill-5",
+      "subjectId": "food-chemistry",
+      "chapter": "第六章 维生素",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "叶酸结构中含有（    ），如果去除这一部分，叶酸也就失去了其维生素的生理活性。",
+      "blanks": 1,
+      "answer": "谷氨酸部分",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c6-fill-6",
+      "subjectId": "food-chemistry",
+      "chapter": "第六章 维生素",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "抗坏血酸分子中（    ）上的两个烯醇式羟基极易游离而释放出 H⁺，故具有有机酸的性质。这种特殊的烯醇结构，使其很容易释放（    ）而具有还原性。",
+      "blanks": 2,
+      "answer": "C2 位和 C3 位；氢原子",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c6-fill-7",
+      "subjectId": "food-chemistry",
+      "chapter": "第六章 维生素",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "造成维生素损失的主要外界因素包括：（    ）、（    ）、（    ）等因素。",
+      "blanks": 3,
+      "answer": "食品加工或强化过程中维生素之间的相互作用；果蔬食品原料成熟度的影响；果蔬食品原料不同组织部位及收获时间等农业生产条件的影响",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c6-fill-8",
+      "subjectId": "food-chemistry",
+      "chapter": "第六章 维生素",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "现已知生物素有多种异构体，天然存在的均为（    ）异构体，并且有生物活性；（    ）生物素没有生物学活性。",
+      "blanks": 2,
+      "answer": "D 型；L 型",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c6-fill-9",
+      "subjectId": "food-chemistry",
+      "chapter": "第六章 维生素",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "硫胺素能与酸类反应形成相应的盐，硫胺素纯品大多以盐酸盐或硫酸盐的形式存在。这主要是因为硫胺素分子中含有一个具有强碱性质的（    ）。",
+      "blanks": 1,
+      "answer": "四级胺",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c6-fill-10",
+      "subjectId": "food-chemistry",
+      "chapter": "第六章 维生素",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "维生素 A 是一类由含有（    ）个碳原子构成的具有活性的不饱和碳氢化合物。其羟基可被酯化或转化为醛或酸，也能以游离醇的状态存在。",
+      "blanks": 1,
+      "answer": "20",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c6-single-1",
+      "subjectId": "food-chemistry",
+      "chapter": "第六章 维生素",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "下列食物中，人体可以获取足量维生素 D 的是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "动物的肝脏"
+        },
+        {
+          "key": "B",
+          "text": "绿叶蔬菜"
+        },
+        {
+          "key": "C",
+          "text": "矿物质水"
+        },
+        {
+          "key": "D",
+          "text": "谷类"
+        }
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c6-single-2",
+      "subjectId": "food-chemistry",
+      "chapter": "第六章 维生素",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "在米的淘洗过程中，反复搓洗主要损失的营养素是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "维生素 C"
+        },
+        {
+          "key": "B",
+          "text": "碳水化合物"
+        },
+        {
+          "key": "C",
+          "text": "蛋白质"
+        },
+        {
+          "key": "D",
+          "text": "B 族维生素"
+        }
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c6-single-3",
+      "subjectId": "food-chemistry",
+      "chapter": "第六章 维生素",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "驻守海岛边关的官兵，应多常常食用富含（ ）食品，以免出现下肢皮下出血、齿龈肿胀出血等症状。",
+      "options": [
+        {
+          "key": "A",
+          "text": "维生素 C"
+        },
+        {
+          "key": "B",
+          "text": "叶酸"
+        },
+        {
+          "key": "C",
+          "text": "尼克酸"
+        },
+        {
+          "key": "D",
+          "text": "硫胺素"
+        }
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c6-single-4",
+      "subjectId": "food-chemistry",
+      "chapter": "第六章 维生素",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "亚硝胺为一种人体致癌物，利用（ ）的氧化还原性可以阻断仲胺和亚硝酸盐在体内合成亚硝胺，以减少对人体的损害。",
+      "options": [
+        {
+          "key": "A",
+          "text": "维生素 A"
+        },
+        {
+          "key": "B",
+          "text": "叶酸"
+        },
+        {
+          "key": "C",
+          "text": "维生素 E"
+        },
+        {
+          "key": "D",
+          "text": "抗坏血酸"
+        }
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c6-single-5",
+      "subjectId": "food-chemistry",
+      "chapter": "第六章 维生素",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "食品在通常的加工烹调中，对（ ）造成的损失是最小的。",
+      "options": [
+        {
+          "key": "A",
+          "text": "尼克酸"
+        },
+        {
+          "key": "B",
+          "text": "维生素 C"
+        },
+        {
+          "key": "C",
+          "text": "维生素 A"
+        },
+        {
+          "key": "D",
+          "text": "维生素 E"
+        }
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c6-single-6",
+      "subjectId": "food-chemistry",
+      "chapter": "第六章 维生素",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "肉碱与动物体内脂肪酸代谢有关，主要功能是作为载体将长链脂肪酸从线粒体膜外输送到膜内以促进脂肪酸的 β-氧化，将脂肪代谢转变为（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "碳水化合物"
+        },
+        {
+          "key": "B",
+          "text": "蛋白质"
+        },
+        {
+          "key": "C",
+          "text": "维生素"
+        },
+        {
+          "key": "D",
+          "text": "能量"
+        }
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c6-single-7",
+      "subjectId": "food-chemistry",
+      "chapter": "第六章 维生素",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "维生素 C 存在 L 型和 D 型光学异构体，但只有（ ）生物活性最高。",
+      "options": [
+        {
+          "key": "A",
+          "text": "L-(+)-抗坏血酸"
+        },
+        {
+          "key": "B",
+          "text": "L-(-)-异抗坏血酸"
+        },
+        {
+          "key": "C",
+          "text": "D-(+)-抗坏血酸"
+        },
+        {
+          "key": "D",
+          "text": "D-(-)-异抗坏血酸"
+        }
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c6-single-8",
+      "subjectId": "food-chemistry",
+      "chapter": "第六章 维生素",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "一些糖类，特别是一些还原糖，可以与具有（ ）的维生素发生氧化-还原反应，从而影响这些维生素的稳定性。",
+      "options": [
+        {
+          "key": "A",
+          "text": "氧化性"
+        },
+        {
+          "key": "B",
+          "text": "还原性"
+        },
+        {
+          "key": "C",
+          "text": "环状结构"
+        },
+        {
+          "key": "D",
+          "text": "异构体"
+        }
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c6-single-9",
+      "subjectId": "food-chemistry",
+      "chapter": "第六章 维生素",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "维生素 A1 结构中存在共轭双键，有多种顺、反立体异构体。天然食物中的维生素 A1 主要是（ ）结构，生物效价最高。",
+      "options": [
+        {
+          "key": "A",
+          "text": "全反式"
+        },
+        {
+          "key": "B",
+          "text": "全顺式"
+        },
+        {
+          "key": "C",
+          "text": "环状"
+        },
+        {
+          "key": "D",
+          "text": "顺反交错"
+        }
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c6-single-10",
+      "subjectId": "food-chemistry",
+      "chapter": "第六章 维生素",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "维生素 E 按其结构可分为生育酚和（ ）两大类，每类又可分为 α、β、γ 和 δ 4 种不同的构型，共计 8 种化合物。",
+      "options": [
+        {
+          "key": "A",
+          "text": "生育烯酚"
+        },
+        {
+          "key": "B",
+          "text": "生育三烯酚"
+        },
+        {
+          "key": "C",
+          "text": "生育一烯酚"
+        },
+        {
+          "key": "D",
+          "text": "生育二烯酚"
+        }
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c6-judge-1",
+      "subjectId": "food-chemistry",
+      "chapter": "第六章 维生素",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "维生素 D 易发生氧化，主要是因为其分子中含有不饱和双键，特别是有空气存在的情况下。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c6-judge-2",
+      "subjectId": "food-chemistry",
+      "chapter": "第六章 维生素",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "细胞上的磷脂中的不饱和脂肪酸，会形成过氧化自由基；维生素 E 则可与之反应，从而保护细胞不被氧化。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c6-judge-3",
+      "subjectId": "food-chemistry",
+      "chapter": "第六章 维生素",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "胆碱是生物体组织中乙酰胆碱、卵磷脂和神经磷脂的组成部分，具有强碱性，在空气中易吸收水和二氧化碳。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c6-judge-4",
+      "subjectId": "food-chemistry",
+      "chapter": "第六章 维生素",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "叶酸对光不稳定，会发生分解，从而失去生理活性；当微量核黄素存在时会加速叶酸的光分解。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c6-judge-5",
+      "subjectId": "food-chemistry",
+      "chapter": "第六章 维生素",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "果蔬在清洗、整理以及在切分、水洗过程中，水溶性维生素损失较多。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c6-judge-6",
+      "subjectId": "food-chemistry",
+      "chapter": "第六章 维生素",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "脂溶性维生素和水溶性维生素的加工稳定性有所不同，脂溶性维生素一般比水溶性维生素对热比较稳定。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c6-judge-7",
+      "subjectId": "food-chemistry",
+      "chapter": "第六章 维生素",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "泛酸、维生素 B12、叶酸对酸敏感，在酸性环境中容易失去活性。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c6-judge-8",
+      "subjectId": "food-chemistry",
+      "chapter": "第六章 维生素",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "微量元素引起的氧化还原反应对维生素的稳定性有破坏作用。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c6-judge-9",
+      "subjectId": "food-chemistry",
+      "chapter": "第六章 维生素",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "维生素 K 是脂溶性萘醌类的衍生物，其基本结构为 2-甲基-1,4-萘醌。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c6-judge-10",
+      "subjectId": "food-chemistry",
+      "chapter": "第六章 维生素",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "维生素 E 具有抗氧化的作用，对酸、热都很稳定，对碱不稳定。食品在加工和贮藏过程中会引起维生素 E 大量损失。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c7-fill-1",
+      "subjectId": "food-chemistry",
+      "chapter": "第七章 矿物质",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "矿物质元素根据其在人体内的含量水平和人体需要量的不同，习惯上可分为（    ）和（    ）两大类。",
+      "blanks": 2,
+      "answer": "常量元素；微量元素",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c7-fill-2",
+      "subjectId": "food-chemistry",
+      "chapter": "第七章 矿物质",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "一般用于测定食品中矿物质元素的生物利用率的方法主要有（    ）、（    ）、（    ）和（    ）。其中（    ）是一种理想的方法。",
+      "blanks": 5,
+      "answer": "化学平衡法；生物测定法；体外试验法；同位素示踪法；同位素示踪法",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c7-fill-3",
+      "subjectId": "food-chemistry",
+      "chapter": "第七章 矿物质",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "食品中的许多（    ）可以与食品中的（    ）呈配位结合，形成（    ）或（    ）。",
+      "blanks": 4,
+      "answer": "金属离子；有机分子；配合物；螯合物",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c7-fill-4",
+      "subjectId": "food-chemistry",
+      "chapter": "第七章 矿物质",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "影响食品中矿物质元素的营养性或有害性的因素主要有（    ）、（    ）、（    ）、（    ）。",
+      "blanks": 4,
+      "answer": "自身含量；微量元素的价态；微量元素的化学形态；微量元素之间的协同效应或拮抗作用",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c7-fill-5",
+      "subjectId": "food-chemistry",
+      "chapter": "第七章 矿物质",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "影响食品中矿物质元素溶解性主要因素有（    ）、（    ）、（    ）。一般来说，食品的 pH 值越（    ），矿物质元素的溶解性越高。",
+      "blanks": 4,
+      "answer": "元素的自身性质；食品的 pH 值；食品的构成；低",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c7-single-1",
+      "subjectId": "food-chemistry",
+      "chapter": "第七章 矿物质",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "下列哪种元素不属于生命必需元素（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "铁"
+        },
+        {
+          "key": "B",
+          "text": "铜"
+        },
+        {
+          "key": "C",
+          "text": "锑"
+        },
+        {
+          "key": "D",
+          "text": "镍"
+        }
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c7-single-2",
+      "subjectId": "food-chemistry",
+      "chapter": "第七章 矿物质",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "下面哪种不是有毒元素（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "镉"
+        },
+        {
+          "key": "B",
+          "text": "汞"
+        },
+        {
+          "key": "C",
+          "text": "砷"
+        },
+        {
+          "key": "D",
+          "text": "铬"
+        }
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c7-single-3",
+      "subjectId": "food-chemistry",
+      "chapter": "第七章 矿物质",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "矿物质元素根据其在人体内的含量和人体需要量的不同，习惯上分为常量元素和微量元素，下述这些元素中属于微量元素的是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "钾"
+        },
+        {
+          "key": "B",
+          "text": "磷"
+        },
+        {
+          "key": "C",
+          "text": "钙"
+        },
+        {
+          "key": "D",
+          "text": "锰"
+        }
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c7-single-4",
+      "subjectId": "food-chemistry",
+      "chapter": "第七章 矿物质",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "下面关于矿物质元素铁的营养性质描述有误的是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "血红素铁的吸收率比非血红素铁高"
+        },
+        {
+          "key": "B",
+          "text": "Fe 过多会抑制 Zn 和 Mn 的吸收"
+        },
+        {
+          "key": "C",
+          "text": "Fe²⁺难溶，不利于吸收，而 Fe³⁺易于吸收"
+        },
+        {
+          "key": "D",
+          "text": "维生素 C 有利于 Fe 的吸收"
+        }
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c7-single-5",
+      "subjectId": "food-chemistry",
+      "chapter": "第七章 矿物质",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "下列元素属于有害元素的是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Fe"
+        },
+        {
+          "key": "B",
+          "text": "Al"
+        },
+        {
+          "key": "C",
+          "text": "Co"
+        },
+        {
+          "key": "D",
+          "text": "Cd"
+        }
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c7-single-6",
+      "subjectId": "food-chemistry",
+      "chapter": "第七章 矿物质",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "下面哪个选项不属于生命必需元素的特征（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "生命体必须通过饮食获取"
+        },
+        {
+          "key": "B",
+          "text": "具有特定的生理功能，其他元素不能完全代替"
+        },
+        {
+          "key": "C",
+          "text": "含量很少时对生命体生理活动有益，但摄入量稍大时会表现出有害性"
+        },
+        {
+          "key": "D",
+          "text": "在同一物种中特定元素的含量范围相似"
+        }
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c7-judge-1",
+      "subjectId": "food-chemistry",
+      "chapter": "第七章 矿物质",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "除了 C、H、O 以外，其他元素都称为矿物质，也称无机盐或灰分。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c7-judge-2",
+      "subjectId": "food-chemistry",
+      "chapter": "第七章 矿物质",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "矿物质在体内能维持细胞的渗透压及机体的酸碱平衡。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c7-judge-3",
+      "subjectId": "food-chemistry",
+      "chapter": "第七章 矿物质",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "维生素 D 有助于钙的吸收。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c7-judge-4",
+      "subjectId": "food-chemistry",
+      "chapter": "第七章 矿物质",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "Fe³⁺比 Fe²⁺更易被人体吸收。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c7-judge-5",
+      "subjectId": "food-chemistry",
+      "chapter": "第七章 矿物质",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "维生素 C 能促进铁的吸收。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c7-judge-6",
+      "subjectId": "food-chemistry",
+      "chapter": "第七章 矿物质",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "加工过程会导致食品中矿物质的含量减少，营养降低。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c7-judge-7",
+      "subjectId": "food-chemistry",
+      "chapter": "第七章 矿物质",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "食品灼烧完全后残留的总灰分就是食品中矿物质含量。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c7-judge-8",
+      "subjectId": "food-chemistry",
+      "chapter": "第七章 矿物质",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "维生素 C、植酸盐、磷酸盐都不利于铁的吸收。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c7-judge-9",
+      "subjectId": "food-chemistry",
+      "chapter": "第七章 矿物质",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "过多的铁会抑制锌、锰的吸收。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c7-judge-10",
+      "subjectId": "food-chemistry",
+      "chapter": "第七章 矿物质",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "谷物碾磨会造成大量的矿物质元素的损失，而且磨得越细，损失越大。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c7-term-1",
+      "subjectId": "food-chemistry",
+      "chapter": "第七章 矿物质",
+      "type": "term",
+      "typeLabel": "名词解释",
+      "stem": "矿物质元素",
+      "answer": "也称为灰分或无机盐，传统上是指动植物体经过灰化之后剩余的成分，食品中的矿物质通常指食品中除去以有机化合物形式出现的 C、H、O、N 之外的无机元素成分。",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c7-term-2",
+      "subjectId": "food-chemistry",
+      "chapter": "第七章 矿物质",
+      "type": "term",
+      "typeLabel": "名词解释",
+      "stem": "同位素示踪法",
+      "answer": "是指用标记的矿物质元素喂养受试动物，通过仪器测定，可追踪标记矿物质元素的吸收、代谢等情况。",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c7-term-3",
+      "subjectId": "food-chemistry",
+      "chapter": "第七章 矿物质",
+      "type": "term",
+      "typeLabel": "名词解释",
+      "stem": "Lewis 酸和 Lewis 碱",
+      "answer": "酸碱的电子论定义为，任何分子、基团或离子，只要具有接受电子对的空轨道则称为酸，碱则是指所有含有可以给予电子对的分子、基团或离子。为了划清不同理论的酸碱，一般将电子论定义的酸和碱称为 Lewis 酸和 Lewis 碱。",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c7-term-4",
+      "subjectId": "food-chemistry",
+      "chapter": "第七章 矿物质",
+      "type": "term",
+      "typeLabel": "名词解释",
+      "stem": "螯合物",
+      "answer": "一种多齿配位体以多个配位键与一个金属离子相结合，在空间上形成以金属离子为中心的环状结构的配合物称为螯合物。",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c7-short-1",
+      "subjectId": "food-chemistry",
+      "chapter": "第七章 矿物质",
+      "type": "short",
+      "typeLabel": "简答题",
+      "stem": "简要介绍食品中矿物质元素的营养性表现在哪几个方面？",
+      "answer": "① 是机体的重要组成部分；\n② 维持细胞的渗透压及机体的酸碱平衡；\n③ 保持神经、肌肉的兴奋性；\n④ 对机体具有特殊的生理作用。",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c7-short-2",
+      "subjectId": "food-chemistry",
+      "chapter": "第七章 矿物质",
+      "type": "short",
+      "typeLabel": "简答题",
+      "stem": "从分子水平看，食品中有害金属元素对生物体的毒性主要表现在哪些方面？",
+      "answer": "① 有害矿物质元素取代生物体中某些活性大分子中的必需元素；\n② 有害矿物质元素影响并改变生物大分子活性部位所具有的特定空间构象，使生物大分子失去原有的生物活性；\n③ 有害矿物质元素能影响生物大分子的重要功能基团，从而影响其生理功能。",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c7-short-3",
+      "subjectId": "food-chemistry",
+      "chapter": "第七章 矿物质",
+      "type": "short",
+      "typeLabel": "简答题",
+      "stem": "根据微量元素在人体中发挥的作用不同可将其分为哪三种类型？",
+      "answer": "① 生命必需元素：是生命体正常代谢所需的营养成分，具有重要的营养作用，如铁、锌、锰、铜等，在膳食中的不足将导致缺乏症的产生，但如果过量摄入也能产生毒性作用。\n② 通常存在于生物体中，但是否属于生命必需元素目前证据不足或有争议，如镍、硅、铝、硼等。\n③ 有害元素：在很低的含量时便表现出对人体的毒害作用，如汞、砷、铅、镉、锑等。",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c7-short-4",
+      "subjectId": "food-chemistry",
+      "chapter": "第七章 矿物质",
+      "type": "short",
+      "typeLabel": "简答题",
+      "stem": "影响食品中矿物质元素含量的因素主要有哪些？",
+      "answer": "① 食品原料生产对食品中矿物质元素含量的影响：植物源食品中矿物质元素的含量受到品种、土壤类型、水肥管理、杀虫剂、农药、杀菌剂等的影响；动物源食品中矿物质元素的含量受到品种、环境、饲料等因素的影响。\n② 加工对食品矿物质元素含量的影响：影响因素包括加工预处理、加工工艺、加工方法、添加矿物质营养强化剂等。\n③ 贮藏方式对食品中矿物质元素含量的影响：影响因素有食品与包装材料的接触等。",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c7-essay-1",
+      "subjectId": "food-chemistry",
+      "chapter": "第七章 矿物质",
+      "type": "essay",
+      "typeLabel": "论述题",
+      "stem": "试述影响矿物质元素溶解性的因素？",
+      "answer": "① 食品中各种矿物质元素的溶解性与它们本身的性质有关：ⅠA 和 ⅦA 族元素在食品中主要以游离的离子形式存在，这些离子在水中的溶解度很高，并且与大多数配位体的作用力很弱，因此在水溶液中主要以游离的离子形式存在，而其他大多数元素则以配合物、螯合物或含氧阴离子的形式存在。\n② 食品中各种矿物质元素的溶解性受 pH 值的影响：食品的 pH 值愈低，矿物质元素的溶解性就愈高。\n③ 与食品的构成有关：食品中的蛋白质、氨基酸、有机酸、核酸、肽和糖等可与矿物质元素形成不同类型的配合物，从而有利于矿物质元素的溶解，如草酸钙难溶于水，但氨基酸钙配合物的溶解性就高得多。同样有一些配体与金属元素会形成难溶性配合物，如柠檬酸钠可以用来治疗铅中毒，因为柠檬酸可与铅形成难溶性配合物。",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c8-fill-1",
+      "subjectId": "food-chemistry",
+      "chapter": "第八章 酶",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "Ca²⁺是 α-淀粉酶的（    ）剂，α-淀粉酶能水解（    ）糖苷键。",
+      "blanks": 2,
+      "answer": "激活（稳定）；α-1,4-",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c8-fill-2",
+      "subjectId": "food-chemistry",
+      "chapter": "第八章 酶",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "α-淀粉酶、β-淀粉酶、葡萄糖淀粉酶的最适 pH 都偏（    ）性。",
+      "blanks": 1,
+      "answer": "酸",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c8-fill-3",
+      "subjectId": "food-chemistry",
+      "chapter": "第八章 酶",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "不能水解 α-1,6-糖苷键的淀粉酶包括（    ）、（    ）。",
+      "blanks": 2,
+      "answer": "α-淀粉酶；β-淀粉酶",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c8-fill-4",
+      "subjectId": "food-chemistry",
+      "chapter": "第八章 酶",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "水解糖原、支链淀粉中的 α-1,6-糖苷键的酶类总称为（    ）。",
+      "blanks": 1,
+      "answer": "脱支酶（如异淀粉酶、普鲁兰酶）",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c8-fill-5",
+      "subjectId": "food-chemistry",
+      "chapter": "第八章 酶",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "在食品工业中应用较广的植物蛋白酶有（    ）、（    ）和（    ）。它们结构中均含有（    ）基，在食品加工中主要用于（    ）、（    ）。",
+      "blanks": 6,
+      "answer": "木瓜蛋白酶；菠萝蛋白酶；无花果蛋白酶；巯（-SH）；肉类嫩化；啤酒澄清",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c8-fill-6",
+      "subjectId": "food-chemistry",
+      "chapter": "第八章 酶",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "α-淀粉酶、果胶酶、过氧化物酶、转化酶（蔗糖酶）中不属于糖酶的是（    ）。",
+      "blanks": 1,
+      "answer": "过氧化物酶",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c8-fill-7",
+      "subjectId": "food-chemistry",
+      "chapter": "第八章 酶",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "蛋白酶根据作用方式可以分为（    ）、（    ）。",
+      "blanks": 2,
+      "answer": "内切蛋白酶；外切蛋白酶（肽链端解酶）",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c8-fill-8",
+      "subjectId": "food-chemistry",
+      "chapter": "第八章 酶",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "具有活性的多酚氧化酶其结构中必须含有的金属离子是（    ）。",
+      "blanks": 1,
+      "answer": "铜离子（Cu²⁺）",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c8-fill-9",
+      "subjectId": "food-chemistry",
+      "chapter": "第八章 酶",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "葡萄糖氧化酶作用的底物是（    ），作用后形成的产物是（    ）。",
+      "blanks": 2,
+      "answer": "β-D-葡萄糖（和 O₂）；D-葡萄糖酸-δ-内酯（或葡萄糖酸）和 H₂O₂",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c8-fill-10",
+      "subjectId": "food-chemistry",
+      "chapter": "第八章 酶",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "固定化的葡萄糖异构酶用于生产高果糖玉米糖浆，它可以使（    ）糖转化为（    ）糖。",
+      "blanks": 2,
+      "answer": "葡萄；果",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c8-judge-1",
+      "subjectId": "food-chemistry",
+      "chapter": "第八章 酶",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "酶是具有催化活性的蛋白质，酶的蛋白质含量越高，其活性也越高。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "B",
+      "explanation": "酶活性取决于有效酶浓度及环境条件（温度、pH、激活剂/抑制剂、是否变性等），并非总蛋白含量越高活性越高。"
+    },
+    {
+      "id": "fc-c8-judge-2",
+      "subjectId": "food-chemistry",
+      "chapter": "第八章 酶",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "酶催化能力的大小用酶活力表示。酶活力大小实际是通过酶促反应的速率来表示。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c8-judge-3",
+      "subjectId": "food-chemistry",
+      "chapter": "第八章 酶",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "酶活力的大小用“酶活力单位”表示，不同酶的酶活力单位标准不同；酶活力的国际单位不管是 IU，还是 Kat，实际是规定了统一的计量时间和反应底物的量，便于比较。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c8-judge-4",
+      "subjectId": "food-chemistry",
+      "chapter": "第八章 酶",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "由于酶的催化能力受外界条件的影响，所以表示酶活力大小时一般应注明温度及 pH 条件。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c8-judge-5",
+      "subjectId": "food-chemistry",
+      "chapter": "第八章 酶",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "酶活力与底物浓度无关。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "B",
+      "explanation": "在未达到酶饱和之前，酶促反应速率随底物浓度增大而增大。"
+    },
+    {
+      "id": "fc-c8-single-1",
+      "subjectId": "food-chemistry",
+      "chapter": "第八章 酶",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "下列哪一种酶不属于糖酶（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "α-淀粉酶"
+        },
+        {
+          "key": "B",
+          "text": "转化酶"
+        },
+        {
+          "key": "C",
+          "text": "果胶酶"
+        },
+        {
+          "key": "D",
+          "text": "过氧化物酶"
+        }
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c8-single-2",
+      "subjectId": "food-chemistry",
+      "chapter": "第八章 酶",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "下列何种不属于催化果胶解聚的酶（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "聚甲基半乳糖醛酸酶"
+        },
+        {
+          "key": "B",
+          "text": "果胶裂解酶"
+        },
+        {
+          "key": "C",
+          "text": "果胶酯酶"
+        },
+        {
+          "key": "D",
+          "text": "果胶酸裂解酶"
+        }
+      ],
+      "answer": "C",
+      "explanation": "果胶酯酶催化果胶脱甲酯生成果胶酸，属于酯酶而非解聚糖苷键的解聚酶。"
+    },
+    {
+      "id": "fc-c8-single-3",
+      "subjectId": "food-chemistry",
+      "chapter": "第八章 酶",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "一般认为与果蔬质构直接有关的酶是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "蛋白酶"
+        },
+        {
+          "key": "B",
+          "text": "脂肪氧合酶"
+        },
+        {
+          "key": "C",
+          "text": "果胶酶"
+        },
+        {
+          "key": "D",
+          "text": "多酚氧化酶"
+        }
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c8-single-4",
+      "subjectId": "food-chemistry",
+      "chapter": "第八章 酶",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "导致水果和蔬菜中色素变化有三个关键性的酶，但下列（ ）除外。",
+      "options": [
+        {
+          "key": "A",
+          "text": "脂肪氧合酶"
+        },
+        {
+          "key": "B",
+          "text": "多酚氧化酶"
+        },
+        {
+          "key": "C",
+          "text": "叶绿素酶"
+        },
+        {
+          "key": "D",
+          "text": "果胶酯酶"
+        }
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c8-single-5",
+      "subjectId": "food-chemistry",
+      "chapter": "第八章 酶",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "马铃薯发生酶促褐变的主要底物是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "L-酪氨酸"
+        },
+        {
+          "key": "B",
+          "text": "绿原酸"
+        },
+        {
+          "key": "C",
+          "text": "苯酚"
+        },
+        {
+          "key": "D",
+          "text": "儿茶酚"
+        }
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c8-single-6",
+      "subjectId": "food-chemistry",
+      "chapter": "第八章 酶",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "多酚氧化酶是一种结合酶，它含有的辅基是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "铁离子"
+        },
+        {
+          "key": "B",
+          "text": "铜离子"
+        },
+        {
+          "key": "C",
+          "text": "锌离子"
+        },
+        {
+          "key": "D",
+          "text": "镁离子"
+        }
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c8-single-7",
+      "subjectId": "food-chemistry",
+      "chapter": "第八章 酶",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "在大多数情况下，多酚氧化酶的最适 pH 是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "3~5"
+        },
+        {
+          "key": "B",
+          "text": "4~7"
+        },
+        {
+          "key": "C",
+          "text": "6~8"
+        },
+        {
+          "key": "D",
+          "text": "7~9"
+        }
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c8-single-8",
+      "subjectId": "food-chemistry",
+      "chapter": "第八章 酶",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "多酚氧化酶催化生成的醌类化合物进一步氧化和聚合形成黑色素，它对下列何种食物是有益的（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "蘑菇"
+        },
+        {
+          "key": "B",
+          "text": "虾"
+        },
+        {
+          "key": "C",
+          "text": "桃"
+        },
+        {
+          "key": "D",
+          "text": "葡萄干"
+        }
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c8-single-9",
+      "subjectId": "food-chemistry",
+      "chapter": "第八章 酶",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "肉类嫩化剂最常用的酶制剂是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "胰蛋白酶"
+        },
+        {
+          "key": "B",
+          "text": "胰脂酶"
+        },
+        {
+          "key": "C",
+          "text": "木瓜蛋白酶"
+        },
+        {
+          "key": "D",
+          "text": "弹性蛋白酶"
+        }
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c8-single-10",
+      "subjectId": "food-chemistry",
+      "chapter": "第八章 酶",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "固定化葡萄糖异构酶被用于玉米糖浆的生产，它的作用是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "将果糖异构成葡萄糖"
+        },
+        {
+          "key": "B",
+          "text": "将半乳糖异构成葡萄糖"
+        },
+        {
+          "key": "C",
+          "text": "将葡萄糖异构成果糖"
+        },
+        {
+          "key": "D",
+          "text": "将甘露糖异构成葡萄糖"
+        }
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c8-single-11",
+      "subjectId": "food-chemistry",
+      "chapter": "第八章 酶",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "莲藕发生酶促褐变的主要底物是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "L-酪氨酸"
+        },
+        {
+          "key": "B",
+          "text": "绿原酸"
+        },
+        {
+          "key": "C",
+          "text": "苯酚"
+        },
+        {
+          "key": "D",
+          "text": "儿茶素"
+        }
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c8-single-12",
+      "subjectId": "food-chemistry",
+      "chapter": "第八章 酶",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "茶叶发生酶促褐变的主要底物是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "L-酪氨酸"
+        },
+        {
+          "key": "B",
+          "text": "绿原酸"
+        },
+        {
+          "key": "C",
+          "text": "苯酚"
+        },
+        {
+          "key": "D",
+          "text": "儿茶素"
+        }
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c12-fill-1",
+      "subjectId": "food-chemistry",
+      "chapter": "第十二章 食品添加剂",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "按来源分，食品添加剂可分为（    ）和（    ）两类。",
+      "blanks": 2,
+      "answer": "天然食品添加剂；人工化学合成品",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c12-fill-2",
+      "subjectId": "food-chemistry",
+      "chapter": "第十二章 食品添加剂",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "微生物引起食品变质一般可分为：（    ）、（    ）、（    ）。",
+      "blanks": 3,
+      "answer": "细菌造成的食品腐败；霉菌导致的食品霉变；酵母引起的食品发酵",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c12-fill-3",
+      "subjectId": "food-chemistry",
+      "chapter": "第十二章 食品添加剂",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "毒理学试验通常分为（    ）、（    ）、（    ）、（    ）四个阶段。",
+      "blanks": 4,
+      "answer": "急性毒性试验；遗传毒性试验、传统致畸试验、30 天喂养试验；亚慢性毒性试验；慢性毒性试验",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c12-fill-4",
+      "subjectId": "food-chemistry",
+      "chapter": "第十二章 食品添加剂",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "从食品漂白剂的作用机理看，漂白剂可以分为（    ）和（    ）两大类。",
+      "blanks": 2,
+      "answer": "还原性漂白剂；氧化性漂白剂",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c12-fill-5",
+      "subjectId": "food-chemistry",
+      "chapter": "第十二章 食品添加剂",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "鲜味剂的种类很多，按来源分成（    ）、（    ）、（    ）、（    ）四类。",
+      "blanks": 4,
+      "answer": "动物性鲜味剂；植物性鲜味剂；微生物鲜味剂；化学合成鲜味剂",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c12-fill-6",
+      "subjectId": "food-chemistry",
+      "chapter": "第十二章 食品添加剂",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "食用香料按组成可分为（    ）、（    ）两类。",
+      "blanks": 2,
+      "answer": "单体香料；调和香料",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c12-fill-7",
+      "subjectId": "food-chemistry",
+      "chapter": "第十二章 食品添加剂",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "食品增稠剂按来源可分为（    ）、（    ）、（    ）、（    ）。",
+      "blanks": 4,
+      "answer": "动物性增稠剂；植物性增稠剂；微生物增稠剂；酶处理生成胶",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c12-fill-8",
+      "subjectId": "food-chemistry",
+      "chapter": "第十二章 食品添加剂",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "山梨酸是使用最多的防腐剂，它对（    ）、（    ）和（    ）的生长发育起抑制作用，而对（    ）几乎无效。山梨酸为酸性防腐剂，适用于 pH 值在（    ）以下的食品防腐。",
+      "blanks": 5,
+      "answer": "霉菌；酵母菌；好氧细菌；厌氧芽孢形成菌、嗜酸杆菌；5.5",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c12-single-1",
+      "subjectId": "food-chemistry",
+      "chapter": "第十二章 食品添加剂",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "膨松剂能使食品内部（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "形成致密多孔组织"
+        },
+        {
+          "key": "B",
+          "text": "降低表面张力"
+        },
+        {
+          "key": "C",
+          "text": "形成均匀分散体"
+        },
+        {
+          "key": "D",
+          "text": "结构稳定"
+        }
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c12-single-2",
+      "subjectId": "food-chemistry",
+      "chapter": "第十二章 食品添加剂",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "柠檬油属于（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "防腐剂"
+        },
+        {
+          "key": "B",
+          "text": "增稠剂"
+        },
+        {
+          "key": "C",
+          "text": "香料"
+        },
+        {
+          "key": "D",
+          "text": "色素"
+        }
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c12-single-3",
+      "subjectId": "food-chemistry",
+      "chapter": "第十二章 食品添加剂",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "以下哪项不属于天然香料（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "香兰素"
+        },
+        {
+          "key": "B",
+          "text": "乙基香兰素"
+        },
+        {
+          "key": "C",
+          "text": "麦芽酚"
+        },
+        {
+          "key": "D",
+          "text": "香叶醇"
+        }
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c12-single-4",
+      "subjectId": "food-chemistry",
+      "chapter": "第十二章 食品添加剂",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "苯甲酸的最适 pH 范围为（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "2.5~4.0"
+        },
+        {
+          "key": "B",
+          "text": "2.0~3.0"
+        },
+        {
+          "key": "C",
+          "text": "3.0~5.0"
+        },
+        {
+          "key": "D",
+          "text": "6.5~8.0"
+        }
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c12-single-5",
+      "subjectId": "food-chemistry",
+      "chapter": "第十二章 食品添加剂",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "山梨酸的防腐效果随 pH 值升高而（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "升高"
+        },
+        {
+          "key": "B",
+          "text": "降低"
+        },
+        {
+          "key": "C",
+          "text": "不变"
+        },
+        {
+          "key": "D",
+          "text": "无规律"
+        }
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c12-single-6",
+      "subjectId": "food-chemistry",
+      "chapter": "第十二章 食品添加剂",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "苯甲酸为常用的防腐剂之一，它对（ ）很有效，对（ ）效果较差。",
+      "options": [
+        {
+          "key": "A",
+          "text": "霉菌和细菌；酵母菌"
+        },
+        {
+          "key": "B",
+          "text": "真菌；细菌"
+        },
+        {
+          "key": "C",
+          "text": "酵母和细菌；霉菌"
+        },
+        {
+          "key": "D",
+          "text": "酵母和霉菌；细菌"
+        }
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c12-single-7",
+      "subjectId": "food-chemistry",
+      "chapter": "第十二章 食品添加剂",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "山梨酸是使用最多的防腐剂，它对（ ）的生长发育起抑制作用。",
+      "options": [
+        {
+          "key": "A",
+          "text": "霉菌和细菌和酵母"
+        },
+        {
+          "key": "B",
+          "text": "霉菌、酵母菌和好氧细菌"
+        },
+        {
+          "key": "C",
+          "text": "酵母、细菌和霉菌"
+        },
+        {
+          "key": "D",
+          "text": "酵母、霉菌和细菌"
+        }
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c12-single-8",
+      "subjectId": "food-chemistry",
+      "chapter": "第十二章 食品添加剂",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "尼泊金酯对（ ）很有效，对（ ）无作用。",
+      "options": [
+        {
+          "key": "A",
+          "text": "霉菌和细菌；酵母菌"
+        },
+        {
+          "key": "B",
+          "text": "真菌；细菌"
+        },
+        {
+          "key": "C",
+          "text": "酵母和细菌；霉菌"
+        },
+        {
+          "key": "D",
+          "text": "酵母和霉菌；细菌"
+        }
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c12-single-9",
+      "subjectId": "food-chemistry",
+      "chapter": "第十二章 食品添加剂",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "乳酸链球菌的抑菌 pH 范围为（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "2.5~4.0"
+        },
+        {
+          "key": "B",
+          "text": "2.0~2.5"
+        },
+        {
+          "key": "C",
+          "text": "6.5~6.8"
+        },
+        {
+          "key": "D",
+          "text": "6.5~7.0"
+        }
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c12-single-10",
+      "subjectId": "food-chemistry",
+      "chapter": "第十二章 食品添加剂",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "纳他霉素非常稳定，（ ）可以不影响其活性。",
+      "options": [
+        {
+          "key": "A",
+          "text": "紫外线"
+        },
+        {
+          "key": "B",
+          "text": "瞬间高温"
+        },
+        {
+          "key": "C",
+          "text": "氧化剂"
+        },
+        {
+          "key": "D",
+          "text": "重金属"
+        }
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c12-single-11",
+      "subjectId": "food-chemistry",
+      "chapter": "第十二章 食品添加剂",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "以下不属于抗氧化剂的是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "司盘"
+        },
+        {
+          "key": "B",
+          "text": "茶多酚"
+        },
+        {
+          "key": "C",
+          "text": "抗坏血酸"
+        },
+        {
+          "key": "D",
+          "text": "没食子酸丙酯"
+        }
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c12-single-12",
+      "subjectId": "food-chemistry",
+      "chapter": "第十二章 食品添加剂",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "下列哪项为水溶性抗氧化剂（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "没食子酸丙酯（PG）"
+        },
+        {
+          "key": "B",
+          "text": "叔丁基对羟基茴香醚（BHA）"
+        },
+        {
+          "key": "C",
+          "text": "植酸"
+        },
+        {
+          "key": "D",
+          "text": "叔丁基对苯二酚"
+        }
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": "fc-c12-single-13",
+      "subjectId": "food-chemistry",
+      "chapter": "第十二章 食品添加剂",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "茶多酚抗氧化作用主要成分是儿茶素，包括表没食子酸酯（EGCG）、表没食子儿茶素（EGC）、表儿茶素没食子酸酯（ECG）、表儿茶素（EC），抗氧化能力顺序为（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "EGCG>EC>ECG>EGC"
+        },
+        {
+          "key": "B",
+          "text": "EGCG>ECG>EGC>EC"
+        },
+        {
+          "key": "C",
+          "text": "EGCG>EGC>ECG>EC"
+        },
+        {
+          "key": "D",
+          "text": "EGC>EGCG>ECG>EC"
+        }
+      ],
+      "answer": "C",
+      "explanation": ""
+    }
+  ]
+}

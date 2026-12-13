@@ -1,0 +1,1520 @@
+{
+  "id": "intro-biotech",
+  "name": "生物技术导论",
+  "subtitle": "总复习题库",
+  "chapters": [
+    "总复习题库"
+  ],
+  "questions": [
+    {
+      "id": "ib-single-1",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "现代生物技术诞生的标志是 1973 年（ ）实现细菌间遗传物质的人工重组。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Avery"
+        },
+        {
+          "key": "B",
+          "text": "Watson 和 Crick"
+        },
+        {
+          "key": "C",
+          "text": "Cohen 等"
+        },
+        {
+          "key": "D",
+          "text": "Khorana"
+        }
+      ],
+      "answer": "C",
+      "explanation": "1973 年 Cohen 等实现细菌间遗传物质的人工重组，是第一例成功的 DNA 重组。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-single-2",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "生物技术中处于核心地位、被称为 DNA 重组技术的是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "基因工程"
+        },
+        {
+          "key": "B",
+          "text": "细胞工程"
+        },
+        {
+          "key": "C",
+          "text": "发酵工程"
+        },
+        {
+          "key": "D",
+          "text": "酶工程"
+        }
+      ],
+      "answer": "A",
+      "explanation": "基因工程处于现代生物技术的核心地位。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-single-3",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "下列不属于基因工程理论依据的是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "不同基因具有相同的遗传物质"
+        },
+        {
+          "key": "B",
+          "text": "基因可以从 DNA 上切割下来并发生转移"
+        },
+        {
+          "key": "C",
+          "text": "遗传密码是通用的"
+        },
+        {
+          "key": "D",
+          "text": "所引入的基因必须整合到宿主染色体上才能复制"
+        }
+      ],
+      "answer": "D",
+      "explanation": "质粒等载体可独立于染色体复制，并非必须整合。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-single-4",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "PCR 反应三步循环的正确顺序是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "延伸—变性—复性"
+        },
+        {
+          "key": "B",
+          "text": "复性—变性—延伸"
+        },
+        {
+          "key": "C",
+          "text": "变性—复性（退火）—延伸"
+        },
+        {
+          "key": "D",
+          "text": "变性—延伸—复性"
+        }
+      ],
+      "answer": "C",
+      "explanation": "先高温变性解链，再降温复性使引物杂交，最后适温延伸。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-single-5",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "下列不属于基因克隆载体必备条件的是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "具有一个或多个克隆位点"
+        },
+        {
+          "key": "B",
+          "text": "进入受体细胞后能复制"
+        },
+        {
+          "key": "C",
+          "text": "含有标记基因"
+        },
+        {
+          "key": "D",
+          "text": "必须是线状双链 RNA"
+        }
+      ],
+      "answer": "D",
+      "explanation": "克隆载体为 DNA 分子，不是 RNA。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-single-6",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "cDNA 文库中的基因来源于（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "基因组 DNA 酶切"
+        },
+        {
+          "key": "B",
+          "text": "mRNA 逆转录"
+        },
+        {
+          "key": "C",
+          "text": "化学合成"
+        },
+        {
+          "key": "D",
+          "text": "蛋白质序列测定"
+        }
+      ],
+      "answer": "B",
+      "explanation": "cDNA 由 mRNA 逆转录而来，不含内含子。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-single-7",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "限制性内切核酸酶识别序列的规律是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "完全随机排列"
+        },
+        {
+          "key": "B",
+          "text": "旋转对称或左右互补对称"
+        },
+        {
+          "key": "C",
+          "text": "富含 GC 的单链区"
+        },
+        {
+          "key": "D",
+          "text": "具有 5'端帽子结构"
+        }
+      ],
+      "answer": "B",
+      "explanation": "限制酶识别的靶序列多呈旋转对称或左右互补对称。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-single-8",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "DNA 连接酶的催化机理是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "水解 DNA 双链中全部磷酸二酯键"
+        },
+        {
+          "key": "B",
+          "text": "催化双链 DNA 片段紧靠在一起的 3'—OH 末端与 5'—P 末端之间形成磷酸二酯键"
+        },
+        {
+          "key": "C",
+          "text": "使 DNA 双链解旋"
+        },
+        {
+          "key": "D",
+          "text": "催化 RNA 的合成"
+        }
+      ],
+      "answer": "B",
+      "explanation": "连接酶催化相邻的 3'—OH 与 5'—P 形成磷酸二酯键，把两个 DNA 片段连接起来。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-single-9",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "基因克隆载体按构建材料来源分类，不包括（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "质粒克隆载体"
+        },
+        {
+          "key": "B",
+          "text": "病毒（噬菌体）克隆载体"
+        },
+        {
+          "key": "C",
+          "text": "人工染色体克隆载体"
+        },
+        {
+          "key": "D",
+          "text": "表达载体"
+        }
+      ],
+      "answer": "D",
+      "explanation": "按材料来源分质粒、病毒（噬菌体）和人工染色体载体；表达载体是按用途划分的类别。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-single-10",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "感受态细胞是指（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "经过处理、易于吸收外源 DNA 分子的宿主细胞"
+        },
+        {
+          "key": "B",
+          "text": "已经融合的杂交瘤细胞"
+        },
+        {
+          "key": "C",
+          "text": "去除细胞壁的植物细胞"
+        },
+        {
+          "key": "D",
+          "text": "处于对数生长期的微生物菌体"
+        }
+      ],
+      "answer": "A",
+      "explanation": "感受态细胞经物理或化学处理，细胞膜通透性增大，便于摄取外源 DNA。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-single-11",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "基因组文库的特点是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "只含表达基因的编码序列"
+        },
+        {
+          "key": "B",
+          "text": "包含基因组的全部 DNA 片段，含内含子和启动子"
+        },
+        {
+          "key": "C",
+          "text": "由 mRNA 逆转录构建"
+        },
+        {
+          "key": "D",
+          "text": "不含任何调控序列"
+        }
+      ],
+      "answer": "B",
+      "explanation": "基因组文库保留全部基因组序列；cDNA 文库才只含编码序列。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-single-12",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "将目的基因导入植物细胞时，最常用的载体系统是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "根癌农杆菌的 Ti 质粒"
+        },
+        {
+          "key": "B",
+          "text": "大肠杆菌的 F 因子"
+        },
+        {
+          "key": "C",
+          "text": "酵母的 2μ 质粒"
+        },
+        {
+          "key": "D",
+          "text": "噬菌体 λ 的 cos 位点"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Ti 质粒可把外源基因整合到植物基因组，是植物转基因最常用的载体系统。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-single-13",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "植物组织培养的理论基础是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "基因突变"
+        },
+        {
+          "key": "B",
+          "text": "细胞全能性"
+        },
+        {
+          "key": "C",
+          "text": "中心法则"
+        },
+        {
+          "key": "D",
+          "text": "杂种优势"
+        }
+      ],
+      "answer": "B",
+      "explanation": "细胞全能性是组织培养得以成苗的理论基础。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-single-14",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "植物组织培养中经脱分化形成的细胞团称为（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "胚状体"
+        },
+        {
+          "key": "B",
+          "text": "愈伤组织"
+        },
+        {
+          "key": "C",
+          "text": "原生质体"
+        },
+        {
+          "key": "D",
+          "text": "杂种细胞"
+        }
+      ],
+      "answer": "B",
+      "explanation": "脱分化形成愈伤组织，再分化形成胚状体或芽、根。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-single-15",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "植物细胞工程中不同物种细胞融合的意义在于（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "打破种属界限，获得种间杂种"
+        },
+        {
+          "key": "B",
+          "text": "提高抗虫性"
+        },
+        {
+          "key": "C",
+          "text": "缩短生长周期"
+        },
+        {
+          "key": "D",
+          "text": "提高含油量"
+        }
+      ],
+      "answer": "A",
+      "explanation": "不同物种细胞融合可打破种属界限，获得种间杂种。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-single-16",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "动物细胞培养中会出现接触抑制现象的是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "悬浮培养的细胞"
+        },
+        {
+          "key": "B",
+          "text": "微生物细胞"
+        },
+        {
+          "key": "C",
+          "text": "植物愈伤组织"
+        },
+        {
+          "key": "D",
+          "text": "贴壁培养的细胞"
+        }
+      ],
+      "answer": "D",
+      "explanation": "贴壁细胞相互接触后停止增殖，即接触抑制。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-single-17",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "单克隆抗体制备中用于融合的两种细胞是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "T 淋巴细胞和肝细胞"
+        },
+        {
+          "key": "B",
+          "text": "两个 B 淋巴细胞"
+        },
+        {
+          "key": "C",
+          "text": "B 淋巴细胞和骨髓瘤细胞"
+        },
+        {
+          "key": "D",
+          "text": "骨髓瘤细胞和红细胞"
+        }
+      ],
+      "answer": "C",
+      "explanation": "B 淋巴细胞提供抗体基因，骨髓瘤细胞提供无限增殖能力。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-single-18",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "多克隆抗体是指（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "一个 B 淋巴细胞产生的抗体"
+        },
+        {
+          "key": "B",
+          "text": "骨髓瘤细胞产生的抗体"
+        },
+        {
+          "key": "C",
+          "text": "多个 B 淋巴细胞针对同一抗原的不同抗原决定簇产生的抗体"
+        },
+        {
+          "key": "D",
+          "text": "杂交瘤细胞分泌的抗体"
+        }
+      ],
+      "answer": "C",
+      "explanation": "一个 B 淋巴细胞克隆产生的抗体才是单克隆抗体。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-single-19",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "发酵工程又称（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "微生物工程"
+        },
+        {
+          "key": "B",
+          "text": "细胞工程"
+        },
+        {
+          "key": "C",
+          "text": "生化工程"
+        },
+        {
+          "key": "D",
+          "text": "基因工程"
+        }
+      ],
+      "answer": "A",
+      "explanation": "发酵工程亦称微生物工程。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-single-20",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "下列属于厌氧性发酵的是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "柠檬酸发酵"
+        },
+        {
+          "key": "B",
+          "text": "乳酸发酵"
+        },
+        {
+          "key": "C",
+          "text": "谷氨酸发酵"
+        },
+        {
+          "key": "D",
+          "text": "多糖发酵"
+        }
+      ],
+      "answer": "B",
+      "explanation": "柠檬酸、谷氨酸、多糖发酵均为好氧发酵，乳酸发酵为厌氧发酵。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-single-21",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "分批发酵是指（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "以一定速度添加新鲜培养基，同时以相同速度流出培养液"
+        },
+        {
+          "key": "B",
+          "text": "在分批发酵中以某种方式补加一定物料"
+        },
+        {
+          "key": "C",
+          "text": "营养物和菌种一次加入进行培养，直到结束放罐，中间除空气进入和尾气排出外与外部无物料交换"
+        },
+        {
+          "key": "D",
+          "text": "只通气而不补料的培养"
+        }
+      ],
+      "answer": "C",
+      "explanation": "“以一定速度添加新鲜培养基并同时以相同速度流出培养液”为连续发酵；“向培养系统补加一定物料”为补料分批发酵，二者都不属于分批发酵。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-single-22",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "补料分批发酵是指（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "营养物和菌种一次加入，直到结束放罐"
+        },
+        {
+          "key": "B",
+          "text": "连续添加新鲜培养基，同时以相同速度流出培养液"
+        },
+        {
+          "key": "C",
+          "text": "厌氧静置培养"
+        },
+        {
+          "key": "D",
+          "text": "在微生物分批发酵中，以某种方式向培养系统补加一定物料的培养技术"
+        }
+      ],
+      "answer": "D",
+      "explanation": "“营养物和菌种一次加入，直到结束放罐”为分批发酵；“连续添加新鲜培养基并同时流出培养液”为连续发酵。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-single-23",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "下列不属于酶传统固定化方法的是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "吸附法"
+        },
+        {
+          "key": "B",
+          "text": "共价结合法"
+        },
+        {
+          "key": "C",
+          "text": "包埋法"
+        },
+        {
+          "key": "D",
+          "text": "定向进化法"
+        }
+      ],
+      "answer": "D",
+      "explanation": "传统固定化为吸附、共价结合、交联、包埋；定向进化是酶分子改造技术。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-single-24",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "固定化酶的半衰期是指（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "酶活力下降为初始活力一半所经历的连续工作时间"
+        },
+        {
+          "key": "B",
+          "text": "完成固定化过程所需的时间"
+        },
+        {
+          "key": "C",
+          "text": "底物消耗一半所需的时间"
+        },
+        {
+          "key": "D",
+          "text": "产物生成一半所需的时间"
+        }
+      ],
+      "answer": "A",
+      "explanation": "半衰期反映固定化酶的使用寿命。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-single-25",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "酶的比活力是指（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "最适条件下每分钟催化形成 1 μmol 产物所需的酶量"
+        },
+        {
+          "key": "B",
+          "text": "纯化后得到的总酶活力单位数"
+        },
+        {
+          "key": "C",
+          "text": "每毫克酶蛋白所含的酶活力单位数"
+        },
+        {
+          "key": "D",
+          "text": "固定化酶总活力与用于固定的游离酶总活力之比"
+        }
+      ],
+      "answer": "C",
+      "explanation": "比活力反映酶纯度；其余为酶活力单位、总活力与活力回收率。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-single-26",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "酶活力单位是指（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "最适条件下每分钟催化形成 1 μmol 产物所需的酶量"
+        },
+        {
+          "key": "B",
+          "text": "每毫克酶蛋白所含的酶活力单位数"
+        },
+        {
+          "key": "C",
+          "text": "每分钟每升反应液生成产物的克数"
+        },
+        {
+          "key": "D",
+          "text": "固定化酶活力下降一半所经历的时间"
+        }
+      ],
+      "answer": "A",
+      "explanation": "第二项为比活力，第四项为半衰期。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-single-27",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "合成生物学“建物致知、建物致用”目标对应的思维方式转变是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "从“自下而上”转向“自上而下”"
+        },
+        {
+          "key": "B",
+          "text": "从“自上而下”转向“自下而上”"
+        },
+        {
+          "key": "C",
+          "text": "从系统论转向还原论"
+        },
+        {
+          "key": "D",
+          "text": "从定量研究转向定性研究"
+        }
+      ],
+      "answer": "B",
+      "explanation": "合成生物学强调自下而上地构建生命系统。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-single-28",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "环境 DNA（eDNA）技术的基本操作流程不包括（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "环境样品采集"
+        },
+        {
+          "key": "B",
+          "text": "DNA 提取"
+        },
+        {
+          "key": "C",
+          "text": "高通量测序与生物信息学分析"
+        },
+        {
+          "key": "D",
+          "text": "样品焚烧处理"
+        }
+      ],
+      "answer": "D",
+      "explanation": "eDNA 技术流程为采样、提取、测序与分析，不涉及焚烧。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-single-29",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "合成生物学“设计—构建—测试—学习”循环的英文缩写是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "PCR"
+        },
+        {
+          "key": "B",
+          "text": "TCA"
+        },
+        {
+          "key": "C",
+          "text": "DBTL"
+        },
+        {
+          "key": "D",
+          "text": "SDS"
+        }
+      ],
+      "answer": "C",
+      "explanation": "DBTL 循环是合成生物学的工程化迭代框架。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-single-30",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "生物修复是指（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "利用生物特别是微生物的代谢活动减少或清除环境中化学污染物的过程"
+        },
+        {
+          "key": "B",
+          "text": "利用物理化学方法洗脱污染物的过程"
+        },
+        {
+          "key": "C",
+          "text": "将固体废物堆存于低洼地的过程"
+        },
+        {
+          "key": "D",
+          "text": "以焚烧方式处理有机废物的过程"
+        }
+      ],
+      "answer": "A",
+      "explanation": "生物修复依靠降解、去毒或积累作用清除污染物。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-judge-1",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "基因工程只能在同一物种内转移基因，不能跨物种转移。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "B",
+      "explanation": "基因工程正是打破物种界限、实现跨物种基因转移的技术。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-judge-2",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "限制性内切核酸酶和 DNA 连接酶是基因工程最核心的两类工具酶。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": "前者负责“切割”，后者负责“缝合”。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-judge-3",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "质粒载体携带外源 DNA 进入受体细胞后可以独立于染色体复制。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": "质粒含复制原点，可自主复制。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-judge-4",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "cDNA 文库中的基因含有内含子序列。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "B",
+      "explanation": "cDNA 由 mRNA 逆转录而来，不含内含子。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-judge-5",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "绿色荧光蛋白基因（gfp）可作为报告基因检测外源基因是否表达。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": "gus、luc、gfp 均为常用报告基因。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-judge-6",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "重组 DNA 导入受体细胞后即可大量表达，不需要筛选和鉴定。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "B",
+      "explanation": "必须先筛选克隆子、鉴定重组子，才能获得高效表达菌株。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-judge-7",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "人工染色体载体适合构建基因组文库，可容纳很大的外源 DNA 片段。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": "可容纳 1000 kb 以上片段，适用于大基因和基因组文库。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-judge-8",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "植物组织培养中先脱分化形成愈伤组织，再分化形成芽和根。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": "脱分化与再分化是组织培养的两个关键阶段。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-judge-9",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "单克隆抗体特异性强、均一性好，可大量制备。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": "这是单克隆抗体相对多克隆抗体的主要优势。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-judge-10",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "动物细胞培养需要适宜的温度、pH、渗透压和无菌条件。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": "培养条件不当会导致细胞死亡或污染。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-judge-11",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "植物体细胞杂交必须先制备原生质体，再诱导融合。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": "去除细胞壁后才能实现细胞膜融合。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-judge-12",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "体细胞克隆的成功率很高，技术已经完全成熟。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "B",
+      "explanation": "克隆成功率很低（如“多莉”为 0.36%），技术仍在完善。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-judge-13",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "发酵工程的产品包括微生物菌体、酶和代谢产物。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": "对应菌体发酵、酶发酵和代谢产物发酵等类型。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-judge-14",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "发酵培养基灭菌不彻底会造成杂菌污染，影响产量和产品质量。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": "灭菌是纯种发酵的前提。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-judge-15",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "补料分批发酵可以解除底物抑制、延长发酵周期、提高产量。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": "这是补料分批发酵的主要优点。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-judge-16",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "发酵过程中不需要检测 pH 和溶解氧。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "B",
+      "explanation": "pH 与溶氧是关键参数，直接影响代谢与产量。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-judge-17",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "下游加工的目的是获得纯净、合格的产品。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": "下游加工包括分离、提取、精制和成品加工。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-judge-18",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "蛋白质工程只能改造天然蛋白质，不能获得具有全新功能的蛋白质。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "B",
+      "explanation": "通过定向进化与人工智能从头设计，可获得自然界不存在的新功能蛋白。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-judge-19",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "固定化酶的半衰期越长，说明其操作稳定性越好。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": "半衰期反映固定化酶的使用寿命。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-judge-20",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "合成生物学强调“建物致知、建物致用”。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": "这是合成生物学的目标定位。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-term-1",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "term",
+      "typeLabel": "名词解释",
+      "stem": "生物技术",
+      "answer": "以现代生命科学为基础，结合其他基础学科的原理，采用先进的工程技术手段，按照预先的设计改造生物体或加工生物原料，为人类生产所需产品或达到某种目的的综合性技术体系，包括传统生物技术和现代生物技术。",
+      "explanation": "评分要点：以现代生命科学为基础、结合其他学科原理（1 分）；用工程技术手段改造生物体或加工原料（2 分）；生产产品或达到某种目的（1 分）。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-term-2",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "term",
+      "typeLabel": "名词解释",
+      "stem": "基因工程",
+      "answer": "按照人们的意愿进行严密的设计，通过体外 DNA 重组和转基因等技术，有目的地改造生物种性，创造出更符合人类需要的新的生物类型，也可利用该技术对疾病进行有效的诊断和治疗。",
+      "explanation": "评分要点：人为设计与体外 DNA 重组（1 分）；改造生物种性、创造新生物类型（2 分）；可用于疾病诊断与治疗（1 分）。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-term-3",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "term",
+      "typeLabel": "名词解释",
+      "stem": "细胞工程",
+      "answer": "以细胞为基本单位，在体外条件下进行培养、繁殖，或人为地使细胞的某些生物学特性按人们的意愿发生改变，从而达到改良生物品种、创造新品种、加速繁育动植物个体，或获得某种有用物质的过程。",
+      "explanation": "评分要点：以细胞为基本单位、在体外培养繁殖（1 分）；人为改变细胞生物学特性（2 分）；改良品种、加速繁育或获得有用物质（1 分）。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-term-4",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "term",
+      "typeLabel": "名词解释",
+      "stem": "发酵工程",
+      "answer": "又称微生物工程，是利用微生物的特定性状，通过现代工程技术在生物反应器中生产有用物质，或直接将微生物用于工业生产的技术体系，包括菌种选育、发酵工艺控制与产物分离纯化等环节。",
+      "explanation": "评分要点：利用微生物的特定性状（1 分）；通过生物反应器生产有用物质（2 分）；形成完整技术体系（1 分）。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-term-5",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "term",
+      "typeLabel": "名词解释",
+      "stem": "蛋白质工程与酶工程",
+      "answer": "蛋白质工程是在基因工程的基础上，结合蛋白质结晶学、计算机辅助设计和蛋白质化学等学科知识，通过对基因的人工定向改造，对蛋白质（酶）进行修饰、改造和拼接，产生满足人类需要的新型蛋白质（酶）；酶工程则是利用酶的生物催化功能，借助工程手段在生物反应装置中把相应原料转化为有用物质并加以应用的技术。",
+      "explanation": "评分要点：蛋白质工程依托基因工程改造蛋白质（2 分）；酶工程利用酶的催化功能生产有用物质（1 分）；两者均在分子水平改造与利用蛋白质（1 分）。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-term-6",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "term",
+      "typeLabel": "名词解释",
+      "stem": "质粒",
+      "answer": "存在于细菌等生物细胞中、独立于染色体之外、能自主复制的环状双链 DNA 分子，常被改造成基因工程的克隆载体，具有克隆位点、复制起点和标记基因。",
+      "explanation": "评分要点：独立于染色体外、环状双链 DNA（2 分）；能自主复制（1 分）；可作克隆载体（1 分）。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-term-7",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "term",
+      "typeLabel": "名词解释",
+      "stem": "细胞全能性",
+      "answer": "指生物体的每一个细胞都含有该物种的全套遗传信息，在一定条件下具有发育成完整有机体的潜在能力，是植物组织培养的理论基础。",
+      "explanation": "评分要点：含全套遗传信息（2 分）；可发育成完整个体（1 分）；是组织培养的理论基础（1 分）。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-term-8",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "term",
+      "typeLabel": "名词解释",
+      "stem": "补料分批发酵",
+      "answer": "在微生物分批发酵过程中，以某种方式向培养系统补加一定物料的培养技术，可解除底物抑制、延长发酵周期、提高产物产量。",
+      "explanation": "评分要点：分批发酵中补加物料（2 分）；解除底物抑制、延长周期（1 分）；提高产量（1 分）。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-term-9",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "term",
+      "typeLabel": "名词解释",
+      "stem": "生物反应器",
+      "answer": "为生物反应提供适宜环境条件、实现微生物或动植物细胞规模化培养的装置，可控制温度、pH、溶解氧、搅拌与通气等参数，是发酵工程的核心设备。",
+      "explanation": "评分要点：提供适宜环境条件的培养装置（2 分）；能控制温度、pH、溶氧等参数（1 分）；用于规模化培养（1 分）。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-term-10",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "term",
+      "typeLabel": "名词解释",
+      "stem": "定点突变",
+      "answer": "在已知 DNA 序列中替换、增添或缺失特定的核苷酸，从而改变蛋白质中个别氨基酸残基，获得具有新性状蛋白质的技术，常用寡核苷酸诱导定点突变、重叠延伸 PCR、盒式突变等方法。",
+      "explanation": "评分要点：在 DNA 特定位点改变核苷酸序列（2 分）；改变氨基酸残基、获得新性状蛋白（1 分）；举出一种方法（1 分）。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-short-1",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "short",
+      "typeLabel": "简答题",
+      "stem": "简述基因工程研究的基本技术路线。",
+      "answer": "① 目的基因的获取 → ② 基因克隆载体的构建 → ③ 目的基因与载体的连接（体外 DNA 重组） → ④ 重组 DNA 导入受体细胞 → ⑤ 克隆子的筛选与重组子的鉴定 → ⑥ 目的基因的表达与产物检测。",
+      "explanation": "图解口诀：6 步闭环“切-载-连-转-筛-表”。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-short-2",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "short",
+      "typeLabel": "简答题",
+      "stem": "简述 PCR 的反应过程与关键因子。",
+      "answer": "① 反应过程：90~95℃ 变性使双链解链 → 37~60℃ 复性使引物与模板互补序列杂交 → 70~75℃ 延伸，耐热 DNA 聚合酶催化引物沿 5'→3' 方向合成互补链；循环 25~30 次，3 h 内可扩增约 10^6 倍。\n② 关键因子：引物、dNTP、模板 DNA、耐热性 DNA 聚合酶及缓冲液体系（含 Mg2+）。",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-short-3",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "short",
+      "typeLabel": "简答题",
+      "stem": "简述动物细胞培养的主要方式与基本条件。",
+      "answer": "① 培养方式：贴壁培养、悬浮培养、微载体培养。\n② 基本条件：适宜的培养基（含血清或替代物）、适宜的温度（多为 37℃）、pH（7.2~7.4）、渗透压与气相环境（5% CO2），全程严格无菌操作，并定期传代。",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-short-4",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "short",
+      "typeLabel": "简答题",
+      "stem": "简述单克隆抗体制备的基本过程。",
+      "answer": "① 动物免疫（抗原加弗氏完全佐剂皮下注射、加强免疫、检测效价）→ ② 分离 B 淋巴细胞与骨髓瘤细胞混合、PEG 诱导融合 → ③ 选择培养基筛选获得杂交瘤细胞 → ④ 克隆化培养并用 ELISA 检测效价，筛选高效价单克隆杂交瘤细胞株。",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-short-5",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "short",
+      "typeLabel": "简答题",
+      "stem": "简述发酵工程的一般工艺流程与下游加工步骤。",
+      "answer": "① 一般流程：菌种制备与种子扩大培养 → 培养基配制与灭菌、接种 → 发酵过程控制（温度、pH、溶氧、补料）→ 下游加工。\n② 下游加工：预处理 → 细胞分离或破碎 → 提取 → 精制 → 成品加工（浓缩、无菌过滤、干燥、结晶）。",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-short-6",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "short",
+      "typeLabel": "简答题",
+      "stem": "简述温度、pH 和溶解氧对发酵过程的影响及控制措施。",
+      "answer": "① 温度：影响酶促反应与菌体代谢（过高酶失活、过低代谢缓慢）；控制措施：调节冷却水与罐温。\n② pH：影响酶活性与膜通透性，改变代谢途径与产物积累；控制措施：流加酸碱或调节培养基组成。\n③ 溶解氧：溶氧不足限制好氧菌生长与产物合成；控制措施：提高搅拌转速、增大通气量、提高罐压等。",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-short-7",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "short",
+      "typeLabel": "简答题",
+      "stem": "简述酶纯化效果的评价指标及其含义。",
+      "answer": "① 酶活力单位：最适条件下每分钟催化形成 1 μmol 产物所需酶量；\n② 比活力：每毫克酶蛋白所含酶活力单位数，反映纯度；\n③ 得率：每步总酶活力 / 第一步总酶活力 × 100%，反映活力损失；\n④ 纯化倍数：每步比活力 / 第一步比活力，反映纯化效率。",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-short-8",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "short",
+      "typeLabel": "简答题",
+      "stem": "简述固定化酶的主要优缺点。",
+      "answer": "① 优点：可回收反复使用、降低成本；反应可连续进行，便于自动化；产物与酶易分离，减少污染。\n② 缺点：固定化过程造成酶活力损失；载体与工艺增加成本；对大分子底物存在传质阻力，适用性差。",
+      "explanation": "图解口诀：优点“省-连-分-洁”；缺点“损活-成本-传质阻”。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-essay-1",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "essay",
+      "typeLabel": "论述题",
+      "stem": "论述基因工程的基本操作步骤，并说明基因工程与蛋白质工程的关系。",
+      "answer": "（一）步骤：① 目的基因的获取（酶切、PCR 扩增、化学合成、文库筛选）；② 基因克隆载体的构建；③ 目的基因与载体连接，完成体外 DNA 重组；④ 重组 DNA 导入受体细胞；⑤ 克隆子筛选与重组子鉴定；⑥ 目的基因的表达与产物检测。\n（二）关系：蛋白质工程是在基因工程基础上，结合蛋白质结晶学、计算机辅助设计和蛋白质化学等知识，对蛋白质（酶）进行修饰、改造和拼接的技术；由于氨基酸序列由基因决定，定点突变、定向进化和人工智能辅助设计都须借助基因工程实现，基因工程是蛋白质工程的技术基础。",
+      "explanation": "图解提示：蛋白质工程常被称为“二代基因工程”，基因工程为其奠基实现。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "ib-essay-2",
+      "subjectId": "intro-biotech",
+      "chapter": "总复习题库",
+      "type": "essay",
+      "typeLabel": "论述题",
+      "stem": "论述生物技术在环境领域的应用，并举例说明。",
+      "answer": "（一）污水处理：活性污泥法、生物膜法进行好氧处理；厌氧消化产沼气处理高浓度废水与污泥；稳定塘、人工湿地等自然生态处理。\n（二）生物修复：利用微生物降解石油、农药等污染物，利用超积累植物修复重金属污染土壤，分原位与异位修复。\n（三）环境监测：地衣、藻类、鱼类等生物指示污染程度；环境 DNA 技术通过采样、提 DNA、高通量测序评估生物多样性；生物传感器检测污染物。\n（四）其他：固体废物堆肥化、生物脱硫脱硝、生物可降解塑料替代传统塑料。",
+      "explanation": "",
+      "isReferenceAnswer": false
+    }
+  ]
+}

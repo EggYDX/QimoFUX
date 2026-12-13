@@ -1,0 +1,1894 @@
+{
+  "id": "molecular-biology",
+  "name": "分子生物学应用技术",
+  "subtitle": "期末复习题库",
+  "chapters": [
+    "期末复习题库"
+  ],
+  "questions": [
+    {
+      "id": "mb-single-1",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "格里菲思用肺炎双球菌在小鼠身上进行的体内转化实验，其结果是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "证明了 DNA 是遗传物质"
+        },
+        {
+          "key": "B",
+          "text": "证明了 RNA 是遗传物质"
+        },
+        {
+          "key": "C",
+          "text": "证明了蛋白质是遗传物质"
+        },
+        {
+          "key": "D",
+          "text": "没有具体证明哪一种物质是遗传物质"
+        }
+      ],
+      "answer": "D",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-single-2",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "在噬菌体侵染细菌的实验中，用同位素 32P 标记的是噬菌体的（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "蛋白外壳"
+        },
+        {
+          "key": "B",
+          "text": "DNA"
+        },
+        {
+          "key": "C",
+          "text": "RNA"
+        },
+        {
+          "key": "D",
+          "text": "多糖荚膜"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-single-3",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "在噬菌体侵染细菌实验中，被 35S 标记的蛋白质外壳最终主要分布于（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "细菌体内"
+        },
+        {
+          "key": "B",
+          "text": "上清液中（细菌外部）"
+        },
+        {
+          "key": "C",
+          "text": "子代噬菌体中"
+        },
+        {
+          "key": "D",
+          "text": "沉淀物中"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-single-4",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "烟草花叶病毒侵染实验表明，其遗传物质是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "DNA"
+        },
+        {
+          "key": "B",
+          "text": "RNA"
+        },
+        {
+          "key": "C",
+          "text": "蛋白质"
+        },
+        {
+          "key": "D",
+          "text": "脂质"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-single-5",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "DNA 分子特有的组成元素是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "S"
+        },
+        {
+          "key": "B",
+          "text": "P"
+        },
+        {
+          "key": "C",
+          "text": "Fe"
+        },
+        {
+          "key": "D",
+          "text": "Mg"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-single-6",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "构成核酸长链时，相邻单核苷酸之间彼此连接依靠的化学键是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "氢键"
+        },
+        {
+          "key": "B",
+          "text": "3',5'-磷酸二酯键"
+        },
+        {
+          "key": "C",
+          "text": "糖苷键"
+        },
+        {
+          "key": "D",
+          "text": "肽键"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-single-7",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "提出 DNA 分子双螺旋结构模型的科学家是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "孟德尔和摩尔根"
+        },
+        {
+          "key": "B",
+          "text": "Watson 和 Crick"
+        },
+        {
+          "key": "C",
+          "text": "Beadle 和 Tatum"
+        },
+        {
+          "key": "D",
+          "text": "Jacob 和 Monod"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-single-8",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "下列碱基对中，之间形成三个氢键的是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "A=T"
+        },
+        {
+          "key": "B",
+          "text": "A=U"
+        },
+        {
+          "key": "C",
+          "text": "G≡C"
+        },
+        {
+          "key": "D",
+          "text": "T=A"
+        }
+      ],
+      "answer": "C",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-single-9",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "Chargaff 定律表明，双链 DNA 中（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "A=G，C=T"
+        },
+        {
+          "key": "B",
+          "text": "A+G=C+T"
+        },
+        {
+          "key": "C",
+          "text": "A=C，G=T"
+        },
+        {
+          "key": "D",
+          "text": "A+T=G+C"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-single-10",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "核酸分子因碱基含有共轭双键，其紫外线最大吸收峰波长为（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "260nm"
+        },
+        {
+          "key": "B",
+          "text": "280nm"
+        },
+        {
+          "key": "C",
+          "text": "230nm"
+        },
+        {
+          "key": "D",
+          "text": "595nm"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-single-11",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "DNA 受热发生变性后，一般不会出现的物理性质变化是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "黏度下降"
+        },
+        {
+          "key": "B",
+          "text": "沉降速度增加"
+        },
+        {
+          "key": "C",
+          "text": "紫外吸收升高（增色效应）"
+        },
+        {
+          "key": "D",
+          "text": "黏度升高"
+        }
+      ],
+      "answer": "D",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-single-12",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "关于 DNA 解链温度 Tm，下列说法正确的是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "GC 含量越高，Tm 越低"
+        },
+        {
+          "key": "B",
+          "text": "GC 含量越高，Tm 越高"
+        },
+        {
+          "key": "C",
+          "text": "AT 含量越高，Tm 越高"
+        },
+        {
+          "key": "D",
+          "text": "Tm 与碱基组成无关"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-single-13",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "细胞内含量最多、约占 RNA 总量 80%以上的 RNA 是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "mRNA"
+        },
+        {
+          "key": "B",
+          "text": "tRNA"
+        },
+        {
+          "key": "C",
+          "text": "rRNA"
+        },
+        {
+          "key": "D",
+          "text": "snRNA"
+        }
+      ],
+      "answer": "C",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-single-14",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "tRNA 的二级结构呈（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "双螺旋形"
+        },
+        {
+          "key": "B",
+          "text": "三叶草形"
+        },
+        {
+          "key": "C",
+          "text": "倒 L 状"
+        },
+        {
+          "key": "D",
+          "text": "线形"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-single-15",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "本泽（Benzer）通过大肠杆菌 T4 噬菌体互补实验提出的基因概念是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "顺反子"
+        },
+        {
+          "key": "B",
+          "text": "操纵子"
+        },
+        {
+          "key": "C",
+          "text": "密码子"
+        },
+        {
+          "key": "D",
+          "text": "复制子"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-single-16",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "下列关于原核生物结构基因特点的描述，错误的是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "无内含子，基因是连续的"
+        },
+        {
+          "key": "B",
+          "text": "模板 mRNA 为多顺反子"
+        },
+        {
+          "key": "C",
+          "text": "结构基因常为单拷贝"
+        },
+        {
+          "key": "D",
+          "text": "存在大量内含子和外显子"
+        }
+      ],
+      "answer": "D",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-single-17",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "染色体、DNA、基因三者之间的关系是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "DNA⊃染色体⊃基因"
+        },
+        {
+          "key": "B",
+          "text": "染色体⊃DNA⊃基因"
+        },
+        {
+          "key": "C",
+          "text": "基因⊃DNA⊃染色体"
+        },
+        {
+          "key": "D",
+          "text": "三者相互并列"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-single-18",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "携带赋予宿主菌对一种或多种抗菌药耐药性基因的质粒是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "F 质粒"
+        },
+        {
+          "key": "B",
+          "text": "R 质粒"
+        },
+        {
+          "key": "C",
+          "text": "Col 质粒"
+        },
+        {
+          "key": "D",
+          "text": "Ti 质粒"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-single-19",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "一般情况下，原核生物基因组具有的复制起点数目为（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "一个"
+        },
+        {
+          "key": "B",
+          "text": "两个"
+        },
+        {
+          "key": "C",
+          "text": "多个"
+        },
+        {
+          "key": "D",
+          "text": "没有复制起点"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-single-20",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "逆转录酶催化以 RNA 为模板合成 cDNA，其反应模板是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "DNA"
+        },
+        {
+          "key": "B",
+          "text": "RNA"
+        },
+        {
+          "key": "C",
+          "text": "蛋白质"
+        },
+        {
+          "key": "D",
+          "text": "多糖"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-single-21",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "紫外线、电离辐射等物理因素作用下，最常见的碱基衍生物是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "胞嘧啶脱氨基"
+        },
+        {
+          "key": "B",
+          "text": "胸腺嘧啶二聚体"
+        },
+        {
+          "key": "C",
+          "text": "嘌呤碱基丢失"
+        },
+        {
+          "key": "D",
+          "text": "碱基甲基化"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-single-22",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "SDS-PAGE 中使蛋白质变性并与其充分结合、带上负电荷的阴离子去污剂是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "巯基乙醇"
+        },
+        {
+          "key": "B",
+          "text": "考马斯亮蓝"
+        },
+        {
+          "key": "C",
+          "text": "SDS（十二烷基硫酸钠）"
+        },
+        {
+          "key": "D",
+          "text": "溴酚蓝"
+        }
+      ],
+      "answer": "C",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-single-23",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "相同碱基对数的质粒 DNA 在琼脂糖凝胶电泳中，迁移速率最快的构象是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "超螺旋共价闭合环状 DNA"
+        },
+        {
+          "key": "B",
+          "text": "线状 DNA"
+        },
+        {
+          "key": "C",
+          "text": "开环（缺口）DNA"
+        },
+        {
+          "key": "D",
+          "text": "单链 DNA"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-single-24",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "Meselson-Stahl 实验证明 DNA 的复制方式是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "全保留复制"
+        },
+        {
+          "key": "B",
+          "text": "半保留复制"
+        },
+        {
+          "key": "C",
+          "text": "分散复制"
+        },
+        {
+          "key": "D",
+          "text": "随机复制"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-single-25",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "原核生物中执行 DNA 复制的主要聚合酶是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "DNA PolⅠ"
+        },
+        {
+          "key": "B",
+          "text": "DNA PolⅡ"
+        },
+        {
+          "key": "C",
+          "text": "DNA PolⅢ"
+        },
+        {
+          "key": "D",
+          "text": "Taq 酶"
+        }
+      ],
+      "answer": "C",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-single-26",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "催化一小段 RNA 引物合成的引物酶，其本质是一种（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "DNA 指导的 DNA 聚合酶"
+        },
+        {
+          "key": "B",
+          "text": "DNA 指导的 RNA 聚合酶"
+        },
+        {
+          "key": "C",
+          "text": "RNA 指导的 DNA 聚合酶"
+        },
+        {
+          "key": "D",
+          "text": "逆转录酶"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-single-27",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "同型碱基之间的置换（如 A↔G、T↔C）称为（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "颠换"
+        },
+        {
+          "key": "B",
+          "text": "转换"
+        },
+        {
+          "key": "C",
+          "text": "移码突变"
+        },
+        {
+          "key": "D",
+          "text": "倒位"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-single-28",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "PCR 每一次循环依次包括的三个阶段是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "退火、变性、延伸"
+        },
+        {
+          "key": "B",
+          "text": "高温变性、低温退火、中温延伸"
+        },
+        {
+          "key": "C",
+          "text": "延伸、退火、变性"
+        },
+        {
+          "key": "D",
+          "text": "变性、延伸、退火"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-single-29",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "实验室常用的 Taq DNA 聚合酶，其最适反应温度约为（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "37℃"
+        },
+        {
+          "key": "B",
+          "text": "55℃"
+        },
+        {
+          "key": "C",
+          "text": "72℃"
+        },
+        {
+          "key": "D",
+          "text": "94℃"
+        }
+      ],
+      "answer": "C",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-single-30",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "下列密码子中，属于起始密码子而不是终止密码子的是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "UAA"
+        },
+        {
+          "key": "B",
+          "text": "UGA"
+        },
+        {
+          "key": "C",
+          "text": "UAG"
+        },
+        {
+          "key": "D",
+          "text": "AUG"
+        }
+      ],
+      "answer": "D",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-judge-1",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "格里菲思的肺炎双球菌转化实验直接证明了 DNA 就是遗传物质。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-judge-2",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "所有具有细胞结构的生物，其遗传物质都是 DNA。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-judge-3",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "烟草花叶病毒的遗传物质是蛋白质。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-judge-4",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "DNA 和 RNA 都是没有分支的长链，各单核苷酸之间借 3',5'-磷酸二酯键连接。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-judge-5",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "双链 DNA 中 A 与 G 配对、T 与 C 配对。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-judge-6",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "G、C 之间形成三个氢键，A、T 之间只形成两个氢键。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-judge-7",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "DNA 变性后对 260nm 紫外的吸收能力升高，称为增色效应。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-judge-8",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "DNA 的 Tm 值随 GC 含量增加而升高。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-judge-9",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "DNA 复性（退火）的最佳温度一般比 Tm 低约 25℃。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-judge-10",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "tRNA 是细胞中分子量最小的一类 RNA 分子。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-judge-11",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "rRNA 可以单独作为模板翻译出蛋白质。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-judge-12",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "对基因本质的认识经历了“一个基因一个酶”到“一个基因一条多肽链”的发展过程。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-judge-13",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "原核生物基因是不连续基因，含有大量内含子。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-judge-14",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "增强子只有位于基因上游才能发挥增强转录的作用。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-judge-15",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "染色体是 DNA 的载体，DNA 上分布有许多基因。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-judge-16",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "质粒是原核生物染色体外能够自主复制的遗传因子。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-judge-17",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "真核生物基因组中存在大量重复序列和非编码序列。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-judge-18",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "逆转录过程中遗传信息由 RNA 流向 DNA，是对中心法则的补充。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-judge-19",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "琼脂糖是中性、不带电荷的线性多糖聚合物。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-judge-20",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "DNA 聚合酶能够从头开始合成 DNA 新链。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-judge-21",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "DNA 复制时必须先由引物酶合成一段 RNA 引物，DNA 聚合酶才能在引物 3'-OH 上延伸。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-judge-22",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "DNA 连接酶可以连接单链 DNA。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-judge-23",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "后随链以不连续的冈崎片段形式合成。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-judge-24",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "逆转录是以 DNA 为模板合成 RNA 的过程。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-judge-25",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "同型碱基之间的置换称为转换，异型碱基之间的置换称为颠换。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-judge-26",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "切除修复是 DNA 损伤的主要修复手段，能够修复多种损伤。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-judge-27",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "PCR 每一循环都由高温变性、低温退火和中温延伸三个阶段组成。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-judge-28",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "在 pH 8.0~8.3 的碱性电泳缓冲液中，核酸带负电荷，电泳时向正极迁移。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-judge-29",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "SDS-PAGE 中蛋白质亚基的电泳迁移率主要取决于其原有净电荷的多少。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-judge-30",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "蓝白斑筛选中，白色菌落通常为携带插入片段的重组子。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-fill-1",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "肺炎双球菌中，菌落光滑、有多糖荚膜、有毒性的是（    ）型菌；菌落粗糙、无荚膜、无毒性的是（    ）型菌。",
+      "blanks": 2,
+      "answer": "S；R",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-fill-2",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "噬菌体侵染实验中，用同位素（    ）标记 DNA，用同位素（    ）标记蛋白质。",
+      "blanks": 2,
+      "answer": "32P；35S",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-fill-3",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "核酸的基本组成单位是（    ），由碱基、（    ）和磷酸三部分组成。",
+      "blanks": 2,
+      "answer": "核苷酸；核糖（脱氧核糖）",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-fill-4",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "DNA 双链中 A 与（    ）配对，G 与（    ）配对。",
+      "blanks": 2,
+      "answer": "T；C",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-fill-5",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "核酸的紫外线最大吸收峰在（    ）nm，蛋白质的最大吸收峰在（    ）nm。",
+      "blanks": 2,
+      "answer": "260；280",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-fill-6",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "DNA 变性后，黏度下降，对 260nm 紫外的吸收（    ）（增色效应）。",
+      "blanks": 1,
+      "answer": "升高",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-fill-7",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "细胞内的 RNA 主要分为 rRNA、（    ）和（    ）三类。",
+      "blanks": 2,
+      "answer": "tRNA；mRNA",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-fill-8",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "tRNA 的二级结构为（    ）形，其反密码环上的（    ）可与 mRNA 上的密码子互补配对。",
+      "blanks": 2,
+      "answer": "三叶草；反密码子",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-fill-9",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "基因是一段有生物学功能的（    ）片段。",
+      "blanks": 1,
+      "answer": "核苷酸（DNA）",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-fill-10",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "真核基因中编码蛋白质的序列称为（    ），转录后被剪切除去、不编码蛋白质的序列称为（    ）。",
+      "blanks": 2,
+      "answer": "外显子；内含子",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-fill-11",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "原核生物基因组通常由一个（    ）、双链 DNA 分子组成，并形成（    ）结构。",
+      "blanks": 2,
+      "answer": "环状；类核（nucleoid）",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-fill-12",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "逆转录酶具有 RNA 指导的 DNA 聚合酶活性、（    ）活性和 DNA 指导的 DNA 聚合酶活性。",
+      "blanks": 1,
+      "answer": "RNA 酶 H",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-fill-13",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "SDS-PAGE 常用（    ）染色蛋白质；上样缓冲液中指示电泳前沿的是（    ）染料。",
+      "blanks": 2,
+      "answer": "考马斯亮蓝；溴酚蓝",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-fill-14",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "感受态细胞常用（    ）法制备；转化时 42℃短暂（    ）后迅速冰浴；基因工程最常用的运载体是（    ）。",
+      "blanks": 3,
+      "answer": "CaCl2；热激；质粒",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-fill-15",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "原核生物 DNA 复制中，（    ）是主要的复制聚合酶；后随链不连续合成的片段称为（    ）片段。",
+      "blanks": 2,
+      "answer": "DNA PolⅢ；冈崎",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-fill-16",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "遗传密码的三个终止密码子是 UAA、（    ）和（    ）。",
+      "blanks": 2,
+      "answer": "UGA；UAG",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-fill-17",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "原核生物核糖体为（    ）S，由 30S 小亚基和（    ）S 大亚基组成。",
+      "blanks": 2,
+      "answer": "70；50",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-fill-18",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "乳糖操纵子中，lacZ 编码（    ），lacY 编码（    ），lacA 编码转乙酰酶。",
+      "blanks": 2,
+      "answer": "β-半乳糖苷酶；β-半乳糖苷透性酶",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-fill-19",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "原核生物基因表达调控主要发生在（    ）水平；负调控系统中的调节蛋白称为（    ）蛋白。",
+      "blanks": 2,
+      "answer": "转录；阻遏",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-fill-20",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "PCR 反应体系主要包括模板 DNA、（    ）、一对引物、缓冲液和耐热（    ）。",
+      "blanks": 2,
+      "answer": "dNTP；DNA 聚合酶（Taq 酶）",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-fill-21",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "fill",
+      "typeLabel": "填空题",
+      "stem": "琼脂糖凝胶电泳中，影响核酸片段迁移率的因素有分子大小、（    ），以及电压、凝胶浓度、离子强度等。",
+      "blanks": 1,
+      "answer": "分子构象",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-short-1",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "short",
+      "typeLabel": "简答题",
+      "stem": "简述肺炎双球菌转化实验与噬菌体侵染细菌实验分别得出的结论。",
+      "answer": "① 肺炎双球菌转化实验：格里菲思体内转化实验提出加热杀死的 S 型菌中存在“转化因子”；艾弗里体外转化实验进一步证明 S 型菌的 DNA 才是转化因子，即 DNA 是遗传物质。\n② 噬菌体侵染细菌实验：32P 标记的 DNA 进入细菌体内并进入子代噬菌体，35S 标记的蛋白质外壳留在上清液中，说明 DNA 在亲代与子代之间具有连续性，DNA 是遗传物质。",
+      "explanation": "图解要点：体内转化（热死S+活R→活S）仅定性存在转化因子；体外加蛋白酶/RNA酶仍转化、加DNA酶转化消失→首次直接证明 DNA 是遗传物质；同位素示踪进一步确证 DNA 具连续性。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-short-2",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "short",
+      "typeLabel": "简答题",
+      "stem": "简述 DNA 双螺旋结构模型的主要特点。",
+      "answer": "① 链方向与螺旋：DNA 由两条反向平行的多核苷酸链组成，形成右手双螺旋；\n② 空间排布：糖-磷酸骨架位于双螺旋外侧，碱基位于内侧并与轴线垂直；\n③ 碱基互补配对：A 与 T 配对（2 个氢键）、G 与 C 配对（3 个氢键）；\n④ 表面沟槽：双螺旋表面存在大沟和小沟；\n⑤ 稳定机制：碱基对平面相互堆叠，维持双螺旋结构稳定。",
+      "explanation": "图解要点：外侧糖-磷酸骨架（亲水负电），内侧碱基堆叠；大沟/小沟交替（蛋白识别位点）；碱基堆叠力（疏水作用）+ 氢键为稳定主力。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-short-3",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "short",
+      "typeLabel": "简答题",
+      "stem": "比较 rRNA、tRNA、mRNA 在细胞内含量、结构特点与功能上的区别。",
+      "answer": "① rRNA：细胞内含量最多（约占 RNA 总量 80%以上）；与多种蛋白质构成核糖体，是蛋白质合成的场所，本身不单独翻译蛋白质。\n② tRNA：分子量最小；二级结构为三叶草形、三级为倒 L 状；负责识别并转运氨基酸，其反密码环上的反密码子与 mRNA 密码子互补配对。\n③ mRNA：含量仅约 2%~5%，长短不一；是核糖体上翻译的模板，将核苷酸序列转译为蛋白质氨基酸序列。",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-short-4",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "short",
+      "typeLabel": "简答题",
+      "stem": "简述参与 DNA 复制的主要酶和蛋白质及其作用。",
+      "answer": "① DNA 聚合酶：PolⅢ 是原核主要复制聚合酶，沿 5'→3' 方向催化 dNTP 聚合；PolⅠ 负责切除 RNA 引物并填补空缺。\n② 解旋酶：在复制叉处断开碱基对氢键、解开双螺旋，由 ATP 水解供能。\n③ 拓扑异构酶：解除复制过程产生的超螺旋。\n④ SSB 蛋白：稳定解开的单链。\n⑤ 引物酶：以 DNA 为模板合成一小段 RNA 引物。\n⑥ DNA 连接酶：封闭冈崎片段间的缺口，在 3'-OH 与 5'-P 之间形成磷酸二酯键。",
+      "explanation": "图解要点：前导链 5'→3' 连续合成，后随链以冈崎片段形式不连续合成（整体方向与解旋方向相反）。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-short-5",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "short",
+      "typeLabel": "简答题",
+      "stem": "简述 PCR 的基本原理以及一个循环所包含的三个阶段。",
+      "answer": "① 基本原理与体系：PCR（聚合酶链式反应）模拟体内 DNA 复制，在体外选择性扩增特定 DNA 区段；反应体系含模板 DNA、dNTP、一对引物、缓冲液和耐热 Taq 酶。\n② 一个循环三个阶段：高温变性（约 94℃，双链解开为单链）→ 低温退火（约 50~60℃，引物与模板互补序列结合）→ 中温延伸（约 72℃，Taq 酶催化合成新链）。经数十次循环，目的片段呈指数扩增。",
+      "explanation": "图解口诀：五大反应体系组分“模-原-引-缓-酶”（模板 DNA、dNTP、一对特异性引物、缓冲液含 Mg2+、耐热 Taq DNA 聚合酶）；30 个循环理论上扩增约 10^9 倍。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-short-6",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "short",
+      "typeLabel": "简答题",
+      "stem": "简述琼脂糖凝胶电泳分离核酸的原理，并列出影响核酸片段迁移率的主要因素。",
+      "answer": "① 分离原理：以琼脂糖凝胶为支持物，借助凝胶的分子筛作用，核酸片段因分子量、构象等不同而迁移速率不同从而分离；在 pH 8.0~8.3 碱性缓冲液中核酸带负电荷，向正极迁移。\n② 影响迁移率的主要因素：分子大小（片段越大迁移越慢）、分子构象（同碱基对数下超螺旋最快 > 线状次之 > 开环最慢）、电压、琼脂糖浓度、染料嵌入和离子强度等。",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-short-7",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "short",
+      "typeLabel": "简答题",
+      "stem": "简述基因工程的三大工具及其作用，并说明作为运载体应具备的条件。",
+      "answer": "① 基因工程三大工具及作用：\n- 限制酶（基因剪刀）：识别特定核苷酸序列并在特定位点切割 DNA；\n- DNA 连接酶（基因针线）：将互补配对的黏性末端连接起来，形成完整 DNA 分子；\n- 运载体（常用质粒，还有噬菌体、动植物病毒）：将外源基因导入受体细胞。\n② 作为运载体应具备的条件：能在宿主细胞内自主复制并稳定保存；具有多个限制酶切点以便与外源基因连接；具有标记基因便于重组子筛选。",
+      "explanation": "图解口诀：运载体三大条件“能复制 + 多切点 + 有标记”。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-comp-1",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "comprehensive",
+      "typeLabel": "综合题",
+      "stem": "结合中心法则，写出遗传信息在 DNA、RNA 和蛋白质之间的流动方向，并分别说明 DNA 复制、转录、翻译、逆转录各自的模板与产物。",
+      "answer": "① 遗传信息流向：主流方向为 DNA → DNA、DNA → RNA、RNA → 蛋白质；逆转录（RNA → DNA）是补充途径。\n② DNA 复制：模板为 DNA，产物为 DNA；\n③ 转录：模板为 DNA，产物为 RNA；\n④ 翻译：模板为 mRNA，产物为多肽链（蛋白质）；\n⑤ 逆转录：模板为 RNA，产物为 cDNA（DNA）。",
+      "explanation": "图解要点：半保留复制（DNA Pol）；RNA 聚合酶催化转录；核糖体上以 tRNA 搬运完成翻译；逆转录酶催化（RNA 病毒）。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-comp-2",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "comprehensive",
+      "typeLabel": "综合题",
+      "stem": "试比较原核生物基因组与真核生物基因组在结构组成上的主要特点（各至少写出四点）。",
+      "answer": "① 原核生物基因组特点：通常由一个环状双链 DNA 分子组成，形成类核结构；基因数量少、体积小，只有一个复制起点；具有操纵子结构，结构基因常为单拷贝、无内含子、基因连续，模板 mRNA 为多顺反子；存在插入序列、转座子、质粒等可移动 DNA 序列。\n② 真核生物基因组特点：由大分子线状双链 DNA 构成，染色体通常成对（二倍体）；基因组庞大复杂，有多个复制起始位点；存在大量重复序列和非编码序列（占 90%以上）；功能基因大多不连续，含内含子和外显子；存在转座元件；另有独立的线粒体、叶绿体等细胞器基因组。",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-comp-3",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "comprehensive",
+      "typeLabel": "综合题",
+      "stem": "某学生提取细菌基因组 DNA 后进行质量检测：（1）如何通过琼脂糖凝胶电泳和紫外吸收判断 DNA 的完整性与纯度？（2）若测得 OD260=0.20、样品稀释 10 倍，写出双链 DNA 浓度计算公式并计算其浓度（单位 μg/mL）；（3）哪些操作不当可能导致 DNA 降解或回收量偏低？",
+      "answer": "① 完整性与纯度判断：琼脂糖凝胶电泳观察条带是否清晰完整、有无弥散拖尾；紫外吸收测定浓度与纯度，纯 DNA 的 A260/A280 约为 1.8。\n② 浓度计算：双链 DNA 浓度（μg/mL）= OD260 × 50 × 稀释倍数 = 0.20 × 50 × 10 = 100 μg/mL（即 100 ng/μL）。\n③ 降解或回收量偏低的常见原因：\n- 导致降解：材料不新鲜或反复冻融、内源核酸酶未很好抑制、提取操作过于剧烈使 DNA 机械打断、外源核酸酶污染；\n- 导致回收偏低：裂解不充分、沉淀未全部上柱、漂洗液乙醇残留、洗脱体积不足或洗脱液未落到膜中央等。",
+      "explanation": "图解补充：A260/A280 < 1.8 提示含蛋白污染；> 2.0 提示含 RNA 污染。",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-comp-4",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "comprehensive",
+      "typeLabel": "综合题",
+      "stem": "结合重组 DNA 分子克隆的一般流程，写出从目的基因获得、连接与转化、重组子筛选到鉴定的主要步骤，并说明蓝白斑筛选、菌落 PCR 和双酶切鉴定的基本原理。",
+      "answer": "① 主要步骤：目的基因获得（mRNA 提取鉴定 → 反转录合成 cDNA → PCR 扩增 → 电泳鉴定并胶回收）→ 载体与目的片段连接（T4 DNA 连接酶）→ 转化感受态细胞（CaCl2 法制备，42℃ 热激转化）→ 涂板培养 → 重组子筛选与鉴定。\n② 蓝白斑筛选：载体携带 lacZ 片段，IPTG 诱导、X-gal 显色；插入外源基因后 lacZ 失活，不能形成蓝色菌落，白色菌落多为重组子（但仍存在假阳性）。\n③ 菌落 PCR：以挑取菌落中的重组质粒为模板，用外源基因特异性引物扩增，能扩增出预期大小片段者为重组子。\n④ 双酶切鉴定：提取重组质粒，用两种限制酶酶切后电泳，若切下的片段大小与预期目的基因一致，即为正确重组子。",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mb-comp-5",
+      "subjectId": "molecular-biology",
+      "chapter": "期末复习题库",
+      "type": "comprehensive",
+      "typeLabel": "综合题",
+      "stem": "某 DNA 模板链局部序列为 3'-TAC GGA CTT ACT-5'。请写出：①互补编码链（5'→3'）；②转录得到的 mRNA 序列（5'→3'）；③密码子与翻译结果，共可翻译成几个氨基酸？",
+      "answer": "① 互补编码链（5'→3'）：5'-ATG CCT GAA TGA-3'；\n② mRNA 序列（5'→3'）：5'-AUG CCU GAA UGA-3'；\n③ 密码子与翻译结果：依次为 AUG（甲硫氨酸，起始密码子）、CCU（脯氨酸）、GAA（谷氨酸）、UGA（终止密码子，不编码氨基酸），共翻译出 3 个氨基酸。",
+      "explanation": "图解对齐提示：3'-TAC GGA CTT ACT-5' → 5'-ATG CCT GAA TGA-3' → 5'-AUG CCU GAA UGA-3'，注意 UGA 为终止密码子不编码氨基酸。",
+      "isReferenceAnswer": false
+    }
+  ]
+}
