@@ -35,6 +35,13 @@
       "subtitle": "章节练习（第4–8、12章）",
       "file": "data/subjects/food-chemistry.json",
       "accent": "#d97706"
+    },
+    {
+      "id": "modern-chinese-history",
+      "name": "中国近现代史纲要",
+      "subtitle": "章节复习（第1–5章）",
+      "file": "data/subjects/modern-chinese-history.json",
+      "accent": "#be123c"
     }
   ]
 }

@@ -1,0 +1,5569 @@
+{
+  "id": "modern-chinese-history",
+  "name": "中国近现代史纲要",
+  "subtitle": "章节复习（第1–5章）",
+  "chapters": [
+    "第一章 进入近代后中华民族的磨难与抗争",
+    "第二章 不同社会力量对国家出路的早期探索",
+    "第三章 辛亥革命与君主专制制度的终结",
+    "第四章 中国共产党成立和中国革命新局面",
+    "第五章 中国革命的新道路"
+  ],
+  "questions": [
+    {
+      "id": "mch-c01-single-001",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第一章 进入近代后中华民族的磨难与抗争",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "中国近代史上提出“师夷长技以制夷”主张的是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "严复"
+        },
+        {
+          "key": "B",
+          "text": "魏源"
+        },
+        {
+          "key": "C",
+          "text": "林则徐"
+        },
+        {
+          "key": "D",
+          "text": "龚自珍"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c01-single-002",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第一章 进入近代后中华民族的磨难与抗争",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "（  ）是近代中国睁眼看世界的第一人",
+      "options": [
+        {
+          "key": "A",
+          "text": "魏源"
+        },
+        {
+          "key": "B",
+          "text": "林则徐"
+        },
+        {
+          "key": "C",
+          "text": "龚自珍"
+        },
+        {
+          "key": "D",
+          "text": "严复"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c01-single-004",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第一章 进入近代后中华民族的磨难与抗争",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "中国封建社会的基本生产结构是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "小农经济"
+        },
+        {
+          "key": "B",
+          "text": "劳役制庄园"
+        },
+        {
+          "key": "C",
+          "text": "官庄"
+        },
+        {
+          "key": "D",
+          "text": "农庄"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c01-single-005",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第一章 进入近代后中华民族的磨难与抗争",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "中国封建社会政治的基本特征是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "高度中央集权的君主专制制度"
+        },
+        {
+          "key": "B",
+          "text": "族权和政权相结合的封建宗法等级制度"
+        },
+        {
+          "key": "C",
+          "text": "共和制"
+        },
+        {
+          "key": "D",
+          "text": "分封制"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c01-single-006",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第一章 进入近代后中华民族的磨难与抗争",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "提出了“物竞天择”“适者生存”的社会进化论思想的著作是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "《天演论》"
+        },
+        {
+          "key": "B",
+          "text": "《俄彼得变政记》"
+        },
+        {
+          "key": "C",
+          "text": "《变法通议》"
+        },
+        {
+          "key": "D",
+          "text": "《仁》"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c01-single-007",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第一章 进入近代后中华民族的磨难与抗争",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "中国近代史上最早签订的不平等条约是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "《南京条约》"
+        },
+        {
+          "key": "B",
+          "text": "《望厦条约》"
+        },
+        {
+          "key": "C",
+          "text": "《天津条约》"
+        },
+        {
+          "key": "D",
+          "text": "《黄埔条约》"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c01-single-009",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第一章 进入近代后中华民族的磨难与抗争",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "1840年鸦片战争后，中国逐渐沦为一个半殖民地半封建社会，这是一种从属于（  ）的畸形的社会形态",
+      "options": [
+        {
+          "key": "A",
+          "text": "资本主义世界体系"
+        },
+        {
+          "key": "B",
+          "text": "欧美列强"
+        },
+        {
+          "key": "C",
+          "text": "世界殖民体系"
+        },
+        {
+          "key": "D",
+          "text": "封建秩序"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c01-single-010",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第一章 进入近代后中华民族的磨难与抗争",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "1640年的（  ）标志着世界历史开始进入资本主义时代",
+      "options": [
+        {
+          "key": "A",
+          "text": "法国资产阶级革命"
+        },
+        {
+          "key": "B",
+          "text": "英国资产阶级革命"
+        },
+        {
+          "key": "C",
+          "text": "美国资产阶级革命"
+        },
+        {
+          "key": "D",
+          "text": "俄国废除农奴制改革"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c01-single-011",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第一章 进入近代后中华民族的磨难与抗争",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "1839年6月林则徐在广东（  ），完全是维护国家利益和民族尊严的正义行动",
+      "options": [
+        {
+          "key": "A",
+          "text": "领导虎门销烟"
+        },
+        {
+          "key": "B",
+          "text": "下令中断中英贸易"
+        },
+        {
+          "key": "C",
+          "text": "加强军备"
+        },
+        {
+          "key": "D",
+          "text": "武装百姓"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c01-single-012",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第一章 进入近代后中华民族的磨难与抗争",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "鸦片战争前英国殖民者之所以大量向中国走私鸦片，主要目的是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "牟取暴利扭转对华贸易逆差"
+        },
+        {
+          "key": "B",
+          "text": "用鸦片毒害中国人民的身心健康"
+        },
+        {
+          "key": "C",
+          "text": "取得在中国的贸易垄断权"
+        },
+        {
+          "key": "D",
+          "text": "逼迫清政府增设通商口岸"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c01-single-013",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第一章 进入近代后中华民族的磨难与抗争",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "中国近代史以鸦片战争为开端，主要是因为（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "中国社会性质开始发生根本变化"
+        },
+        {
+          "key": "B",
+          "text": "中国第一次被西方国家打败"
+        },
+        {
+          "key": "C",
+          "text": "中国长期闭关锁国状况被打破"
+        },
+        {
+          "key": "D",
+          "text": "民族矛盾取代了阶级矛盾"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c01-single-017",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第一章 进入近代后中华民族的磨难与抗争",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "清王朝的最高统治者慈禧太后在（  ）签订前夕，表示要“量中华之物力，结与国之欢心”",
+      "options": [
+        {
+          "key": "A",
+          "text": "《辛丑条约》"
+        },
+        {
+          "key": "B",
+          "text": "《马关条约》"
+        },
+        {
+          "key": "C",
+          "text": "《北京条约》"
+        },
+        {
+          "key": "D",
+          "text": "《天津条约》"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c01-single-019",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第一章 进入近代后中华民族的磨难与抗争",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "在近代西方列强侵略中国的过程中，外国教会中的某些势力还利用宗教和西学的名义，为资本帝国主义的侵略制造舆论。它们在中国办报纸、杂志，翻译、出版各种书刊。基督教在中国设立的最大的出版机构是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "强学会"
+        },
+        {
+          "key": "B",
+          "text": "广学会"
+        },
+        {
+          "key": "C",
+          "text": "保国会"
+        },
+        {
+          "key": "D",
+          "text": "万国公会"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c01-single-020",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第一章 进入近代后中华民族的磨难与抗争",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "在中国近代史上割占我国一百多万平方公里土地的国家是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "英国"
+        },
+        {
+          "key": "B",
+          "text": "法国"
+        },
+        {
+          "key": "C",
+          "text": "俄国"
+        },
+        {
+          "key": "D",
+          "text": "日本"
+        }
+      ],
+      "answer": "C",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c01-single-021",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第一章 进入近代后中华民族的磨难与抗争",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "中国封建社会宗法等级制度的核心是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "父权"
+        },
+        {
+          "key": "B",
+          "text": "夫权"
+        },
+        {
+          "key": "C",
+          "text": "宗族家长制"
+        },
+        {
+          "key": "D",
+          "text": "君权"
+        }
+      ],
+      "answer": "C",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c01-single-022",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第一章 进入近代后中华民族的磨难与抗争",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "允许外国公使进驻北京的条约是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "《南京条约》"
+        },
+        {
+          "key": "B",
+          "text": "《北京条约》"
+        },
+        {
+          "key": "C",
+          "text": "《天津条约》"
+        },
+        {
+          "key": "D",
+          "text": "《辛丑条约》"
+        }
+      ],
+      "answer": "C",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c01-single-023",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第一章 进入近代后中华民族的磨难与抗争",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "在中国近代史上规定允许外国人在中国投资设厂的条约是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "《南京条约》"
+        },
+        {
+          "key": "B",
+          "text": "《北京条约》"
+        },
+        {
+          "key": "C",
+          "text": "《天津条约》"
+        },
+        {
+          "key": "D",
+          "text": "《马关条约》"
+        }
+      ],
+      "answer": "D",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c01-single-024",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第一章 进入近代后中华民族的磨难与抗争",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "规定外国军队有权在北京使馆区和北京至大沽、山海关一线“留兵驻守”的条约是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "《北京条约》"
+        },
+        {
+          "key": "B",
+          "text": "《马关条约》"
+        },
+        {
+          "key": "C",
+          "text": "《天津条约》"
+        },
+        {
+          "key": "D",
+          "text": "《辛丑条约》"
+        }
+      ],
+      "answer": "D",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c01-single-025",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第一章 进入近代后中华民族的磨难与抗争",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "掌握中国海关管理权长达四十余年之久的是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "美国"
+        },
+        {
+          "key": "B",
+          "text": "英国"
+        },
+        {
+          "key": "C",
+          "text": "德国"
+        },
+        {
+          "key": "D",
+          "text": "法国"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c01-multiple-001",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第一章 进入近代后中华民族的磨难与抗争",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "19世纪40年代，西方殖民者通过哪些手段，使中国一步步沦为半殖民地半封建社会（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "军事侵略"
+        },
+        {
+          "key": "B",
+          "text": "政治控制"
+        },
+        {
+          "key": "C",
+          "text": "经济掠夺"
+        },
+        {
+          "key": "D",
+          "text": "文化渗透"
+        }
+      ],
+      "answer": "ABCD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c01-multiple-002",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第一章 进入近代后中华民族的磨难与抗争",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "19世纪五六十年代，沙皇俄国趁火打劫，通过一系列条约侵吞我国领土144万多平方千米，这些条约是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "中俄《瑷珲条约》"
+        },
+        {
+          "key": "B",
+          "text": "中俄《北京条约》"
+        },
+        {
+          "key": "C",
+          "text": "中俄《勘分西北界约记》"
+        },
+        {
+          "key": "D",
+          "text": "中俄《天津条约》"
+        }
+      ],
+      "answer": "ABC",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c01-multiple-003",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第一章 进入近代后中华民族的磨难与抗争",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "中国封建社会封建宗法等级制度的核心是宗族家长制，突出的是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "子权"
+        },
+        {
+          "key": "B",
+          "text": "父权"
+        },
+        {
+          "key": "C",
+          "text": "夫权"
+        },
+        {
+          "key": "D",
+          "text": "君权"
+        }
+      ],
+      "answer": "BCD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c01-multiple-005",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第一章 进入近代后中华民族的磨难与抗争",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "鸦片战争前夕，英国对华进行鸦片走私的危害有（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "造成了中国白银大量外流和财政危机"
+        },
+        {
+          "key": "B",
+          "text": "导致银贵钱轻，加重了劳动人民的负担"
+        },
+        {
+          "key": "C",
+          "text": "直接损害了中国人民的身心健康"
+        },
+        {
+          "key": "D",
+          "text": "促进了中国通商口岸的开放"
+        }
+      ],
+      "answer": "ABC",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c01-multiple-007",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第一章 进入近代后中华民族的磨难与抗争",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "中国近代史上的第一批不平等条约有（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "《南京条约》"
+        },
+        {
+          "key": "B",
+          "text": "《天津条约》"
+        },
+        {
+          "key": "C",
+          "text": "《黄埔条约》"
+        },
+        {
+          "key": "D",
+          "text": "《望厦条约》"
+        }
+      ],
+      "answer": "ACD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c01-multiple-008",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第一章 进入近代后中华民族的磨难与抗争",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "随着外国资本帝国主义的入侵，中国社会发生的根本性变化是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "封建经济变成了资本主义经济"
+        },
+        {
+          "key": "B",
+          "text": "独立的中国逐步变成半殖民地的中国"
+        },
+        {
+          "key": "C",
+          "text": "行商变成了买办"
+        },
+        {
+          "key": "D",
+          "text": "封建的中国变成了半封建的中国"
+        }
+      ],
+      "answer": "BD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c01-multiple-010",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第一章 进入近代后中华民族的磨难与抗争",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "随着中国逐渐从封建社会转变为半殖民地半封建社会，中国社会的阶级结构发生了变化，出现了两个新的阶级（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "无产阶级"
+        },
+        {
+          "key": "B",
+          "text": "包买商"
+        },
+        {
+          "key": "C",
+          "text": "资产阶级"
+        },
+        {
+          "key": "D",
+          "text": "富农"
+        }
+      ],
+      "answer": "AC",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c01-multiple-011",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第一章 进入近代后中华民族的磨难与抗争",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "中国半殖民地半封建社会的主要矛盾是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "帝国主义和中华民族的矛盾"
+        },
+        {
+          "key": "B",
+          "text": "农民阶级与地主阶级的矛盾"
+        },
+        {
+          "key": "C",
+          "text": "无产阶级与资产阶级的矛盾"
+        },
+        {
+          "key": "D",
+          "text": "封建主义与人民大众的矛盾"
+        }
+      ],
+      "answer": "AD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c01-multiple-012",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第一章 进入近代后中华民族的磨难与抗争",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "近代中国人民所面临的两大历史任务是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "争取民族独立和人民解放"
+        },
+        {
+          "key": "B",
+          "text": "反抗帝国主义的侵略"
+        },
+        {
+          "key": "C",
+          "text": "推翻清王朝的统治"
+        },
+        {
+          "key": "D",
+          "text": "实现国家的繁荣富强和人民的共同富裕"
+        }
+      ],
+      "answer": "AD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c01-multiple-016",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第一章 进入近代后中华民族的磨难与抗争",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "在近代侵略中国的过程中，最终被日本割走并占据长达半个世纪之久的中国领土是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "辽东半岛"
+        },
+        {
+          "key": "B",
+          "text": "福建"
+        },
+        {
+          "key": "C",
+          "text": "台湾全岛及其附属各岛屿"
+        },
+        {
+          "key": "D",
+          "text": "澎湖列岛"
+        }
+      ],
+      "answer": "CD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c01-multiple-018",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第一章 进入近代后中华民族的磨难与抗争",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "义和团运动的局限性表现在（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "存在着笼统的排外主义"
+        },
+        {
+          "key": "B",
+          "text": "被封建统治阶级利用，鼓吹“扶清灭洋”"
+        },
+        {
+          "key": "C",
+          "text": "存在着迷信落后倾向，宣扬刀枪不入"
+        },
+        {
+          "key": "D",
+          "text": "农民领袖在运动后期腐化堕落"
+        }
+      ],
+      "answer": "ABC",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c01-multiple-019",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第一章 进入近代后中华民族的磨难与抗争",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "19世纪70年代以后，（ ）等中国早期维新思想家不仅主张学习西方的科学技术，同时也要求吸纳西方的政治、经济学说",
+      "options": [
+        {
+          "key": "A",
+          "text": "王韬"
+        },
+        {
+          "key": "B",
+          "text": "薛福成"
+        },
+        {
+          "key": "C",
+          "text": "马建忠"
+        },
+        {
+          "key": "D",
+          "text": "郑观应"
+        }
+      ],
+      "answer": "ABCD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c01-multiple-022",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第一章 进入近代后中华民族的磨难与抗争",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "甲午中日战争期间，日本向中国勒索的赔款有（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "战争赔款2亿两白银"
+        },
+        {
+          "key": "B",
+          "text": "“赎辽费”3000万两白银"
+        },
+        {
+          "key": "C",
+          "text": "威海卫日军“守备费”150万两白银"
+        },
+        {
+          "key": "D",
+          "text": "日侨损失费150万两白银"
+        }
+      ],
+      "answer": "ABC",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c01-multiple-023",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第一章 进入近代后中华民族的磨难与抗争",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "1840年鸦片战争以来，西方列强对中国进行军事侵略的主要手段有（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "发动侵略战争，屠杀中国人民"
+        },
+        {
+          "key": "B",
+          "text": "侵占中国领土，划分势力范围"
+        },
+        {
+          "key": "C",
+          "text": "勒索赔款，抢掠财富"
+        },
+        {
+          "key": "D",
+          "text": "镇压中国人民的反抗"
+        }
+      ],
+      "answer": "ABCD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c01-multiple-024",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第一章 进入近代后中华民族的磨难与抗争",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "1840年鸦片战争以来，西方列强对中国进行政治控制的主要手段有（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "控制中国的内政外交"
+        },
+        {
+          "key": "B",
+          "text": "镇压中国人民的反抗"
+        },
+        {
+          "key": "C",
+          "text": "发动战争侵占领地"
+        },
+        {
+          "key": "D",
+          "text": "扶持收买代理人"
+        }
+      ],
+      "answer": "ABD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c01-multiple-025",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第一章 进入近代后中华民族的磨难与抗争",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "中国半殖民地半封建社会的特点主要有（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "帝国主义日益成为支配中国的决定性力量"
+        },
+        {
+          "key": "B",
+          "text": "封建地主土地所有制依然存在，成为中国走向现代化和民主化的严重障碍"
+        },
+        {
+          "key": "C",
+          "text": "封建势力成为资本帝国主义压迫奴役中国人民的社会基础和统治支柱"
+        },
+        {
+          "key": "D",
+          "text": "中国新兴的民族资本主义经济发展缓慢，力量软弱"
+        }
+      ],
+      "answer": "ABCD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c01-short-001",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第一章 进入近代后中华民族的磨难与抗争",
+      "type": "short",
+      "typeLabel": "简答题",
+      "stem": "怎样认识近代中国社会的主要矛盾以及中华民族面对的两大历史任务？",
+      "answer": "(1)在错综复杂的中国半殖民地半封建社会的两大主要矛盾是帝国主义和中华民族的矛盾、封建主义和人民大众的矛盾。而前一个是主要矛盾。在两种矛盾的作用下，中国的社会性质由封建社会转变成半殖民地半封建的社会性质。\n近代以来中华民族始终面临着的两大历史任务是：一是求得民族独立和人民解放；二是实现国家繁荣富强和人民共同富裕。这两个任务，是互相区别又互相紧密联系的。其区别在于， 二者的主体、内容是不一样的。由于腐朽的社会制度束缚着生产力的发展，阻碍着经济技术的进步，必须首先改变这种社会制度，争得民族独立和人民解放，才能为实现国家富强和人民富裕创造前提开辟道路。因为不经过反帝反封建的斗争，争得民族独立和人民解放，就不可能推翻帝国主义对中国的反动统治，改变它们控制中国经济财政命脉，利用特权向中国大量倾销商品和资本输出，压迫中国民族工商业发展的局面，就不可能废除封建地主土地所有制和专制政治制度，解放农村生产力，改善农民的生活，扩大民族工商业的国内市场；就不可能达到民族的团结，社会的稳定，从而集中力量进行经济、文化、教育等各方面的现代化建设，以实现国家的繁荣富强和人民的富裕幸福。",
+      "explanation": "",
+      "isReferenceAnswer": true
+    },
+    {
+      "id": "mch-c02-single-001",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第二章 不同社会力量对国家出路的早期探索",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "1843年，洪秀全、冯云山创立（    ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "拜上帝教"
+        },
+        {
+          "key": "B",
+          "text": "捻党"
+        },
+        {
+          "key": "C",
+          "text": "太平天国"
+        },
+        {
+          "key": "D",
+          "text": "强国会"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c02-single-004",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第二章 不同社会力量对国家出路的早期探索",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "1853年3月，太平天国颁布的革命纲领性文件是(    )",
+      "options": [
+        {
+          "key": "A",
+          "text": "《原道觉世训》"
+        },
+        {
+          "key": "B",
+          "text": "《天朝田亩制度》"
+        },
+        {
+          "key": "C",
+          "text": "《资政新篇》"
+        },
+        {
+          "key": "D",
+          "text": "《原道醒世训》"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c02-single-005",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第二章 不同社会力量对国家出路的早期探索",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "1862年，清政府在北京设立同文馆，培养(    )",
+      "options": [
+        {
+          "key": "A",
+          "text": "科技人才"
+        },
+        {
+          "key": "B",
+          "text": "政治人才"
+        },
+        {
+          "key": "C",
+          "text": "翻译人才"
+        },
+        {
+          "key": "D",
+          "text": "军事人才"
+        }
+      ],
+      "answer": "C",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c02-single-006",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第二章 不同社会力量对国家出路的早期探索",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "洋务运动破产的标志是(    )",
+      "options": [
+        {
+          "key": "A",
+          "text": "鸦片战争失败"
+        },
+        {
+          "key": "B",
+          "text": "中法战争失败"
+        },
+        {
+          "key": "C",
+          "text": "甲午战争失败"
+        },
+        {
+          "key": "D",
+          "text": "八国联军侵华战争失败"
+        }
+      ],
+      "answer": "C",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c02-single-007",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第二章 不同社会力量对国家出路的早期探索",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "洋务运动主要引进西方的(    )",
+      "options": [
+        {
+          "key": "A",
+          "text": "器物技术"
+        },
+        {
+          "key": "B",
+          "text": "政治制度"
+        },
+        {
+          "key": "C",
+          "text": "政治思想"
+        },
+        {
+          "key": "D",
+          "text": "军事理论"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c02-single-008",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第二章 不同社会力量对国家出路的早期探索",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "1895年，甲午战争失败后，清政府与日本签定(    )",
+      "options": [
+        {
+          "key": "A",
+          "text": "《南京条约》"
+        },
+        {
+          "key": "B",
+          "text": "《马关条约》"
+        },
+        {
+          "key": "C",
+          "text": "《辛丑条约》"
+        },
+        {
+          "key": "D",
+          "text": "《二十一条》"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c02-single-009",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第二章 不同社会力量对国家出路的早期探索",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "维新变法时期，维新派提出的政治主张是（    ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "君主立宪"
+        },
+        {
+          "key": "B",
+          "text": "民主共和"
+        },
+        {
+          "key": "C",
+          "text": "人民民主"
+        },
+        {
+          "key": "D",
+          "text": "宪政民主"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c02-single-010",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第二章 不同社会力量对国家出路的早期探索",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "中国近代史上第一次资产阶级启蒙运动是(    )",
+      "options": [
+        {
+          "key": "A",
+          "text": "洋务运动"
+        },
+        {
+          "key": "B",
+          "text": "维新运动"
+        },
+        {
+          "key": "C",
+          "text": "辛亥革命"
+        },
+        {
+          "key": "D",
+          "text": "五四运动"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c02-single-012",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第二章 不同社会力量对国家出路的早期探索",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "《天朝田亩制度》解决的中心问题是(    )",
+      "options": [
+        {
+          "key": "A",
+          "text": "政治问题"
+        },
+        {
+          "key": "B",
+          "text": "经济问题"
+        },
+        {
+          "key": "C",
+          "text": "军事问题"
+        },
+        {
+          "key": "D",
+          "text": "土地问题"
+        }
+      ],
+      "answer": "D",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c02-single-014",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第二章 不同社会力量对国家出路的早期探索",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "太平天国运动不同于以前农民战争的是(    )",
+      "options": [
+        {
+          "key": "A",
+          "text": "有了反封建内容"
+        },
+        {
+          "key": "B",
+          "text": "有了反侵略爱国内容"
+        },
+        {
+          "key": "C",
+          "text": "有了资产阶级领导"
+        },
+        {
+          "key": "D",
+          "text": "有了无产阶级领导"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c02-single-016",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第二章 不同社会力量对国家出路的早期探索",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "太平天国革命后期的纲领《资政新篇》的作者是(    )",
+      "options": [
+        {
+          "key": "A",
+          "text": "洪秀全"
+        },
+        {
+          "key": "B",
+          "text": "冯云山"
+        },
+        {
+          "key": "C",
+          "text": "洪仁玕"
+        },
+        {
+          "key": "D",
+          "text": "石达开"
+        }
+      ],
+      "answer": "C",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c02-single-018",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第二章 不同社会力量对国家出路的早期探索",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "“中学为体，西学为用”思想的提出者属于（    ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "农民阶级革命派"
+        },
+        {
+          "key": "B",
+          "text": "资产阶级改良派"
+        },
+        {
+          "key": "C",
+          "text": "洋务派"
+        },
+        {
+          "key": "D",
+          "text": "地主阶级保守派"
+        }
+      ],
+      "answer": "C",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c02-single-019",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第二章 不同社会力量对国家出路的早期探索",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "戊戌维新运动的性质是(    )",
+      "options": [
+        {
+          "key": "A",
+          "text": "农民阶级反封建斗争"
+        },
+        {
+          "key": "B",
+          "text": "地主阶级改良运动"
+        },
+        {
+          "key": "C",
+          "text": "资产阶级改良运动"
+        },
+        {
+          "key": "D",
+          "text": "资产阶级革命运动"
+        }
+      ],
+      "answer": "C",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c02-single-020",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第二章 不同社会力量对国家出路的早期探索",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "洋务运动举办的规模最大的军火工厂是(    )",
+      "options": [
+        {
+          "key": "A",
+          "text": "天津机器局"
+        },
+        {
+          "key": "B",
+          "text": "江南制造总局"
+        },
+        {
+          "key": "C",
+          "text": "金陵机器局"
+        },
+        {
+          "key": "D",
+          "text": "福州船政局"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c02-single-021",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第二章 不同社会力量对国家出路的早期探索",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "19世纪60年代，洋务派举办的洋务活动(    )",
+      "options": [
+        {
+          "key": "A",
+          "text": "以教育事业为重"
+        },
+        {
+          "key": "B",
+          "text": "以运输工业为重点"
+        },
+        {
+          "key": "C",
+          "text": "以军事工业为重点"
+        },
+        {
+          "key": "D",
+          "text": "以民用工业为重点"
+        }
+      ],
+      "answer": "C",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c02-single-022",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第二章 不同社会力量对国家出路的早期探索",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "近代中国知识分子的第一次群众性爱国运动是指(    )",
+      "options": [
+        {
+          "key": "A",
+          "text": "义和团运动"
+        },
+        {
+          "key": "B",
+          "text": "公车上书"
+        },
+        {
+          "key": "C",
+          "text": "洋务运动"
+        },
+        {
+          "key": "D",
+          "text": "五四运动"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c02-single-023",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第二章 不同社会力量对国家出路的早期探索",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "太平天国运动失败的根本原因是(    )",
+      "options": [
+        {
+          "key": "A",
+          "text": "农民阶级的局限性"
+        },
+        {
+          "key": "B",
+          "text": "战略失误导致北伐失利"
+        },
+        {
+          "key": "C",
+          "text": "遭到中外反动势力的联合绞杀"
+        },
+        {
+          "key": "D",
+          "text": "领导集团的内部斗争"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c02-single-024",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第二章 不同社会力量对国家出路的早期探索",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "左宗棠开办的近代军事工业是(    )",
+      "options": [
+        {
+          "key": "A",
+          "text": "湖北织布局"
+        },
+        {
+          "key": "B",
+          "text": "继昌隆缫丝厂"
+        },
+        {
+          "key": "C",
+          "text": "福州船政局"
+        },
+        {
+          "key": "D",
+          "text": "发昌机器厂"
+        }
+      ],
+      "answer": "C",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c02-single-025",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第二章 不同社会力量对国家出路的早期探索",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "洋务运动后期，洋务派打出的旗号是 (   )",
+      "options": [
+        {
+          "key": "A",
+          "text": "“师夷长技以制夷”"
+        },
+        {
+          "key": "B",
+          "text": "“自强” (前期)"
+        },
+        {
+          "key": "C",
+          "text": "“扶清灭洋”"
+        },
+        {
+          "key": "D",
+          "text": "“求富”"
+        }
+      ],
+      "answer": "D",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c02-multiple-001",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第二章 不同社会力量对国家出路的早期探索",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "太平天国政权颁布的纲领性文献有(   )",
+      "options": [
+        {
+          "key": "A",
+          "text": "《天朝田亩制度》"
+        },
+        {
+          "key": "B",
+          "text": "《醒道觉世训》"
+        },
+        {
+          "key": "C",
+          "text": "《劝世良言》"
+        },
+        {
+          "key": "D",
+          "text": "《资政新篇》"
+        }
+      ],
+      "answer": "AD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c02-multiple-002",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第二章 不同社会力量对国家出路的早期探索",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "下列关于《天朝田亩制度》叙述正确的是（   ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "确定了平均分配土地的方案"
+        },
+        {
+          "key": "B",
+          "text": "是以解决土地问题为中心的比较完整的社会改革方案"
+        },
+        {
+          "key": "C",
+          "text": "具有空想性质，不可能实现"
+        },
+        {
+          "key": "D",
+          "text": "它的主张从根本上否定了封建社会的基础——地主的土地所有制"
+        }
+      ],
+      "answer": "ABCD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c02-multiple-003",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第二章 不同社会力量对国家出路的早期探索",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "太平天国农民战争爆发的原因有（   ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "鸦片战争失败以后，为支付对列强的巨额赔款，同时也为了弥补财政亏空，清政府加重了赋税的征收"
+        },
+        {
+          "key": "B",
+          "text": "各级官吏在征收钱粮时往往浮收勒扣，横征暴敛，农民的负担更为加重"
+        },
+        {
+          "key": "C",
+          "text": "由于西方资本主义的入侵，中国的农业和家庭手工业相结合的自然经济逐渐解体"
+        },
+        {
+          "key": "D",
+          "text": "满汉民族矛盾"
+        }
+      ],
+      "answer": "ABC",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c02-multiple-004",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第二章 不同社会力量对国家出路的早期探索",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "太平天国运动失败的主要原因是(   )",
+      "options": [
+        {
+          "key": "A",
+          "text": "中外反动势力的联合镇压"
+        },
+        {
+          "key": "B",
+          "text": "没有科学的理论指导"
+        },
+        {
+          "key": "C",
+          "text": "对于西方资本主义侵略者缺乏理性认识"
+        },
+        {
+          "key": "D",
+          "text": "太平天国政权的日益封建化"
+        }
+      ],
+      "answer": "ABCD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c02-multiple-005",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第二章 不同社会力量对国家出路的早期探索",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "与以往农民战争相比，太平天国运动新的时代特点表现在（   ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "发动规模空前巨大"
+        },
+        {
+          "key": "B",
+          "text": "反对封建主义同时反对帝国主义侵略"
+        },
+        {
+          "key": "C",
+          "text": "《天朝田亩制度》的平均主义思想以及《资政新编》的资本主义色彩"
+        },
+        {
+          "key": "D",
+          "text": "一定程度上削弱了封建统治的精神支柱"
+        }
+      ],
+      "answer": "ABCD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c02-multiple-006",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第二章 不同社会力量对国家出路的早期探索",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "太平天国起义及其失败表明 (   )",
+      "options": [
+        {
+          "key": "A",
+          "text": "农民具有伟大的革命潜力"
+        },
+        {
+          "key": "B",
+          "text": "农民不能担负起领导反帝反封建斗争取得胜利的重任"
+        },
+        {
+          "key": "C",
+          "text": "单纯的农民战争不可能完成争取民族独立和人民解放的历史任务"
+        },
+        {
+          "key": "D",
+          "text": "农民是中国革命的主力军"
+        }
+      ],
+      "answer": "ABC",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c02-multiple-007",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第二章 不同社会力量对国家出路的早期探索",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "从 19 世纪 60 年代到 90 年代，洋务派举办的洋务事业有（   ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "兴办军用、民用企业"
+        },
+        {
+          "key": "B",
+          "text": "建立新式海军"
+        },
+        {
+          "key": "C",
+          "text": "创办新式学堂"
+        },
+        {
+          "key": "D",
+          "text": "派遣留学生"
+        }
+      ],
+      "answer": "ABCD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c02-multiple-008",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第二章 不同社会力量对国家出路的早期探索",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "下列关于洋务运动叙述正确的是（   ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "洋务运动是封建统治阶级为了维护自己的统治而进行的一场自救运动"
+        },
+        {
+          "key": "B",
+          "text": "是由资产阶级发动的"
+        },
+        {
+          "key": "C",
+          "text": "口号是“自强”和“求富”"
+        },
+        {
+          "key": "D",
+          "text": "触及到了封建统治的根基"
+        }
+      ],
+      "answer": "AC",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c02-multiple-009",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第二章 不同社会力量对国家出路的早期探索",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "康有为、梁启超、谭嗣同、严复等维新派通过哪些行动宣传变法维新主张（   ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "向皇帝上书"
+        },
+        {
+          "key": "B",
+          "text": "著书立说"
+        },
+        {
+          "key": "C",
+          "text": "介绍外国的变法的经验教训"
+        },
+        {
+          "key": "D",
+          "text": "办学会、办报纸 、设学堂"
+        }
+      ],
+      "answer": "ABCD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c02-multiple-010",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第二章 不同社会力量对国家出路的早期探索",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "19世纪90年代，资产阶级维新派与封建守旧派激烈论战主要问题是（   ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "要不要变法"
+        },
+        {
+          "key": "B",
+          "text": "要不要实行民主共和"
+        },
+        {
+          "key": "C",
+          "text": "要不要废八股、改科举和兴西学"
+        },
+        {
+          "key": "D",
+          "text": "要不要兴民权、设议院，实行君主立宪"
+        }
+      ],
+      "answer": "ACD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c02-multiple-011",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第二章 不同社会力量对国家出路的早期探索",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "近代中国戊戌变法主要内容有 (   )",
+      "options": [
+        {
+          "key": "A",
+          "text": "政治上，改革政治机构，裁撤冗官，任用维新人士"
+        },
+        {
+          "key": "B",
+          "text": "经济上，鼓励私人兴办工矿企业"
+        },
+        {
+          "key": "C",
+          "text": "文化教育方面，创设京师大学堂，在各地设立中、小学堂；提倡西学，翻译西方书籍，传播新思想"
+        },
+        {
+          "key": "D",
+          "text": "军事上，训练新式军队"
+        }
+      ],
+      "answer": "ABCD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c02-multiple-012",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第二章 不同社会力量对国家出路的早期探索",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "戊戌维新运动在中国近代史上的重大历史意义，主要体现在戊戌维新运动是一场 （   ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "反对帝国主义的革命运动"
+        },
+        {
+          "key": "B",
+          "text": "爱国救亡运动"
+        },
+        {
+          "key": "C",
+          "text": "资产阶级性质的政治改革运动"
+        },
+        {
+          "key": "D",
+          "text": "思想启蒙运动"
+        }
+      ],
+      "answer": "BCD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c02-multiple-013",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第二章 不同社会力量对国家出路的早期探索",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "下列关于戊戌维新运动中维新派与守旧派论战的表述正确的是（   ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "论战的实质是资产阶级思想与封建主义思想在中国的第一次正面交锋"
+        },
+        {
+          "key": "B",
+          "text": "论战主要围绕要不要变法；要不要兴民权、设议院，实行君主立宪；要不要废八股、改科举和兴西学等问题展开"
+        },
+        {
+          "key": "C",
+          "text": "论战所涉及的领域十分广泛，进一步开阔了新型知识分子的眼界，解放了人们长期受到束缚的思想"
+        },
+        {
+          "key": "D",
+          "text": "通过论战，西方资产阶级社会政治学说在中国得到进一步的传播，维新变法政治运动的帷幕随之拉开"
+        }
+      ],
+      "answer": "ABCD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c02-multiple-014",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第二章 不同社会力量对国家出路的早期探索",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "戊戌维新是一场资产阶级性质的改良运动，是因为“百日维新”期间颁布的各项政令（   ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "使资产阶级享受一定程度的政治权利"
+        },
+        {
+          "key": "B",
+          "text": "促进了资本主义工商业的发展"
+        },
+        {
+          "key": "C",
+          "text": "开放一定程度的言论自由"
+        },
+        {
+          "key": "D",
+          "text": "开放一定程度的出版自由"
+        }
+      ],
+      "answer": "ABCD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c02-multiple-015",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第二章 不同社会力量对国家出路的早期探索",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "戊戌维新运动的失败，主要是由于维新派自身的局限和以慈禧太后为首的强大的守旧势力的反对，其中维新派的局限性体现在（   ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "不敢否定封建主义"
+        },
+        {
+          "key": "B",
+          "text": "对帝国主义抱有幻想"
+        },
+        {
+          "key": "C",
+          "text": "害怕人民群众"
+        },
+        {
+          "key": "D",
+          "text": "民族资产阶级力量弱小"
+        }
+      ],
+      "answer": "ABC",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c02-multiple-016",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第二章 不同社会力量对国家出路的早期探索",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "下列关于戊戌变法的说法正确的是（   ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "“公车上书”为变法维新运动揭开了序幕"
+        },
+        {
+          "key": "B",
+          "text": "戊戌变法从开始到失败历时103天"
+        },
+        {
+          "key": "C",
+          "text": "慈禧太后为首的保守势力镇压了戊戌变法"
+        },
+        {
+          "key": "D",
+          "text": "是中国民族资产阶级登上政治舞台的第一次表演"
+        }
+      ],
+      "answer": "ABCD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c02-multiple-017",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第二章 不同社会力量对国家出路的早期探索",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "太平天国的历史意义有（   ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "沉重打击了封建统治阶级，强烈撼动了清政府的统治根基"
+        },
+        {
+          "key": "B",
+          "text": "比较完整地表达了千百年来农民对拥有土地的渴望"
+        },
+        {
+          "key": "C",
+          "text": "冲击了孔子和儒家经典的正统权威，在一定程度是削弱了封建统治的精神支柱"
+        },
+        {
+          "key": "D",
+          "text": "有力打击了外国侵略势力，冲击了西方殖民主义在亚洲的统治"
+        }
+      ],
+      "answer": "ABCD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c02-multiple-018",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第二章 不同社会力量对国家出路的早期探索",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "洋务运动的历史地位（   ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "是近代中国人探索国家出路的一次尝试。"
+        },
+        {
+          "key": "B",
+          "text": "客观上促进了中国早期工业和民族资本主义的发展。"
+        },
+        {
+          "key": "C",
+          "text": "是中国近代教育的开始"
+        },
+        {
+          "key": "D",
+          "text": "传统观念受到冲击。"
+        }
+      ],
+      "answer": "ABCD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c02-multiple-019",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第二章 不同社会力量对国家出路的早期探索",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "在向西方学习的过程中，戊戌变法区别于洋务运动的地方有（   ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "学习西方的科学技术"
+        },
+        {
+          "key": "B",
+          "text": "学习西方的政治制度"
+        },
+        {
+          "key": "C",
+          "text": "宣传自由平等和社会进化观念，批判封建君权和封建纲常伦理"
+        },
+        {
+          "key": "D",
+          "text": "主张用君主立宪制度取代君主专制制度"
+        }
+      ],
+      "answer": "BCD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c02-multiple-020",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第二章 不同社会力量对国家出路的早期探索",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "十九世纪下半叶，以自强求富为目标的洋务运动历时30年，其最终失败的重要原因是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "指导思想的封建性"
+        },
+        {
+          "key": "B",
+          "text": "对外具有依赖性"
+        },
+        {
+          "key": "C",
+          "text": "资金人才的匮乏性"
+        },
+        {
+          "key": "D",
+          "text": "洋务企业管理的腐朽性"
+        }
+      ],
+      "answer": "ABD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c02-short-001",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第二章 不同社会力量对国家出路的早期探索",
+      "type": "short",
+      "typeLabel": "简答题",
+      "stem": "如何认识洋务运动的性质以及失败的原因、教训？",
+      "answer": "洋务运动的性质是地主阶级统治集团内部的洋务派进行的一些列“自救”活动，是失败的封建统治者的自救运动。\n（1）洋务运动具有封建性。洋务运动的指导思想是“中学为体，西学为用”，维护封建的上层建筑、经济基础的条件下学习西方发展一些近代企业。\n（2）洋务运动对西方列强具有依赖性。\n在中国近代半殖民地半封建进程日益深重的情况下，越是积极引进西方的“船坚炮利”，也就越加深了对西方列强的依赖性。\n西方列强通过扶植洋务派，达到控制和操纵清廷的目的。\n（3）洋务企业的管理具有腐朽性。洋务派所办的新式企业在管理方面仍采取封建衙门式的管理方法，使洋务企业缺乏应有的生机和活力。\n（4）清朝统治集团中的顽固势力的阻挠也是原因之一。",
+      "explanation": "",
+      "isReferenceAnswer": true
+    },
+    {
+      "id": "mch-c03-single-001",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第三章 辛亥革命与君主专制制度的终结",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "20世纪中国的第一次历史性巨变是（    ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "太平天国农民战争"
+        },
+        {
+          "key": "B",
+          "text": "辛亥革命"
+        },
+        {
+          "key": "C",
+          "text": "戊戌变法"
+        },
+        {
+          "key": "D",
+          "text": "义和团运动"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c03-single-002",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第三章 辛亥革命与君主专制制度的终结",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "中国近代第一个领导资产阶级革命的全国性政党是（    ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "兴中会"
+        },
+        {
+          "key": "B",
+          "text": "光复会"
+        },
+        {
+          "key": "C",
+          "text": "中国同盟会"
+        },
+        {
+          "key": "D",
+          "text": "国民党"
+        }
+      ],
+      "answer": "C",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c03-single-003",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第三章 辛亥革命与君主专制制度的终结",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "1894年，孙中山在美国的檀香山创立了中国第一个革命团体（   ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "光复会"
+        },
+        {
+          "key": "B",
+          "text": "同盟会"
+        },
+        {
+          "key": "C",
+          "text": "兴中会"
+        },
+        {
+          "key": "D",
+          "text": "华兴会"
+        }
+      ],
+      "answer": "C",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c03-single-004",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第三章 辛亥革命与君主专制制度的终结",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "中国历史上第一部具有资产阶级共和国宪法性质的法典是（    ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "《中华民国临时约法》"
+        },
+        {
+          "key": "B",
+          "text": "《钦定宪法大纲》"
+        },
+        {
+          "key": "C",
+          "text": "《中华民国约法》"
+        },
+        {
+          "key": "D",
+          "text": "《中华民国宪法》"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c03-single-005",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第三章 辛亥革命与君主专制制度的终结",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "中国一次比较完全意义上的资产阶级民主革命是（    ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "辛亥革命"
+        },
+        {
+          "key": "B",
+          "text": "太平天国农民战争"
+        },
+        {
+          "key": "C",
+          "text": "洋务运动"
+        },
+        {
+          "key": "D",
+          "text": "戊戌变法"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c03-single-006",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第三章 辛亥革命与君主专制制度的终结",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "资产阶级革命派的阶级基础是（    ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "大地主大资产阶级"
+        },
+        {
+          "key": "B",
+          "text": "民族资产阶级"
+        },
+        {
+          "key": "C",
+          "text": "工人阶级"
+        },
+        {
+          "key": "D",
+          "text": "农民阶级"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c03-single-007",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第三章 辛亥革命与君主专制制度的终结",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "同盟会成立后，将（  ）作为自己的机关报",
+      "options": [
+        {
+          "key": "A",
+          "text": "《民报》"
+        },
+        {
+          "key": "B",
+          "text": "《新民丛报》"
+        },
+        {
+          "key": "C",
+          "text": "《万国公报》"
+        },
+        {
+          "key": "D",
+          "text": "《顺天时报》"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c03-single-009",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第三章 辛亥革命与君主专制制度的终结",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "中国近代历史上一个比较完整的资产阶级民主革命纲领是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "兴中会的革命纲领"
+        },
+        {
+          "key": "B",
+          "text": "三民主义学说"
+        },
+        {
+          "key": "C",
+          "text": "中国国民党章程"
+        },
+        {
+          "key": "D",
+          "text": "《钦定宪法大纲》"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c03-single-010",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第三章 辛亥革命与君主专制制度的终结",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "辛亥革命的高潮是（    ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "保路运动"
+        },
+        {
+          "key": "B",
+          "text": "黄花岗起义"
+        },
+        {
+          "key": "C",
+          "text": "武昌起义"
+        },
+        {
+          "key": "D",
+          "text": "中华民国成立"
+        }
+      ],
+      "answer": "C",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c03-single-011",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第三章 辛亥革命与君主专制制度的终结",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "北洋军阀政府代表的是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "民族资产阶级"
+        },
+        {
+          "key": "B",
+          "text": "大地主和买办资产阶级"
+        },
+        {
+          "key": "C",
+          "text": "小资产阶级知识分子利益"
+        },
+        {
+          "key": "D",
+          "text": "工农利益"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c03-single-012",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第三章 辛亥革命与君主专制制度的终结",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "袁世凯为了复辟帝制，他竟然基本接受严重损害中国权益的 （  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "“西原借款”"
+        },
+        {
+          "key": "B",
+          "text": "“二十一条”"
+        },
+        {
+          "key": "C",
+          "text": "“善后大借款”"
+        },
+        {
+          "key": "D",
+          "text": "《天津条约》"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c03-single-013",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第三章 辛亥革命与君主专制制度的终结",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "1913年3月被袁世凯杀害的是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "蔡元培"
+        },
+        {
+          "key": "B",
+          "text": "邹容"
+        },
+        {
+          "key": "C",
+          "text": "宋教仁"
+        },
+        {
+          "key": "D",
+          "text": "黄兴"
+        }
+      ],
+      "answer": "C",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c03-single-014",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第三章 辛亥革命与君主专制制度的终结",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "孙中山所说的政治革命是(  )",
+      "options": [
+        {
+          "key": "A",
+          "text": "民生主义"
+        },
+        {
+          "key": "B",
+          "text": "民族主义"
+        },
+        {
+          "key": "C",
+          "text": "民权主义"
+        },
+        {
+          "key": "D",
+          "text": "平均地权"
+        }
+      ],
+      "answer": "C",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c03-single-017",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第三章 辛亥革命与君主专制制度的终结",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "在中国延续了两千多年的封建帝制覆灭的标志是(  )",
+      "options": [
+        {
+          "key": "A",
+          "text": "1911年10月10日武昌起义"
+        },
+        {
+          "key": "B",
+          "text": "1912年1月1日中华民国成立"
+        },
+        {
+          "key": "C",
+          "text": "1912年2月12日清帝退位"
+        },
+        {
+          "key": "D",
+          "text": "1912年3月10日袁世凯在北京就职"
+        }
+      ],
+      "answer": "C",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c03-single-018",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第三章 辛亥革命与君主专制制度的终结",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "清政府于1906年宣布“预备仿行宪政”，并于1908年颁布了（   ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "《钦定宪法大纲》"
+        },
+        {
+          "key": "B",
+          "text": "《中华民国临时约法》"
+        },
+        {
+          "key": "C",
+          "text": "《明定国是》"
+        },
+        {
+          "key": "D",
+          "text": "《商律》"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c03-single-019",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第三章 辛亥革命与君主专制制度的终结",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "标志着以慈溪太后为首的清政府甘当“洋人的朝廷”的事件是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "八国联军入侵北京"
+        },
+        {
+          "key": "B",
+          "text": "镇压义和团运动"
+        },
+        {
+          "key": "C",
+          "text": "戊戌政变"
+        },
+        {
+          "key": "D",
+          "text": "《辛丑条约》的签订"
+        }
+      ],
+      "answer": "D",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c03-single-020",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第三章 辛亥革命与君主专制制度的终结",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "1915年12月25日，反对袁世凯称帝，宣布云南独立的是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "李烈钧"
+        },
+        {
+          "key": "B",
+          "text": "蔡锷"
+        },
+        {
+          "key": "C",
+          "text": "唐继尧"
+        },
+        {
+          "key": "D",
+          "text": "黄兴"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c03-multiple-001",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第三章 辛亥革命与君主专制制度的终结",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "资产阶级革命派的骨干力量是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "地主阶级"
+        },
+        {
+          "key": "B",
+          "text": "资产阶级知识分子"
+        },
+        {
+          "key": "C",
+          "text": "小资产阶级知识分子"
+        },
+        {
+          "key": "D",
+          "text": "工农阶级"
+        }
+      ],
+      "answer": "BC",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c03-multiple-002",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第三章 辛亥革命与君主专制制度的终结",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "中国同盟会的政治纲领包括（     )",
+      "options": [
+        {
+          "key": "A",
+          "text": "驱逐鞑虏，恢复中华"
+        },
+        {
+          "key": "B",
+          "text": "创立民国"
+        },
+        {
+          "key": "C",
+          "text": "平均地权"
+        },
+        {
+          "key": "D",
+          "text": "节制资本"
+        }
+      ],
+      "answer": "ABC",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c03-multiple-003",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第三章 辛亥革命与君主专制制度的终结",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "随着民主革命思想的传播，涌现出一批民主革命的思想家和宣传家，他们主要是（   ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "章炳麟"
+        },
+        {
+          "key": "B",
+          "text": "邹容"
+        },
+        {
+          "key": "C",
+          "text": "陈天华"
+        },
+        {
+          "key": "D",
+          "text": "鲁迅"
+        }
+      ],
+      "answer": "ABC",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c03-multiple-004",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第三章 辛亥革命与君主专制制度的终结",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "革命派和维新派论战的问题有（   ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "要不要以革命的手段推翻清政府"
+        },
+        {
+          "key": "B",
+          "text": "要不要推翻帝制，实行共和"
+        },
+        {
+          "key": "C",
+          "text": "要不要进行社会革命"
+        },
+        {
+          "key": "D",
+          "text": "要不要废八股、改科举和兴学堂"
+        }
+      ],
+      "answer": "ABC",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c03-multiple-007",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第三章 辛亥革命与君主专制制度的终结",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "孙中山等革命党人为维护资产阶级民主革命成果进行的一系列奋斗有（    ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "护国运动"
+        },
+        {
+          "key": "B",
+          "text": "第一次护法运动"
+        },
+        {
+          "key": "C",
+          "text": "二次革命"
+        },
+        {
+          "key": "D",
+          "text": "第二次护法运动"
+        }
+      ],
+      "answer": "ABCD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c03-multiple-008",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第三章 辛亥革命与君主专制制度的终结",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "1911年武昌起义的具体组织者和发动者是(     )",
+      "options": [
+        {
+          "key": "A",
+          "text": "兴中会"
+        },
+        {
+          "key": "B",
+          "text": "文学社"
+        },
+        {
+          "key": "C",
+          "text": "华兴会"
+        },
+        {
+          "key": "D",
+          "text": "共进会"
+        }
+      ],
+      "answer": "BD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c03-multiple-009",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第三章 辛亥革命与君主专制制度的终结",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "资产阶级革命派传播革命思想的代表著作有（   ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "《驳康有为论革命书》"
+        },
+        {
+          "key": "B",
+          "text": "《革命军》"
+        },
+        {
+          "key": "C",
+          "text": "《警世钟》"
+        },
+        {
+          "key": "D",
+          "text": "《猛回头》"
+        }
+      ],
+      "answer": "ABCD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c03-multiple-010",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第三章 辛亥革命与君主专制制度的终结",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "1905年孙中山在《民报》发刊词中，将同盟会纲领概括为（   ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "民族主义"
+        },
+        {
+          "key": "B",
+          "text": "民权主义"
+        },
+        {
+          "key": "C",
+          "text": "民生主义"
+        },
+        {
+          "key": "D",
+          "text": "民治主义"
+        }
+      ],
+      "answer": "ABC",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c03-short-001",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第三章 辛亥革命与君主专制制度的终结",
+      "type": "short",
+      "typeLabel": "简答题",
+      "stem": "简述三民主义学说",
+      "answer": "1905年11月，孙中山在《民报》发刊词中，将同盟会纲领概括为三大主义, 即民族主义、民权主义、民生主义，后被称为三民主义。民族主义包括“驱除鞑虏，恢复中华”两项内容。一是以革命手段推翻清王朝，改变它一贯推行的民族歧视和民族压迫政策；二是追求独立，建立“民族独立的国家”。民权主义的内容是“创立民国”，即推翻封建君主专制制度，建立资产阶级民主共和国。民生主义的内容是“平均地权”，也就是孙中山所说的社会革命。",
+      "explanation": "",
+      "isReferenceAnswer": true
+    },
+    {
+      "id": "mch-c03-short-002",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第三章 辛亥革命与君主专制制度的终结",
+      "type": "short",
+      "typeLabel": "简答题",
+      "stem": "关于革命派与改良派辩论的内容及意义？",
+      "answer": "1905年至1907年，以孙中山为代表的革命派和以康有为为代表的改良派展开论战。\n主要内容：（1）要不要以革命手段推翻清王朝。（2）要不要推翻帝制，实行共和。（3）要不要进行社会革命。\n意义：通过这场论战，划清了革命与改良的界限，传播了民主革命思想，促进了革命形势的发展。",
+      "explanation": "",
+      "isReferenceAnswer": true
+    },
+    {
+      "id": "mch-c03-short-003",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第三章 辛亥革命与君主专制制度的终结",
+      "type": "short",
+      "typeLabel": "简答题",
+      "stem": "怎样看待中华民国临时政府的性质？",
+      "answer": "南京临时政府是一个资产阶级共和国性质的革命政权。资产阶级革命派在这个政权中占有领导和主体的地位。在作为国家立法机关的临时参议院中，同盟会会员也占多数。南京临时政府制定的各项政策措施，集中代表和反映了中国民族资产阶级的愿望和利益，在相当程度上也符合广大中国人民的利益。\n南京临时政府内政外交方面也有局限性。一是承认清政府与列强所定的一切不平等条约和所欠的一切外债。二是没有提出可以满足农民土地要求的政策和措施。",
+      "explanation": "",
+      "isReferenceAnswer": true
+    },
+    {
+      "id": "mch-c03-short-004",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第三章 辛亥革命与君主专制制度的终结",
+      "type": "short",
+      "typeLabel": "简答题",
+      "stem": "为什么说孙中山领导的辛亥革命引起了近代中国的历史性巨大变化？",
+      "answer": "辛亥革命是孙中山领导的以反对君主专制制度、建立资产阶级共和国为目的的革命，是一次比较完全意义上的资产民主革命。在近代历史上，辛亥革命是中国人民救亡图存、振兴中华而奋起革命的一个里程碑，它使中国发生了历史性巨变。\n辛亥革命推翻了清王朝在中国的统治，沉重打击了中外反动势力在中国的统治。为中国人民革命斗争的发展开辟了道路；辛亥革命结束了统治中国两千多年的封建君主专制制度，建立了中国历史上第一个资产阶级共和政府，使民主共和的观念开始深入人心；辛亥革命也是一场思想解放运动。辛亥革命激发了人民的爱国热情和民族觉醒，打开了思想进步的闸门；辛亥革命促使社会经济、思想习惯和社会风俗等方面发生了新的积极变化；辛亥革命不仅在一定程度上打击了帝国主义的侵略势力，而且推动了亚洲各国民族解放运动的高涨。",
+      "explanation": "",
+      "isReferenceAnswer": true
+    },
+    {
+      "id": "mch-c04-single-001",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "在中国最早讴歌十月革命、比较系统地介绍马克思主义的是（    ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "陈独秀"
+        },
+        {
+          "key": "B",
+          "text": "李大钊"
+        },
+        {
+          "key": "C",
+          "text": "毛泽东"
+        },
+        {
+          "key": "D",
+          "text": "瞿秋白"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c04-single-002",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "新民主主义革命的开端是（      ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "中共二大"
+        },
+        {
+          "key": "B",
+          "text": "中国共产党的成立"
+        },
+        {
+          "key": "C",
+          "text": "中国无产阶级的产生"
+        },
+        {
+          "key": "D",
+          "text": "五四运动"
+        }
+      ],
+      "answer": "D",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c04-single-003",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "1915年9月，陈独秀在上海创办《青年杂志》。他在该刊发刊词中宣称，“盖改造青年之思想，辅导青年之修养，为本志之天职。批评时政，非其旨也。”此时陈独秀把主要注意力倾注于思想变革的原因是（   ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "他认定改造国民性是政治变革的前提"
+        },
+        {
+          "key": "B",
+          "text": "他对资本阶级民主主义产生了怀疑"
+        },
+        {
+          "key": "C",
+          "text": "他对政治问题不感兴趣"
+        },
+        {
+          "key": "D",
+          "text": "他认为批评时政不利于改造青年思想"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c04-single-004",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "中国共产党第一次提出明确的反帝反封建的民主革命纲领是在（   ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "中共“一大”会议上"
+        },
+        {
+          "key": "B",
+          "text": "中共“二大”会议上"
+        },
+        {
+          "key": "C",
+          "text": "中共“三大”会议上"
+        },
+        {
+          "key": "D",
+          "text": "中共“四大”会议上"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c04-single-005",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "下列哪篇文章表明，李大钊已经成为中国的第一个马克思主义者。（   ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "《法俄革命之比较观》"
+        },
+        {
+          "key": "B",
+          "text": "《庶民的胜利》"
+        },
+        {
+          "key": "C",
+          "text": "《Bolshevism的胜利》"
+        },
+        {
+          "key": "D",
+          "text": "《我的马克思主义观》"
+        }
+      ],
+      "answer": "D",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c04-single-006",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "中国工人阶级开始以独立的姿态登上历史舞台是在(   )",
+      "options": [
+        {
+          "key": "A",
+          "text": "辛亥革命"
+        },
+        {
+          "key": "B",
+          "text": "新文化运动"
+        },
+        {
+          "key": "C",
+          "text": "五四运动"
+        },
+        {
+          "key": "D",
+          "text": "中国共产党成立"
+        }
+      ],
+      "answer": "C",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c04-single-007",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "1924年1月，中国国民党第一次全国代表大会在广州召开，大会通过的宣言对三民主义作出了新的解释。新三民主义成为第一次国共合作的政治基础，究其原因，是由于新三民主义的政纲（   ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "同中国共产党在民主革命阶段的纲领基本一致"
+        },
+        {
+          "key": "B",
+          "text": "把斗争的矛头直接指向北洋军阀"
+        },
+        {
+          "key": "C",
+          "text": "体现了联俄、联共、扶助农工三大革命政策"
+        },
+        {
+          "key": "D",
+          "text": "把民主主义概括为“平均地权”"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c04-single-008",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "第一次国共合作的政治基础是   （    ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "三民主义"
+        },
+        {
+          "key": "B",
+          "text": "共产主义思想"
+        },
+        {
+          "key": "C",
+          "text": "联俄、联共、扶助农工的三大政策"
+        },
+        {
+          "key": "D",
+          "text": "新三民主义"
+        }
+      ],
+      "answer": "D",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c04-single-009",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "1928年12月，宣布东北三省“遵守三民主义，服从国民政府，改易旗帜”的是 （   ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "张作霖"
+        },
+        {
+          "key": "B",
+          "text": "郭松龄"
+        },
+        {
+          "key": "C",
+          "text": "张学良"
+        },
+        {
+          "key": "D",
+          "text": "张作相"
+        }
+      ],
+      "answer": "C",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c04-single-010",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "1920年8月，(　)翻译的《共产党宣言》中文全译本公开出版。",
+      "options": [
+        {
+          "key": "A",
+          "text": "李大钊"
+        },
+        {
+          "key": "B",
+          "text": "毛泽东"
+        },
+        {
+          "key": "C",
+          "text": "陈望道"
+        },
+        {
+          "key": "D",
+          "text": "戴季陶"
+        }
+      ],
+      "answer": "C",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c04-single-011",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "1915年9月在上海创办《青年》杂志的是(    )",
+      "options": [
+        {
+          "key": "A",
+          "text": "胡适"
+        },
+        {
+          "key": "B",
+          "text": "鲁迅"
+        },
+        {
+          "key": "C",
+          "text": "李大钊"
+        },
+        {
+          "key": "D",
+          "text": "陈独秀"
+        }
+      ],
+      "answer": "D",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c04-single-012",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "以下哪位不是中共一大代表（    ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "毛泽东"
+        },
+        {
+          "key": "B",
+          "text": "李大钊"
+        },
+        {
+          "key": "C",
+          "text": "王尽美"
+        },
+        {
+          "key": "D",
+          "text": "董必武"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c04-single-013",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "第一次国共合作实现的标志是（   　）",
+      "options": [
+        {
+          "key": "A",
+          "text": "1921年底孙中山会见共产国际代表马林"
+        },
+        {
+          "key": "B",
+          "text": "1922年陈独秀等共产党人参加改组国民党会议"
+        },
+        {
+          "key": "C",
+          "text": "1923年中共“三大”决定共产党员以个人身份加入国民党"
+        },
+        {
+          "key": "D",
+          "text": "1924年中国国民党“一大”召开"
+        }
+      ],
+      "answer": "D",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c04-single-014",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "新文化运动中对封建礼教进行揭露控拆的《狂人日记》的作者是（ 　）",
+      "options": [
+        {
+          "key": "A",
+          "text": "胡适"
+        },
+        {
+          "key": "B",
+          "text": "鲁迅"
+        },
+        {
+          "key": "C",
+          "text": "李大钊"
+        },
+        {
+          "key": "D",
+          "text": "陈独秀"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c04-single-015",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "反对封建主义、提倡民主与科学的思想启蒙运动是（     ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "维新变法运动"
+        },
+        {
+          "key": "B",
+          "text": "洋务运动"
+        },
+        {
+          "key": "C",
+          "text": "五四运动"
+        },
+        {
+          "key": "D",
+          "text": "新文化运动"
+        }
+      ],
+      "answer": "D",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c04-single-016",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "早期新文化运动的性质是（     ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "资产阶级民主主义思想文化运动"
+        },
+        {
+          "key": "B",
+          "text": "新民主主义思想文化运动"
+        },
+        {
+          "key": "C",
+          "text": "无产阶级思想文化运动"
+        },
+        {
+          "key": "D",
+          "text": "马克思主义思想文化运动"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c04-single-017",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "新文化运动兴起的标志是（     ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "陈独秀创办《新青年》"
+        },
+        {
+          "key": "B",
+          "text": "李大钊发表《庶民的胜利》"
+        },
+        {
+          "key": "C",
+          "text": "胡适发表《文学改良刍议》"
+        },
+        {
+          "key": "D",
+          "text": "鲁迅发表《狂人日记》"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c04-single-018",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "1924-1926年国民党的性质是(     ).",
+      "options": [
+        {
+          "key": "A",
+          "text": "民族资产阶级政党"
+        },
+        {
+          "key": "B",
+          "text": "工人、农民、小资产阶级、民族资产阶级政党"
+        },
+        {
+          "key": "C",
+          "text": "大地主大资产阶级政党"
+        },
+        {
+          "key": "D",
+          "text": "官僚资产阶级政党"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c04-single-019",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "大革命给中国共产党的最深刻的经验教训是必须(     ).",
+      "options": [
+        {
+          "key": "A",
+          "text": "警惕统一战线内部的野心家"
+        },
+        {
+          "key": "B",
+          "text": "和农民结成巩固的工农联盟"
+        },
+        {
+          "key": "C",
+          "text": "提出能团结多数的革命口号"
+        },
+        {
+          "key": "D",
+          "text": "无产阶级必须掌握革命领导权和革命武装"
+        }
+      ],
+      "answer": "D",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c04-single-020",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "1927年，汪精卫在武汉制造了屠杀共产党人和革命群众的（   ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "中山舰事件"
+        },
+        {
+          "key": "B",
+          "text": "整理党务案事件"
+        },
+        {
+          "key": "C",
+          "text": "四一二事变"
+        },
+        {
+          "key": "D",
+          "text": "七一五事变"
+        }
+      ],
+      "answer": "D",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c04-single-021",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "新文化运动时期，教育家蔡元培提倡“思想自由，兼容并包”的办学宗旨，这个宗旨是指（   ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "推动体育、智育、美育、德育均衡发展"
+        },
+        {
+          "key": "B",
+          "text": "鼓励各种学术观点在大学里自由发展"
+        },
+        {
+          "key": "C",
+          "text": "打破地域界限聘任人才"
+        },
+        {
+          "key": "D",
+          "text": "提倡学科之间的结合"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c04-single-022",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "最早在《新青年》上提倡以白话文代替文言文，成为文学革命先声的是 （   ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "鲁迅的《狂人日记》"
+        },
+        {
+          "key": "B",
+          "text": "胡适的《文学改良刍议》"
+        },
+        {
+          "key": "C",
+          "text": "陈独秀的《文学革命论》"
+        },
+        {
+          "key": "D",
+          "text": "李大钊的《庶民的胜利》"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c04-single-023",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "1918年，孙中山致电新建立的俄国苏维埃政府，“希望中俄两国革命党团结一致，共同奋斗”。这表明孙中山 （     ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "已经接受了列宁主义"
+        },
+        {
+          "key": "B",
+          "text": "重视十月革命的国际意义"
+        },
+        {
+          "key": "C",
+          "text": "希望在中国建立苏维埃政府"
+        },
+        {
+          "key": "D",
+          "text": "确立了“联俄”政策"
+        }
+      ],
+      "answer": "D",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c04-single-024",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "中共“一大”确定，党成立以后的中心任务是（     ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "组织工人阶级，领导工人运动"
+        },
+        {
+          "key": "B",
+          "text": "发动农民进行土地革命"
+        },
+        {
+          "key": "C",
+          "text": "开展武装斗争夺取政权"
+        },
+        {
+          "key": "D",
+          "text": "同国民党合作推动国民革命"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c04-single-025",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "中国共产党是在特定的社会历史条件下成立的，具有自己的历史特点。以下不属于中国共产党创建的历史特点的是（    ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "一开始就是一个以马克思列宁主义理论为基础的党"
+        },
+        {
+          "key": "B",
+          "text": "党的阶级基础工人阶级具有坚定的革命性，没有社会改良主义的基础"
+        },
+        {
+          "key": "C",
+          "text": "党内出身于小资产阶级的党员占有相当大的数量"
+        },
+        {
+          "key": "D",
+          "text": "党成立时就提出了反帝反封建的民主革命的纲领，指出了明确的斗争目标"
+        }
+      ],
+      "answer": "D",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c04-single-026",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "新旧民主主义革命的根本区别是（    ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "领导阶级不同"
+        },
+        {
+          "key": "B",
+          "text": "领导方法不同"
+        },
+        {
+          "key": "C",
+          "text": "所处时代不同"
+        },
+        {
+          "key": "D",
+          "text": "革命性质不同"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c04-single-027",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "毛泽东在《反对党八股》中指出，前期新文化运动的领导人物“对于现状，对于历史，对于外国事物，……所谓坏就是绝对的坏，一切皆坏；所谓的好，就是绝对的好，一切皆好”。造成这种状况的主要原因是他们（   ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "脱离广大人民群众"
+        },
+        {
+          "key": "B",
+          "text": "一定程度上受到封建思想的束缚"
+        },
+        {
+          "key": "C",
+          "text": "没有马克思主义的批判精神"
+        },
+        {
+          "key": "D",
+          "text": "没有接受俄国十月革命的经验"
+        }
+      ],
+      "answer": "C",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c04-single-028",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "在民主革命时期，知识分子走向社会与工农群众结合开始于（    ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "戊戌变法时期"
+        },
+        {
+          "key": "B",
+          "text": "五四运动时期"
+        },
+        {
+          "key": "C",
+          "text": "五卅运动时期"
+        },
+        {
+          "key": "D",
+          "text": "一二·九运动时期"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c04-single-029",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "1921年9月，中国共产党领导创建第一个农民协会的地点在（    ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "广东海丰县"
+        },
+        {
+          "key": "B",
+          "text": "广东陆丰县"
+        },
+        {
+          "key": "C",
+          "text": "浙江萧山县"
+        },
+        {
+          "key": "D",
+          "text": "湖南衡山县"
+        }
+      ],
+      "answer": "C",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c04-single-030",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "宋庆龄说：“孙中山和共产党之间具有历史意义的合作不是偶然的，它是当时的国际局势和中国本身的内部条件造成的。”这里说的“内部条件”，主要是指（    ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "一战后，中国民族工业重新受到列强压制"
+        },
+        {
+          "key": "B",
+          "text": "“打倒列强，除军阀”成为全国人民的共同心愿"
+        },
+        {
+          "key": "C",
+          "text": "中国共产党总结了经验教训正在积极寻找同盟者"
+        },
+        {
+          "key": "D",
+          "text": "国民党是中国各政党中比较革命的民主派"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c04-single-031",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "民主革命者吴玉章说：“从辛亥革命起，我们为了推翻清朝而迁就袁世凯，后来为了反对北洋军阀而利用西南军阀，再后来为了抵制西南军阀，而培植陈炯明，最后陈炯明叛变了。这样看来，从前的一套革命老方法非改变不可，我们要从头做起”。这表明资产阶级革命党人要改变（  ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "革命纲领"
+        },
+        {
+          "key": "B",
+          "text": "革命依靠力量"
+        },
+        {
+          "key": "C",
+          "text": "革命对象"
+        },
+        {
+          "key": "D",
+          "text": "革命方式"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c04-single-032",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "1925年5月，以（ ）为起点，国共两党掀起了全国范围的大革命浪潮",
+      "options": [
+        {
+          "key": "A",
+          "text": "国民党一大"
+        },
+        {
+          "key": "B",
+          "text": "成立黄埔军校"
+        },
+        {
+          "key": "C",
+          "text": "广州国民政府成立"
+        },
+        {
+          "key": "D",
+          "text": "五卅运动"
+        }
+      ],
+      "answer": "D",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c04-single-033",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "1925年至1927年的国民大革命取得的最突出的成就是（    ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "促使工农运动蓬勃开展"
+        },
+        {
+          "key": "B",
+          "text": "使中国共产党得到历练"
+        },
+        {
+          "key": "C",
+          "text": "基本推翻了北洋军阀的统治"
+        },
+        {
+          "key": "D",
+          "text": "扩大了中国共产党在群众中的影响"
+        }
+      ],
+      "answer": "C",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c04-single-034",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "中国共产党一经成立，就把实现（    ）作为党的最高理想和最终目标。",
+      "options": [
+        {
+          "key": "A",
+          "text": "共产主义"
+        },
+        {
+          "key": "B",
+          "text": "人民解放"
+        },
+        {
+          "key": "C",
+          "text": "国家富强"
+        },
+        {
+          "key": "D",
+          "text": "共同富裕"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c04-single-035",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "“问题与主义”争论的双方主要人物是(  )",
+      "options": [
+        {
+          "key": "A",
+          "text": "陈独秀与胡适"
+        },
+        {
+          "key": "B",
+          "text": "李大钊与张东荪"
+        },
+        {
+          "key": "C",
+          "text": "李大钊与梁启超"
+        },
+        {
+          "key": "D",
+          "text": "李大钊与胡适"
+        }
+      ],
+      "answer": "D",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c04-single-037",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "1920年，陈独秀等建立的中国共产党早期组织是（   ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "北京共产主义小组"
+        },
+        {
+          "key": "B",
+          "text": "上海共产主义小组"
+        },
+        {
+          "key": "C",
+          "text": "武汉共产主义小组"
+        },
+        {
+          "key": "D",
+          "text": "广州共产主义小组"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c04-single-038",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "第一次世界大战，德国战败，1918年12月，陈独秀在《每周评论》中说，大战结果四“公理战胜强权”，并把美国总统威尔逊称作是“现在世界上第一个好人”，然而，陈独秀在1919年5月4日出版的《每周评论》中的一篇文章又写道：“什么公理，什么永久和平，什么威尔逊总统十四条宣言，都成了一文不值的空话”，导致陈独秀的认识发生变化的直接原因是(  　)。",
+      "options": [
+        {
+          "key": "A",
+          "text": "中国巴黎和会外交失败"
+        },
+        {
+          "key": "B",
+          "text": "日本对德国宣战，出兵山东"
+        },
+        {
+          "key": "C",
+          "text": "\"苏俄宣布废除以前同中国签订的一切不平等条约"
+        },
+        {
+          "key": "D",
+          "text": "美国不愿放弃在华种种特权"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c04-single-039",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "中国共产党能够明确提出反帝反封建的民主革命纲领，最主要的原因是（   ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "工人运动遭受挫折"
+        },
+        {
+          "key": "B",
+          "text": "党具有广泛的群众基础"
+        },
+        {
+          "key": "C",
+          "text": "中国共产党正确分析了国情"
+        },
+        {
+          "key": "D",
+          "text": "共产国际的支持"
+        }
+      ],
+      "answer": "C",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c04-single-040",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "伟大建党精神的坚守与践行、光大与发扬，构建起中国共产党人的（    ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "精神品格"
+        },
+        {
+          "key": "B",
+          "text": "精神谱系"
+        },
+        {
+          "key": "C",
+          "text": "时代价值"
+        },
+        {
+          "key": "D",
+          "text": "时代担当"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c04-multiple-001",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "1925年至1927年的大革命规模宏伟，内涵丰富。与辛亥革命相比较，其不同点在于（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "它广泛而深刻地发动了工农群众"
+        },
+        {
+          "key": "B",
+          "text": "它的主要斗争形式是武装斗争"
+        },
+        {
+          "key": "C",
+          "text": "它的革命对象是帝国主义和封建军阀"
+        },
+        {
+          "key": "D",
+          "text": "它是在以国共合作为基础的统一战线的组织形式下进行的"
+        }
+      ],
+      "answer": "ACD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c04-multiple-002",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "新文化运动的主要阵地有（    ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "《新青年》杂志"
+        },
+        {
+          "key": "B",
+          "text": "北京大学"
+        },
+        {
+          "key": "C",
+          "text": "《中外纪闻》"
+        },
+        {
+          "key": "D",
+          "text": "《时务报》"
+        }
+      ],
+      "answer": "AB",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c04-multiple-003",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "中国早期信仰马克思主义的人物的类型主要有（    ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "一部分原同盟会会员、辛亥革命时期的活动家"
+        },
+        {
+          "key": "B",
+          "text": "五四以前新文化运动的精神领袖"
+        },
+        {
+          "key": "C",
+          "text": "第一个工人运动高潮中工人领袖"
+        },
+        {
+          "key": "D",
+          "text": "五四爱国运动的左翼骨干"
+        }
+      ],
+      "answer": "ABD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c04-multiple-004",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "十月革命推动中国的先进分子从资产阶级民主主义转向社会主义的原因是：（   ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "十月革命启示中国人在经济文化落后的国家也可以用社会主义指引自己走向解放之路"
+        },
+        {
+          "key": "B",
+          "text": "十月革命后，苏维埃俄国号召反对帝国主义，以新的平等姿态对待中国，推动了社会主义思想在中国的传播"
+        },
+        {
+          "key": "C",
+          "text": "十月革命中工人和士兵的广泛发动并由此赢得胜利的事实昭示中国先进分子以新的方法开展革命"
+        },
+        {
+          "key": "D",
+          "text": "十月革命一声炮响，给我们送来了马克思列宁主义"
+        }
+      ],
+      "answer": "ABC",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c04-multiple-005",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "下列人物中参加过中共一大的有(     )",
+      "options": [
+        {
+          "key": "A",
+          "text": "陈独秀"
+        },
+        {
+          "key": "B",
+          "text": "陈公博"
+        },
+        {
+          "key": "C",
+          "text": "李达"
+        },
+        {
+          "key": "D",
+          "text": "张国焘"
+        }
+      ],
+      "answer": "BCD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c04-multiple-006",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "五四运动是一次真正的群众运动，参加这次运动的群众有（   ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "爱国学生"
+        },
+        {
+          "key": "B",
+          "text": "工人阶级"
+        },
+        {
+          "key": "C",
+          "text": "小资产阶级"
+        },
+        {
+          "key": "D",
+          "text": "资产阶级"
+        }
+      ],
+      "answer": "ABCD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c04-multiple-007",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "国民党一大的主要内容及意义是（      ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "讨论了国民党改组的问题"
+        },
+        {
+          "key": "B",
+          "text": "重新解释了三民主义"
+        },
+        {
+          "key": "C",
+          "text": "确立了联俄联共扶助农工政策"
+        },
+        {
+          "key": "D",
+          "text": "标志第一次国共合作的正式形成"
+        }
+      ],
+      "answer": "ABCD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c04-multiple-008",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "中国早期马克思主义思想运动的特点是（    ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "重视对马克思主义基本理论的学习"
+        },
+        {
+          "key": "B",
+          "text": "明确地同第二国际的社会民主主义划清界限"
+        },
+        {
+          "key": "C",
+          "text": "注意从中国实际出发，学习、运用马克思主义的理论"
+        },
+        {
+          "key": "D",
+          "text": "开始提出知识分子应当同劳动群众相结合的思想"
+        }
+      ],
+      "answer": "ABCD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c04-multiple-009",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "1915年9月，陈独秀在上海创办《青年杂志》(后改名《新青年》)，吹响了新文化运动的号角。新文化运动高举民主和科学两面大旗，向封建主义思想文化发起了前所未有的猛烈冲击。新文化运动的历史意义表现在它（   ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "彻底否定了孔学的历史作用"
+        },
+        {
+          "key": "B",
+          "text": "在社会上掀起了一股思想解放的潮流"
+        },
+        {
+          "key": "C",
+          "text": "为马克思主义在中国的传播创造了有利条件"
+        },
+        {
+          "key": "D",
+          "text": "是中国历史上一次前所未有的启蒙运动"
+        }
+      ],
+      "answer": "BCD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c04-multiple-010",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "关于\"新三民主义\"下列说法正确的有(     )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "提出民主权利应\"为一般平民所共有"
+        },
+        {
+          "key": "B",
+          "text": "在民族主义中增加了反帝的内容"
+        },
+        {
+          "key": "C",
+          "text": "提出要改善工农的生活状况"
+        },
+        {
+          "key": "D",
+          "text": "与中共在民主革命阶段的纲领基本一致"
+        }
+      ],
+      "answer": "ABCD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c04-multiple-012",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "新文化运动的基本口号是（     ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "独立"
+        },
+        {
+          "key": "B",
+          "text": "富强"
+        },
+        {
+          "key": "C",
+          "text": "民主"
+        },
+        {
+          "key": "D",
+          "text": "科学"
+        }
+      ],
+      "answer": "CD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c04-multiple-013",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "北伐战争要推翻的北洋军阀是（     ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "段祺瑞"
+        },
+        {
+          "key": "B",
+          "text": "吴佩孚"
+        },
+        {
+          "key": "C",
+          "text": "孙传芳"
+        },
+        {
+          "key": "D",
+          "text": "张作霖"
+        }
+      ],
+      "answer": "BCD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c04-multiple-014",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "下列选项中，属于早期新文化运动主要内容的是（    ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "提倡新文学，反对旧文学"
+        },
+        {
+          "key": "B",
+          "text": "提倡民主和科学，反对迷信和愚昧"
+        },
+        {
+          "key": "C",
+          "text": "提倡个性解放，反对封建礼教"
+        },
+        {
+          "key": "D",
+          "text": "主张实行文学革命"
+        }
+      ],
+      "answer": "ABCD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c04-multiple-016",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "大革命失败的原因包括（   ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "反革命力量的强大、资产阶级发生严重的动摇、统一战线出现剧烈的分化"
+        },
+        {
+          "key": "B",
+          "text": "共产国际及其代表的错误指导"
+        },
+        {
+          "key": "C",
+          "text": "蒋介石集团和汪精卫集团先后叛变革命"
+        },
+        {
+          "key": "D",
+          "text": "中国共产党犯了以陈独秀为代表的右倾机会主义错误"
+        }
+      ],
+      "answer": "ABCD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c04-multiple-018",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "1922 年 7 月召开的中国共产党第二次全国代表大会的主要内容有（  ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "选举产生了由陈独秀、张国焘、李达组成的党的领导机构"
+        },
+        {
+          "key": "B",
+          "text": "提出了反帝反封建的民主革命的纲领"
+        },
+        {
+          "key": "C",
+          "text": "党的最高纲领是实现社会主义、共产主义"
+        },
+        {
+          "key": "D",
+          "text": "当前阶段的纲领是\"打倒军阀，推翻国际帝国主义的压迫，统一中国为真正的民主共和国。"
+        }
+      ],
+      "answer": "BCD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c04-multiple-019",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "中国国民党第一次全国代表大会对三民主义作出的新解释有（   ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "在民族主义中突出了\"反帝\"的内容，强调对外实行中华民族的独立"
+        },
+        {
+          "key": "B",
+          "text": "主张国内各民族一律平等"
+        },
+        {
+          "key": "C",
+          "text": "在民权主义中强调了民主权利应\"为一般平民所共有\"，不应为\"少数人所得而私\""
+        },
+        {
+          "key": "D",
+          "text": "在民生主义中则提出了\"平均地权\"和\"节制资本\"两大原则"
+        }
+      ],
+      "answer": "ABCD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c04-multiple-020",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "五四运动是中国新民主主义革命的开端，因为（    ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "无产阶级以独立姿态登上政治舞台"
+        },
+        {
+          "key": "B",
+          "text": "发生在俄国十月社会主义革命之后，属于世界无产阶级革命一部分"
+        },
+        {
+          "key": "C",
+          "text": "是反帝反封建的革命运动"
+        },
+        {
+          "key": "D",
+          "text": "具有初步共产主义思想的知识分子起了领导作用"
+        }
+      ],
+      "answer": "ABD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c04-short-001",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "short",
+      "typeLabel": "简答题",
+      "stem": "简析五四运动爆发的原因",
+      "answer": "五四运动是中国近现代史上的一个划时代的事件，它是在新的时代条件和社会历史条件下发生的。\n第一，中国资产阶级和工人阶级的成长、壮大，为运动的爆发准备了新的社会力量。\n第二，新文化运动掀起的思想解放的潮流。受到这个潮流影响的年轻一代知识界，尤其是那些具有初步共产主义思想的知识分子，为五四运动准备了最初的群众队伍和骨干力量。\n第三，俄国十月革命对中国的影响。\n第四，巴黎和会上中国外交的失败，激起了各阶层人民的强烈愤慨，成为五四运动的直接导火索。巴黎和会上，中国政府代表提出废除外国在华势力范围.撤退外国在华驻军等七项希望和取消日本强加的“二十一条”及换文的陈述书，遭到拒绝，和会竟规定德国应将在中国山东获得的一切特权转交给日本。消息传到国内，激起了各阶层人民的强烈愤怒。五四运动由此爆发。",
+      "explanation": "",
+      "isReferenceAnswer": true
+    },
+    {
+      "id": "mch-c04-short-002",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "short",
+      "typeLabel": "简答题",
+      "stem": "简述中国五四运动的历史特点",
+      "answer": "第一，反帝反封建的彻底性。它不同于义和团的笼统排外主义，它彻底看出了帝国主义联合中国买办阶级和封建阶级以压榨中国人民大众的实质。\n第二，真正的群众运动。它既没有像康梁那样企图依靠一个傀儡皇帝来救国，也没有像辛亥革命那样单纯借助军阀力量来实现共和。而是广泛地动员和组织了群众。\n第三，促进了马克思主义在中国的传播及其与中国工人运动的结合。",
+      "explanation": "",
+      "isReferenceAnswer": true
+    },
+    {
+      "id": "mch-c04-short-003",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "short",
+      "typeLabel": "简答题",
+      "stem": "为什么说五四运动是中国新民主主义革命的开端？",
+      "answer": "（1）五四运动是在俄国十月革命的影响之下爆发的，处在新的时代条件下，中国革命必将得到广泛的国际同情和支持。\n（2）五四运动中，工人阶级作为独立的政治力量登上了历史舞台，并在运动中起了领导作用，使中国革命有了新的领导阶级。\n（3）五四运动中，一批具有共产主义思想的知识分子起了发起者、组织者的作用，他们指导运动的思想是马克思主义的科学社会主义理论，使中国革命有了新的指导思想。",
+      "explanation": "",
+      "isReferenceAnswer": true
+    },
+    {
+      "id": "mch-c04-short-004",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第四章 中国共产党成立和中国革命新局面",
+      "type": "short",
+      "typeLabel": "简答题",
+      "stem": "简述中国早期信仰马克思主义者的类型及代表人物",
+      "answer": "第一，五四以前的新文化运动的精神领袖，代表人物有李大钊、陈独秀。\n第二，五四爱国运动的左翼骨干，代表人物有毛泽东、蔡和森、周恩来。\n第三，一部分原中国同盟会会员，辛亥革命时期的活动家，代表人物有董必武、吴玉章、林伯渠。\n中国早期马克思主义者的队伍中李大钊、陈独秀属于先驱者和擎旗人，毛泽东等五四运动的左翼骨干则是其主体部分。",
+      "explanation": "",
+      "isReferenceAnswer": true
+    },
+    {
+      "id": "mch-c05-single-003",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第五章 中国革命的新道路",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "1928年蒋介石在南京建立的国民党政府的统治依然是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "民族资产阶级统治"
+        },
+        {
+          "key": "B",
+          "text": "官僚资产阶级统治"
+        },
+        {
+          "key": "C",
+          "text": "地主阶级统治"
+        },
+        {
+          "key": "D",
+          "text": "地主阶级和买办性的大资产阶级的统治"
+        }
+      ],
+      "answer": "D",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c05-single-004",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第五章 中国革命的新道路",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "1927年8月7日，中共中央秘密召开紧急会议的地址是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "上海"
+        },
+        {
+          "key": "B",
+          "text": "广州"
+        },
+        {
+          "key": "C",
+          "text": "汉口"
+        },
+        {
+          "key": "D",
+          "text": "南昌"
+        }
+      ],
+      "answer": "C",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c05-single-005",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第五章 中国革命的新道路",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "中国共产党开始从大革命失败到土地革命战争兴起的转折是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "南昌起义"
+        },
+        {
+          "key": "B",
+          "text": "井冈山革命根据地的创立"
+        },
+        {
+          "key": "C",
+          "text": "八七会议的召开"
+        },
+        {
+          "key": "D",
+          "text": "工农武装割据思想的提出"
+        }
+      ],
+      "answer": "C",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c05-single-006",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第五章 中国革命的新道路",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "结束陈独秀右倾机会主义错误的会议是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "八七会议"
+        },
+        {
+          "key": "B",
+          "text": "中共六大"
+        },
+        {
+          "key": "C",
+          "text": "文家市会议"
+        },
+        {
+          "key": "D",
+          "text": "古田会议"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c05-single-008",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第五章 中国革命的新道路",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "中国共产党独立领导革命战争和创建人民军队的开始是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "南昌起义"
+        },
+        {
+          "key": "B",
+          "text": "八七会议"
+        },
+        {
+          "key": "C",
+          "text": "秋收起义"
+        },
+        {
+          "key": "D",
+          "text": "广州起义"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c05-single-009",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第五章 中国革命的新道路",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "打响武装反抗国民党反动派第一枪的起义是(   )",
+      "options": [
+        {
+          "key": "A",
+          "text": "南昌起义"
+        },
+        {
+          "key": "B",
+          "text": "上海工人武装起义"
+        },
+        {
+          "key": "C",
+          "text": "秋收起义"
+        },
+        {
+          "key": "D",
+          "text": "武昌起义"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c05-single-011",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第五章 中国革命的新道路",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "大革命失败后，湘赣边界秋收起义的领导人是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "叶挺"
+        },
+        {
+          "key": "B",
+          "text": "周恩来"
+        },
+        {
+          "key": "C",
+          "text": "毛泽东"
+        },
+        {
+          "key": "D",
+          "text": "叶剑英"
+        }
+      ],
+      "answer": "C",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c05-single-012",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第五章 中国革命的新道路",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "大革命失败后，公开打出“工农革命军”旗帜的是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "南昌起义"
+        },
+        {
+          "key": "B",
+          "text": "秋收起义"
+        },
+        {
+          "key": "C",
+          "text": "广州起义"
+        },
+        {
+          "key": "D",
+          "text": "百色起义"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c05-single-014",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第五章 中国革命的新道路",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "农村包围城市、武装夺取政权这条革命新道路的开辟，是中国共产党集体智慧的结晶，而其中杰出的代表是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "毛泽东"
+        },
+        {
+          "key": "B",
+          "text": "王明"
+        },
+        {
+          "key": "C",
+          "text": "陈独秀"
+        },
+        {
+          "key": "D",
+          "text": "博古"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c05-single-017",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第五章 中国革命的新道路",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "毛泽东提出“没有调查，没有发言权“的重要思想的文章是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "《实践论》"
+        },
+        {
+          "key": "B",
+          "text": "《井冈山的斗争》"
+        },
+        {
+          "key": "C",
+          "text": "《反对本本主义》"
+        },
+        {
+          "key": "D",
+          "text": "《新民主主义论》"
+        }
+      ],
+      "answer": "C",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c05-single-020",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第五章 中国革命的新道路",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "1931年11月，中华苏维埃第一次全国代表大会在江西省瑞金县叶坪村举行，成立了中华苏维埃共和国临时中央政府，当选主席的是（   ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "毛泽东"
+        },
+        {
+          "key": "B",
+          "text": "周恩来"
+        },
+        {
+          "key": "C",
+          "text": "朱德"
+        },
+        {
+          "key": "D",
+          "text": "贺龙"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c05-single-022",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第五章 中国革命的新道路",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "中华苏维埃共和国实行的制度是（   ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "人民代表大会制度"
+        },
+        {
+          "key": "B",
+          "text": "工农兵代表大会制度"
+        },
+        {
+          "key": "C",
+          "text": "农民代表大会制度"
+        },
+        {
+          "key": "D",
+          "text": "工人代表大会制度"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c05-single-025",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第五章 中国革命的新道路",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "1931年1月至1935年1月的第三次“左”倾教条主义错误的代表是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "瞿秋白"
+        },
+        {
+          "key": "B",
+          "text": "李立三"
+        },
+        {
+          "key": "C",
+          "text": "王明"
+        },
+        {
+          "key": "D",
+          "text": "张国焘"
+        }
+      ],
+      "answer": "C",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c05-single-026",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第五章 中国革命的新道路",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "开始确立以毛泽东为代表的马克思主义的正确路线在中共中央的领导地位的重要会议是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "八七会议"
+        },
+        {
+          "key": "B",
+          "text": "遵义会议"
+        },
+        {
+          "key": "C",
+          "text": "瓦窑堡会议"
+        },
+        {
+          "key": "D",
+          "text": "中共七大"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c05-single-027",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第五章 中国革命的新道路",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "在红军长征途中，中共中央同分裂中央、分裂红军的严重错误进行了坚决斗争的红四方面军领导人是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "王明"
+        },
+        {
+          "key": "B",
+          "text": "李德"
+        },
+        {
+          "key": "C",
+          "text": "张国焘"
+        },
+        {
+          "key": "D",
+          "text": "博古"
+        }
+      ],
+      "answer": "C",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c05-single-029",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第五章 中国革命的新道路",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "1931年前后中国共产党制定的土地革命路线中，对富农的政策是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "消灭富农"
+        },
+        {
+          "key": "B",
+          "text": "联合富农"
+        },
+        {
+          "key": "C",
+          "text": "限制富农"
+        },
+        {
+          "key": "D",
+          "text": "保护富农"
+        }
+      ],
+      "answer": "C",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c05-single-030",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第五章 中国革命的新道路",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "1929年4月制定的《兴国土地法》对《井冈山土地法》的一个原则性纠正是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "改土地归工农民主政府所有为归农民自己所有"
+        },
+        {
+          "key": "B",
+          "text": "改没收一切土地为没收一切公共土地及地主阶级的土地"
+        },
+        {
+          "key": "C",
+          "text": "改按人口平分土地为按劳动力分配土地"
+        },
+        {
+          "key": "D",
+          "text": "改“抽多补少”为“抽肥补瘦”"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c05-multiple-002",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第五章 中国革命的新道路",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "在1927年大革命失败以后，国民党代表的利益是（   ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "地主阶级"
+        },
+        {
+          "key": "B",
+          "text": "买办性的大资产阶级"
+        },
+        {
+          "key": "C",
+          "text": "工人阶级"
+        },
+        {
+          "key": "D",
+          "text": "农民阶级"
+        }
+      ],
+      "answer": "AB",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c05-multiple-003",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第五章 中国革命的新道路",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "国民党政府实行一党专政的军事独裁统治的方法是（   ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "建立了庞大的军队"
+        },
+        {
+          "key": "B",
+          "text": "建立了庞大的全国性特务系统"
+        },
+        {
+          "key": "C",
+          "text": "大力推行保甲制度"
+        },
+        {
+          "key": "D",
+          "text": "厉行文化专制主义"
+        }
+      ],
+      "answer": "ABCD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c05-multiple-005",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第五章 中国革命的新道路",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "大革命失败后的艰难环境是（   ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "中国社会的半殖民地半封建性质没有改变"
+        },
+        {
+          "key": "B",
+          "text": "反革命力量大大超过了有组织的革命力量"
+        },
+        {
+          "key": "C",
+          "text": "白色恐怖笼罩着全国城乡"
+        },
+        {
+          "key": "D",
+          "text": "中国革命转入低潮"
+        }
+      ],
+      "answer": "ABCD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c05-multiple-006",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第五章 中国革命的新道路",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "在革命的危急关头，1927年7月中旬，中共中央临时政治局常委会决定的三件大事是（   ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "将党所掌握和影响的部队向南昌集中，准备起义"
+        },
+        {
+          "key": "B",
+          "text": "组织湘、鄂、赣、粤四省的农民，在秋收季节举行暴动"
+        },
+        {
+          "key": "C",
+          "text": "召集中央会议，讨论和决定新时期的方针和政策"
+        },
+        {
+          "key": "D",
+          "text": "继续同国民党合作"
+        }
+      ],
+      "answer": "ABC",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c05-multiple-007",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第五章 中国革命的新道路",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "1927年8月1日，领导南昌起义的主要领导者是（   ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "周恩来"
+        },
+        {
+          "key": "B",
+          "text": "叶挺"
+        },
+        {
+          "key": "C",
+          "text": "朱德"
+        },
+        {
+          "key": "D",
+          "text": "刘伯承"
+        }
+      ],
+      "answer": "ABCD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c05-multiple-009",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第五章 中国革命的新道路",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "1928年至1930年毛泽东写的有关农村包围城市、武装夺取政权道路理论的文章是（   ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "《中国的红色政权为什么能够存在?》"
+        },
+        {
+          "key": "B",
+          "text": "《井冈山的斗争》"
+        },
+        {
+          "key": "C",
+          "text": "《星星之火，可以燎原》"
+        },
+        {
+          "key": "D",
+          "text": "《反对本本主义》"
+        }
+      ],
+      "answer": "ABCD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c05-multiple-010",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第五章 中国革命的新道路",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "从1930年10月到1931年7月，红一方面军连续粉碎国民党军队三次“围剿”而贯彻的积极防御方针是（   ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "诱敌深入"
+        },
+        {
+          "key": "B",
+          "text": "避敌主力"
+        },
+        {
+          "key": "C",
+          "text": "打其虚弱"
+        },
+        {
+          "key": "D",
+          "text": "积极冒进"
+        }
+      ],
+      "answer": "ABC",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c05-multiple-011",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第五章 中国革命的新道路",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "毛泽东和邓子恢等一起制定的土地革命中的阶级路线是（   ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "坚定地依靠贫农、雇农"
+        },
+        {
+          "key": "B",
+          "text": "联合中农，限制富农"
+        },
+        {
+          "key": "C",
+          "text": "保护中小工商业者"
+        },
+        {
+          "key": "D",
+          "text": "消灭地主阶级"
+        }
+      ],
+      "answer": "ABCD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c05-multiple-013",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第五章 中国革命的新道路",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "1931年11月，中华苏维埃第一次全国代表大会在江西省瑞金县叶坪村举行，大会的主要工作是（   ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "通过了《中华苏维埃共和国宪法大纲》"
+        },
+        {
+          "key": "B",
+          "text": "通过了土地法令、劳动法等法律文件"
+        },
+        {
+          "key": "C",
+          "text": "选举产生了中华苏维埃共和国中央执行委员会"
+        },
+        {
+          "key": "D",
+          "text": "成立了中华苏维埃共和国临时中央政府"
+        }
+      ],
+      "answer": "ABCD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c05-multiple-014",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第五章 中国革命的新道路",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "从1927年7月大革命失败到1935年1月遵义会议召开，“左”倾错误先后三次在党中央的领导机关取得了统治地位。它们是（   ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "瞿秋白的“左”倾盲动主义"
+        },
+        {
+          "key": "B",
+          "text": "陈独秀“左”倾机会主义"
+        },
+        {
+          "key": "C",
+          "text": "李立三的“左”倾冒险主义"
+        },
+        {
+          "key": "D",
+          "text": "王明的“左”倾教条主义"
+        }
+      ],
+      "answer": "ACD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c05-multiple-015",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第五章 中国革命的新道路",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "王明等人的“左”倾教条主义错误，对中国革命造成了极其严重的危害。其最大的恶果是（   ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "使红军在第五次反“围剿”作战中遭到失败，不得不长征"
+        },
+        {
+          "key": "B",
+          "text": "使红军和根据地损失了90％"
+        },
+        {
+          "key": "C",
+          "text": "使国民党统治区党的力量几乎损失了100％"
+        },
+        {
+          "key": "D",
+          "text": "实行进攻中的冒险主义"
+        }
+      ],
+      "answer": "ABC",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c05-multiple-016",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第五章 中国革命的新道路",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "遵义会议集中解决的当时具有决定意义的问题是（   ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "文化问题"
+        },
+        {
+          "key": "B",
+          "text": "军事问题"
+        },
+        {
+          "key": "C",
+          "text": "组织问题"
+        },
+        {
+          "key": "D",
+          "text": "教育问题"
+        }
+      ],
+      "answer": "BC",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c05-multiple-017",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第五章 中国革命的新道路",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "遵义会议的意义是（   ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "开始确立以毛泽东为代表的正确路线在中共中央的领导地位"
+        },
+        {
+          "key": "B",
+          "text": "在极其危急的情况下挽救了中国共产党"
+        },
+        {
+          "key": "C",
+          "text": "挽救了中国工农红军、挽救了中国革命"
+        },
+        {
+          "key": "D",
+          "text": "成为中国共产党历史上一个生死攸关的转折点"
+        }
+      ],
+      "answer": "ABCD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c05-multiple-018",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第五章 中国革命的新道路",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "1936年10月，长征胜利会师的红军三大主力是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "红一方面军"
+        },
+        {
+          "key": "B",
+          "text": "红二方面军"
+        },
+        {
+          "key": "C",
+          "text": "红三方面军"
+        },
+        {
+          "key": "D",
+          "text": "红四方面军"
+        }
+      ],
+      "answer": "ABD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c05-multiple-020",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第五章 中国革命的新道路",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "红军长征，铸就了伟大的长征精神，其主要点是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "把全国人民和中华民族的根本利益看得高于一切"
+        },
+        {
+          "key": "B",
+          "text": "为了救国救民不惜付出一切牺牲的精神"
+        },
+        {
+          "key": "C",
+          "text": "坚持独立自主、实事求是，一切从实际出发的精神"
+        },
+        {
+          "key": "D",
+          "text": "顾全大局、严守纪律、紧密团结的精神"
+        }
+      ],
+      "answer": "ABCD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c05-short-001",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第五章 中国革命的新道路",
+      "type": "short",
+      "typeLabel": "简答题",
+      "stem": "以毛泽东为代表的中国共产党人是如何探索和开辟中国革命新道路的？",
+      "answer": "（1）开展武装反抗国民党统治的斗争。1927年8月，中共中央在汉口召开八七会议，彻底清算了大革命后期的陈独秀右倾机会主义错误，确定了土地革命和武装反抗国民党反动派的总方针。八七会议前后，举行了南昌起义、湘赣边界秋收起义、广州起义。中国革命由此发展到了一个新阶段，进入创建红军和革命根据地的新时期。\n（2）创建农村革命根据地，保存和发展革命力量。在敌强我弱的形势下，以农村为重点，到农村去发动农民，进行土地革命，开展武装斗争，建设根据地，这是1927年以后中国革命发展的客观规律所要求的。农村包围城市、武装夺取政权这条革命新道路的开辟，依靠了党和人民的集体奋斗，凝聚了党和人民的集体智慧。而毛泽东是其中的杰出代表，他在秋收起义失败后，及时地将进攻的方向转向农村，点燃了“工农武装割据”的星星之火。\n（3）毛泽东从理论上阐明了武装斗争的极端重要性和农村应当成为党的工作中心的思想。1928年，毛泽东写了《中国的红色政权为社么能够存在？》、《井冈山的斗争》等文章，明确指出以农业为主要经济的中国革命，以军事发展暴动，是一种特征；还科学阐明了共产党领导的土地革命、武装斗争和根据地建设这三者之间的辩证统一关系。1930年，毛泽东在《星星之火可以燎原》一文中指出：红军、游击队和红色区域的建立和发展，是半殖民地中国在无产阶级领导下的农民斗争的最高形式，是半殖民地农民斗争发展的必然结果，并且无疑义的是促进全国革命高潮的最重要因素。\n（4）革命新道路的开辟，使中国革命开始走向复兴。随着革命新道路的开辟，中国共产党领导的红军和根据地逐步发展起来，红军游击战争实际上已经成为中国革命的主要形式，农村根据地成为积蓄和锻炼革命力量的主要战略阵地。\n（5）农村包围城市，武装夺取政权理论的提出，标志着中国化的马克思主义——毛泽东思想的初步形成。革命新道路的理论，是中国共产党领导的红军和根据地斗争经验的科学概括，它是以毛泽东为代表的中国共产党人同当时党内盛行的把马克思主义教条化、把共产国际和苏联经验神圣化的错误倾向做坚决斗争基础上形成的，是马克思主义和中国革命具体实践相结合产生的第一次历史性飞跃的重大成果。",
+      "explanation": "",
+      "isReferenceAnswer": true
+    },
+    {
+      "id": "mch-c05-short-002",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第五章 中国革命的新道路",
+      "type": "short",
+      "typeLabel": "简答题",
+      "stem": "土地革命战争时期，中国共产党是如何总结历史经验、加强党的思想理论建设的？",
+      "answer": "以毛泽东为主要代表的中国共产党人历来重视总结经验，加强党的思想理论建设。土地革命时期，党内连续发生“左”倾错误，给中国革命带来了极其严重的危害。这些错误的发生，主要是对于马克思列宁主义的理论和中国革命的实践没有统一的理解而产生的。正因为如此，毛泽东强调，为了纠正错误，必须端正思想路线，实行马克思列宁主义与中国实际相结合的原则。\n1930年5月毛泽东写了《反对本本主义》一文，明确提出要注重调查研究，反对本本主义，强调中国革命的胜利要靠中国同志了解中国的情况。红军到达陕北后，毛泽东、中共中央用很大的精力，去总结历史经验，加强党的思想理论建设。\n1935年12月毛泽东作了《论反对日本帝国主义的策略》的报告，阐明党的抗日民族统一战线政策，批判了左倾“关门主义”错误，系统地解决了党的政治路线上的问题。\n1936年12月毛泽东写了《中国革命战争的战略问题》这部著作，总结土地革命战争中党内在军事问题上的大争论，系统地说明了有关中国革命战争战略方面的诸多问题。\n1937年夏，毛泽东在抗日军政大学讲授《实践论》和《矛盾论》，从马克思主义认识论的高度，总结中国共产党的历史经验，揭露和批判党内的主观主义尤其是教条主义的错误，深入论证马克思列宁主义基本原理同中国具体实际相结合的原则，科学地阐明了党的思想路线。\n以毛泽东为主要代表的中共中央所进行的理论工作，对党的政治路线、军事路线和思想路线进行了拨乱反正，从思想上、理论上武装了中国共产党人，使他们满怀信心地去迎接即将到来的伟大的抗日民族解放战争。",
+      "explanation": "",
+      "isReferenceAnswer": true
+    }
+  ]
+}
