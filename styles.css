@@ -1163,6 +1163,21 @@ button:focus:not(:focus-visible) {
   padding: 2px;
 }
 
+.sheet-type {
+  grid-column: 1 / -1;
+  margin: 8px 0 2px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+.sheet-type:first-child { margin-top: 0; }
+
+@media (max-width: 960px) {
+  .sheet-legend { font-size: 13px; line-height: 1.5; flex-shrink: 0; }
+  .sheet-legend span { white-space: nowrap; }
+}
+
 .sheet-cell {
   position: relative;
   height: 36px;

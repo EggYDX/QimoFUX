@@ -664,16 +664,16 @@
       .map((s) => s.name);
     const title = subjNames.length > 2 ? `${subjNames[0]} 等 ${subjNames.length} 科混合` : subjNames.join(' + ');
 
-    startSession(picked.map((q) => q.id), title, state.practiceMode);
+    startSession(picked.map((q) => q.id), title, state.practiceMode, state.orderMode);
   }
 
-  function startSession(questionIds, title, mode = 'quiz', confirmed = false) {
+  function startSession(questionIds, title, mode = 'quiz', orderMode = 'seq', confirmed = false) {
     if (!confirmed && state.session && !state.session.finished) {
       return openModal({
         title: '要替换上次的进度吗？',
         bodyHtml: '开始新练习会覆盖当前保存的进度。取消后可从首页继续。',
         buttons: [{ text: '取消' }, { text: '覆盖并开始', cls: 'btn-primary',
-          onClick: () => startSession(questionIds, title, mode, true) }]
+          onClick: () => startSession(questionIds, title, mode, orderMode, true) }]
       });
     }
     const records = {};
@@ -683,6 +683,7 @@
     state.session = {
       title,
       mode,
+      orderMode,
       questionIds,
       currentIndex: 0,
       records,
@@ -1171,7 +1172,10 @@
   function renderAnswerSheet() {
     const sess = state.session;
     if (!sess) return;
-    els.sheetGrid.innerHTML = '';
+    // Group only the navigation buttons. Legacy sessions have no reliable order flag.
+    const grouped = sess.orderMode === 'seq';
+    const groups = new Map(TYPE_ORDER.map(type => [type, []]));
+    const fragment = document.createDocumentFragment();
     sess.questionIds.forEach((id, idx) => {
       const rec = sess.records[id] || { status: 'pending' };
       const cell = document.createElement('button');
@@ -1190,8 +1194,24 @@
         closeSheetDrawer();
         renderPractice();
       });
-      els.sheetGrid.appendChild(cell);
+      if (!grouped) {
+        fragment.appendChild(cell);
+        return;
+      }
+      const type = state.questionMap.get(id)?.type || '其他';
+      if (!groups.has(type)) groups.set(type, []);
+      groups.get(type).push(cell);
     });
+
+    for (const [type, cells] of groups) {
+      if (!cells.length) continue;
+      const heading = document.createElement('h4');
+      heading.className = 'sheet-type';
+      const label = TYPE_LABELS[type] || type;
+      heading.textContent = `${label} · ${cells.length} 题`;
+      fragment.append(heading, ...cells);
+    }
+    els.sheetGrid.replaceChildren(fragment);
   }
 
   function openSheetDrawer() {
@@ -1264,7 +1284,7 @@
     els.retryReviewBtn.textContent = study ? '巩固模糊题' : '巩固错题与模糊题';
     els.retryReviewBtn.classList.toggle('hidden', reviewIds.length === 0);
     els.retryReviewBtn.onclick = () => {
-      startSession(reviewIds, `${sess.title} · 巩固`, sess.mode || 'quiz');
+      startSession(reviewIds, `${sess.title} · 巩固`, sess.mode || 'quiz', sess.orderMode || 'legacy');
     };
 
     switchView('summary');
