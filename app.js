@@ -131,6 +131,7 @@
 
     toastContainer: $('toast-container'),
     modalOverlay: $('modal-overlay'),
+    modalToastSlot: $('modal-toast-slot'),
     modalTitle: $('modal-title'),
     modalBody: $('modal-body'),
     modalFooter: $('modal-footer'),
@@ -142,8 +143,9 @@
     const t = document.createElement('div');
     t.className = `toast ${type !== 'default' ? 'toast-' + type : ''}`;
     t.setAttribute('role', 'status');
-    t.textContent = ({ success: '✓ ', error: '✕ ', warn: '⚠ ' }[type] || 'ⓘ ') + msg;
-    (els.modalOverlay.open ? els.modalBody : els.toastContainer).appendChild(t);
+    t.textContent = ({ success: '✓ ', error: '✕ ', warn: '⚠ ' }[type] || '') + msg;
+    const host = els.modalOverlay.open && els.modalToastSlot ? els.modalToastSlot : els.toastContainer;
+    host.appendChild(t);
     setTimeout(() => {
       t.style.opacity = '0';
       t.style.transform = 'translateY(-6px)';
@@ -167,20 +169,22 @@
       btn.className = `btn ${b.cls || 'btn-secondary'}`;
       btn.textContent = b.text;
       btn.addEventListener('click', () => {
-        if (b.onClick) b.onClick();
         if (b.close !== false) closeModal();
+        if (b.onClick) b.onClick();
       });
       els.modalFooter.appendChild(btn);
     });
     clearAutoAdvance();
     els.modalOverlay.classList.remove('hidden');
-    els.modalOverlay.showModal();
+    if (!els.modalOverlay.open) {
+      els.modalOverlay.showModal();
+    }
     els.modalOverlay.scrollTop = 0;
     (els.modalFooter.querySelector('button') || els.modalCloseBtn).focus();
   }
 
   function closeModal() {
-    els.modalOverlay.close();
+    if (els.modalOverlay.open) els.modalOverlay.close();
     els.modalOverlay.classList.add('hidden');
   }
 
@@ -211,19 +215,36 @@
     return `${d.getMonth() + 1}/${d.getDate()} ${pad(d.getHours())}:${pad(d.getMinutes())}`;
   }
 
-  // ---------- Theme ----------
-  function initTheme() {
-    const saved = localStorage.getItem(STORAGE_KEYS.THEME);
-    const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-    const theme = saved || (prefersDark ? 'dark' : 'light');
-    document.documentElement.setAttribute('data-theme', theme);
+  // ---------- Theme (Light / System / Dark) ----------
+  const themeMediaQuery = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+
+  function applyTheme(mode, persist = true) {
+    const valid = mode === 'light' || mode === 'dark' || mode === 'system' ? mode : 'system';
+    const resolved = valid === 'system'
+      ? (themeMediaQuery && themeMediaQuery.matches ? 'dark' : 'light')
+      : valid;
+    document.documentElement.setAttribute('data-theme', resolved);
+    const radio = document.querySelector(`input[name="theme-mode"][value="${valid}"]`);
+    if (radio) radio.checked = true;
+    if (persist) {
+      try { localStorage.setItem(STORAGE_KEYS.THEME, valid); } catch (_) {}
+    }
   }
 
-  function toggleTheme() {
-    const cur = document.documentElement.getAttribute('data-theme');
-    const next = cur === 'dark' ? 'light' : 'dark';
-    document.documentElement.setAttribute('data-theme', next);
-    localStorage.setItem(STORAGE_KEYS.THEME, next);
+  function initTheme() {
+    const saved = localStorage.getItem(STORAGE_KEYS.THEME) || 'system';
+    applyTheme(saved, false);
+    document.querySelectorAll('input[name="theme-mode"]').forEach((radio) => {
+      radio.addEventListener('change', () => {
+        if (radio.checked) applyTheme(radio.value, true);
+      });
+    });
+    if (themeMediaQuery && themeMediaQuery.addEventListener) {
+      themeMediaQuery.addEventListener('change', () => {
+        const cur = localStorage.getItem(STORAGE_KEYS.THEME) || 'system';
+        if (cur === 'system') applyTheme('system', false);
+      });
+    }
   }
 
   // ---------- Storage ----------
@@ -670,9 +691,9 @@
   function startSession(questionIds, title, mode = 'quiz', orderMode = 'seq', confirmed = false) {
     if (!confirmed && state.session && !state.session.finished) {
       return openModal({
-        title: '要替换上次的进度吗？',
-        bodyHtml: '开始新练习会覆盖当前保存的进度。取消后可从首页继续。',
-        buttons: [{ text: '取消' }, { text: '覆盖并开始', cls: 'btn-primary',
+        title: '覆盖当前进度？',
+        bodyHtml: '开始新练习将覆盖未完成的进度。',
+        buttons: [{ text: '取消', cls: 'btn-ghost' }, { text: '开始新练习', cls: 'btn-primary',
           onClick: () => startSession(questionIds, title, mode, orderMode, true) }]
       });
     }
@@ -777,7 +798,7 @@
     } else if (study || sess.finished) {
       els.qOptions.classList.add('hidden');
       els.qSubjective.classList.add('hidden');
-      showSubjectiveAnswer(q);
+      showSubjectiveAnswer(q, sess.finished && !study ? rec : null);
     } else {
       els.qOptions.classList.add('hidden');
       els.qSubjective.classList.remove('hidden');
@@ -845,8 +866,7 @@
       showObjectiveFeedback(q, true, true);
       if (!isStudyMode() && rec.selected) {
         const first = rec.firstAnswer || rec.selected;
-        const label = rec.firstAnswer ? '首次选择' : '保存的选择';
-        els.qFeedback.querySelector('.fb-title').prepend(label + '：' + (Array.isArray(first) ? first.join('') : first) + ' · ');
+        els.qFeedback.querySelector('.fb-title').prepend('你的选择：' + (Array.isArray(first) ? first.join('') : first) + ' · ');
       }
     } else if (rec.wrongOnce || rec.status === 'wrong') {
       if (rec.revealed) {
@@ -855,7 +875,7 @@
           ? rec.selected.slice().sort().join('') === q.answer.split('').sort().join('')
           : rec.selected === q.answer);
         els.qFeedback.querySelector('.fb-title').prepend(
-          corrected ? '已订正，首次答错 · ' : '首次答错，已锁定 · ');
+          corrected ? '已订正 · ' : '回答错误 · ');
       } else {
         showObjectiveFeedback(q, false, false);
       }
@@ -865,7 +885,7 @@
   }
 
   function canChoose(rec) {
-    return rec && !isStudyMode() && !rec.revealed && rec.status !== 'correct';
+    return Boolean(rec && !state.autoAdvanceTimer && !isStudyMode() && !state.session?.finished && !rec.revealed && rec.status !== 'correct');
   }
 
   function handleOptionClick(q, rec, key) {
@@ -906,12 +926,17 @@
     renderPracticeActions(q, rec);
     renderAnswerSheet();
     if (!right) {
-      showToast(rec.revealed ? '答错了，答案已锁定' : '答错了，可以重新选择', 'error');
+      if (q.type === 'multiple') {
+        els.qOptions.classList.remove('shake');
+        void els.qOptions.offsetWidth;
+        els.qOptions.classList.add('shake');
+      }
+      showToast('回答错误', 'error', 1400);
       return;
     }
-    showToast(retrying ? '订正正确，首次成绩仍为错误' : '回答正确', 'success');
+    showToast(retrying ? '订正正确' : '回答正确', 'success', 1100);
     if (!retrying && prefs.auto && state.session.currentIndex + 1 < state.session.questionIds.length) {
-      state.autoAdvanceTimer = setTimeout(goNextQuestion, 900);
+      state.autoAdvanceTimer = setTimeout(goNextQuestion, 750);
     }
   }
 
@@ -931,7 +956,7 @@
       `;
     } else {
       els.qFeedback.classList.add('fb-wrong');
-      els.qFeedback.innerHTML = `<div class="fb-title">首次答错，可重新选择。订正不改变成绩。</div>`;
+      els.qFeedback.innerHTML = `<div class="fb-title">回答错误</div>`;
     }
   }
 
@@ -984,10 +1009,18 @@
     return typeof rec.textAnswer === 'string' && rec.textAnswer.trim().length > 0;
   }
 
-  function showSubjectiveAnswer(q) {
+  function showSubjectiveAnswer(q, reviewRec = null) {
     els.qFeedback.classList.remove('hidden', 'fb-correct', 'fb-wrong', 'fb-reveal');
     els.qFeedback.classList.add('fb-reveal');
+    let userHtml = '';
+    if (reviewRec && hasSubjectiveInput(q, reviewRec)) {
+      const txt = Array.isArray(reviewRec.textAnswer)
+        ? reviewRec.textAnswer.map((v) => String(v || '').trim() || '（空）').join('；')
+        : String(reviewRec.textAnswer).trim();
+      userHtml = `<div class="fb-user-ans">你的作答：${escapeHtml(txt)}</div>`;
+    }
     els.qFeedback.innerHTML = `
+      ${userHtml}
       <div class="fb-title">参考答案</div>
       <div class="fb-answer">${escapeHtml(q.answer)}</div>
       ${q.explanation ? `<div class="fb-exp">${escapeHtml(q.explanation)}</div>` : ''}
@@ -1084,7 +1117,7 @@
       const nextBtn = document.createElement('button');
       nextBtn.type = 'button';
       nextBtn.className = 'btn btn-primary';
-      nextBtn.textContent = isLast ? '查看答案或跳过' : '下一题';
+      nextBtn.textContent = isLast ? '完成' : '下一题';
       nextBtn.addEventListener('click', () => {
         if (!hasSubjectiveInput(q, rec)) {
           rec.status = 'skipped';
@@ -1248,8 +1281,8 @@
       const action = study ? '结束背题' : '交卷';
       return openModal({
         title: '确定' + action + '吗？',
-        bodyHtml: '还有 ' + remaining + ' 题' + (study ? '未标记。' : '未作答或未完成自评。'),
-        buttons: [{ text: '返回检查' }, { text: '确认' + action, cls: 'btn-primary', onClick: () => openSummary(true) }]
+        bodyHtml: '还有 ' + remaining + ' 题未完成。',
+        buttons: [{ text: '继续答题', cls: 'btn-ghost' }, { text: '确认' + action, cls: 'btn-primary', onClick: () => openSummary(true) }]
       });
     }
     sess.finished = true;
@@ -1277,7 +1310,7 @@
         <div class="stat-box"><div class="stat-val" style="color:var(--rose)">${wrong}</div><div class="stat-lbl">错误</div></div>
         <div class="stat-box"><div class="stat-val" style="color:var(--amber)">${fuzzy}</div><div class="stat-lbl">模糊</div></div>
         <div class="stat-box"><div class="stat-val">${skipped + pending}</div><div class="stat-lbl">未完成</div></div>
-        <div class="stat-box"><div class="stat-val" style="color:var(--primary)">${acc}%</div><div class="stat-lbl">已答题正确率</div></div>
+        <div class="stat-box"><div class="stat-val" style="color:var(--primary)">${acc}%</div><div class="stat-lbl">正确率</div></div>
       `;
     }
 
@@ -1387,7 +1420,7 @@
     wrap.style.gap = '12px';
 
     const desc = document.createElement('div');
-    desc.textContent = '可在手机与电脑间导出/导入收藏和作答进度，也可临时导入自定义题库 JSON。';
+    desc.textContent = '导出或恢复进度与收藏，也可导入本地题库 JSON。';
     wrap.appendChild(desc);
 
     const btnGrid = document.createElement('div');
@@ -1542,7 +1575,7 @@
     els.resumeDiscardBtn.addEventListener('click', () => {
       openModal({
         title: '清除未完成进度',
-        bodyHtml: '确定清除当前保存的作答进度吗？收藏夹内容不会受到影响。',
+        bodyHtml: '清除后将移除未完成进度，收藏夹不受影响。',
         buttons: [
           { text: '取消', cls: 'btn-ghost' },
           {
@@ -1662,7 +1695,7 @@
     els.sheetCloseBtn.addEventListener('click', closeSheetDrawer);
     els.sheetBackdrop.addEventListener('click', closeSheetDrawer);
 
-    els.finishQuizBtn.addEventListener('click', openSummary);
+    els.finishQuizBtn.addEventListener('click', () => openSummary(false));
     els.summarySheetBtn.addEventListener('click', () => {
       switchView('practice');
       renderPractice();
@@ -1690,7 +1723,7 @@
     });
   }
 
-  const prefs = { retry: true, auto: false };
+  const prefs = { retry: true, auto: true };
   try {
     const saved = JSON.parse(localStorage.getItem('qbank_preferences_v1'));
     for (const k of Object.keys(prefs)) if (typeof saved?.[k] === 'boolean') prefs[k] = saved[k];
@@ -1707,31 +1740,40 @@
       title: '设置',
       bodyHtml: `
         <div class="preferences">
-          <label><input type="checkbox" id="retry"> 答错后允许重新选择</label>
-          <small>仅影响之后提交的选择题。订正后仍按第一次答案计分，查看答案后锁定。</small>
-          <label><input type="checkbox" id="auto"> 首次答对后自动进入下一题</label>
-          <small>答错或订正后停留在本题，最后一题需手动交卷。</small>
-          <button class="btn btn-secondary" id="appearance">切换深色 / 浅色模式</button>
-          <button class="btn btn-secondary" id="backup">备份、恢复与导入题库</button>
-          <button class="btn btn-secondary" id="install">添加到主屏幕</button>
-          <div role="status" id="guide"></div>
+          <label class="pref-item">
+            <span class="pref-text">
+              <strong>答错后允许重选</strong>
+              <small>关闭后答错将直接显示答案</small>
+            </span>
+            <input type="checkbox" id="retry">
+          </label>
+          <label class="pref-item">
+            <span class="pref-text">
+              <strong>答对后自动下一题</strong>
+            </span>
+            <input type="checkbox" id="auto">
+          </label>
+          <div class="pref-actions">
+            <button type="button" class="btn btn-secondary" id="backup">备份、恢复与导入题库</button>
+            <button type="button" class="btn btn-secondary" id="install">添加到主屏幕</button>
+          </div>
+          <div role="status" id="guide" class="pref-guide"></div>
         </div>`,
-      buttons: [{ text: '完成' }]
+      buttons: [{ text: '完成', cls: 'btn-primary' }]
     });
     for (const k of Object.keys(prefs)) {
       $(k).checked = prefs[k];
       $(k).onchange = () => {
         prefs[k] = $(k).checked;
         try { localStorage.setItem('qbank_preferences_v1', JSON.stringify(prefs)); }
-        catch (_) { $('guide').textContent = '浏览器未允许保存，设置仅本次生效。'; }
+        catch (_) { $('guide').textContent = '当前浏览器无法保存设置，仅本次生效。'; }
       };
     }
-    $('appearance').onclick = toggleTheme;
     $('backup').onclick = () => { closeModal(); openBackupModal(); };
     $('install').onclick = async () => {
       const guide = $('guide');
       if (matchMedia('(display-mode: standalone)').matches || navigator.standalone) {
-        guide.textContent = '当前已从主屏幕打开。';
+        guide.textContent = '已从主屏幕打开。';
         return;
       }
       if (installPrompt) {
@@ -1739,7 +1781,7 @@
         installPrompt = null;
         try { await prompt.prompt(); return; } catch (_) {}
       }
-      guide.textContent = 'iPhone 或 iPad：用 Safari 打开，点“分享” → “添加到主屏幕”。安卓：打开浏览器菜单，选择“添加到主屏幕”或“安装应用”。若无此选项，可先收藏网址。';
+      guide.textContent = 'iOS：Safari 点底部分享 → 添加到主屏幕；Android：浏览器菜单 → 添加到主屏幕。';
     };
   }
 

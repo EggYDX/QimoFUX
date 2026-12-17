@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>期末刷题</title>
-  <link rel="stylesheet" href="styles.css?v=sheet1" />
+  <link rel="stylesheet" href="styles.css?v=2" />
 </head>
 <body>
   <div id="app" class="app-shell">
@@ -27,7 +27,33 @@
             收藏夹
             <span id="fav-badge" class="badge hidden">0</span>
           </button>
-          <button id="settings-btn" class="nav-pill">设置</button>
+          <button type="button" id="settings-btn" class="nav-pill">设置</button>
+          <div id="theme-slider" class="theme-slider" role="radiogroup" aria-label="外观模式">
+            <input type="radio" id="theme-opt-light" name="theme-mode" value="light" />
+            <input type="radio" id="theme-opt-system" name="theme-mode" value="system" checked />
+            <input type="radio" id="theme-opt-dark" name="theme-mode" value="dark" />
+            <div class="theme-track">
+              <span class="theme-thumb" aria-hidden="true"></span>
+              <label for="theme-opt-light" class="theme-btn" title="浅色" aria-label="浅色模式">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="4"/>
+                  <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+                </svg>
+              </label>
+              <label for="theme-opt-system" class="theme-btn" title="自适应" aria-label="跟随系统">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9"/>
+                  <path d="M12 3v18"/>
+                  <path d="M12 3a9 9 0 0 1 0 18Z" fill="currentColor" stroke="none"/>
+                </svg>
+              </label>
+              <label for="theme-opt-dark" class="theme-btn" title="深色" aria-label="深色模式">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20.5 14.5A8.5 8.5 0 1 1 9.5 3.5a6.8 6.8 0 0 0 11 11Z"/>
+                </svg>
+              </label>
+            </div>
+          </div>
         </nav>
       </div>
     </header>
@@ -282,6 +308,7 @@
 
   <!-- Modal -->
   <dialog id="modal-overlay" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div id="modal-toast-slot" class="modal-toast-slot" aria-live="polite"></div>
     <div class="modal-box">
       <div class="modal-head">
         <h3 id="modal-title"></h3>
@@ -296,6 +323,6 @@
     </div>
   </dialog>
 
-  <script src="app.js?v=sheet1"></script>
+  <script src="app.js?v=2"></script>
 </body>
 </html>
