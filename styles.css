@@ -495,17 +495,17 @@ button:focus:not(:focus-visible) {
   font-size: 15px;
 }
 
-.btn-primary {
-  background: var(--primary);
-  color: #fff;
-  box-shadow: 0 2px 10px color-mix(in srgb, var(--primary) 26%, transparent);
-}
-
-.btn-primary:disabled {
+.btn:disabled {
   opacity: 0.4;
   cursor: not-allowed;
   transform: none;
   box-shadow: none;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: #fff;
+  box-shadow: 0 2px 10px color-mix(in srgb, var(--primary) 26%, transparent);
 }
 
 .btn-secondary {
@@ -1594,10 +1594,10 @@ dialog::backdrop {
   .icon-btn:hover { background: var(--surface-2); color: var(--text); }
   .text-btn:hover { background: var(--primary-soft); }
   .btn-primary:hover:not(:disabled) { background: var(--primary-hover); }
-  .btn-secondary:hover { border-color: var(--border-strong); }
-  .btn-ghost:hover { background: var(--surface-2); color: var(--text); }
-  .btn-emerald:hover { filter: brightness(1.06); }
-  .btn-amber:hover { filter: brightness(1.06); }
+  .btn-secondary:hover:not(:disabled) { border-color: var(--border-strong); }
+  .btn-ghost:hover:not(:disabled) { background: var(--surface-2); color: var(--text); }
+  .btn-emerald:hover:not(:disabled) { filter: brightness(1.06); }
+  .btn-amber:hover:not(:disabled) { filter: brightness(1.06); }
   .subject-card:hover { border-color: var(--border-strong); transform: translateY(-2px); box-shadow: var(--shadow-md); }
   .chapter-toggle-btn:hover { background: var(--primary-soft); }
   .type-chip:hover { border-color: var(--border-strong); }
