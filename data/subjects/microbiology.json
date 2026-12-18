@@ -1,47 +1,29 @@
 {
   "id": "microbiology",
   "name": "微生物学",
-  "subtitle": "课程复习题（单选、多选、判断、简答）",
+  "subtitle": "期末专项练习（六类题型）",
   "chapters": [
-    "课程复习题"
+    "第1章 绪论",
+    "第2章 纯培养和显微技术",
+    "第3章 细胞结构与功能",
+    "第4章 营养",
+    "第5章 代谢",
+    "第6章 生长繁殖及其控制",
+    "第7章 病毒",
+    "第8章 遗传",
+    "第10章 基因工程",
+    "第11章 生态",
+    "第12章 分类鉴定"
   ],
   "questions": [
     {
-      "id": "micro-multiple-1",
+      "id": "micro-final-single-001",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "multiple",
-      "typeLabel": "多选题",
-      "stem": "下列属于我们认识微生物较晚的主要原因是（）。",
-      "options": [
-        {
-          "key": "A",
-          "text": "个体微小"
-        },
-        {
-          "key": "B",
-          "text": "外貌不显"
-        },
-        {
-          "key": "C",
-          "text": "杂居混生"
-        },
-        {
-          "key": "D",
-          "text": "因果难联"
-        }
-      ],
-      "answer": "ABCD",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-single-1",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
+      "chapter": "第1章 绪论",
       "type": "single",
       "typeLabel": "单选题",
-      "stem": "17世纪下半叶——十九世纪中叶是使用显微镜观察微生物世界的初始时期，该时代第一个观察微生物的代表人物是（）。",
+      "stem": "用单式显微镜记录水中微小活物的工作，最适合归入谁的贡献？",
+      "isReferenceAnswer": false,
       "options": [
         {
           "key": "A",
@@ -53,372 +35,836 @@
         },
         {
           "key": "C",
-          "text": "牛顿"
+          "text": "孟德尔"
         },
         {
           "key": "D",
-          "text": "列文·虎克"
+          "text": "列文虎克"
         }
       ],
       "answer": "D",
-      "explanation": "",
-      "isReferenceAnswer": false
+      "explanation": "“巴斯德”错误，曲颈瓶实验检验微生物的来源。\n“科赫”错误，用纯培养等证据研究特定病因。\n“孟德尔”错误，通过豌豆杂交研究遗传规律。\n“列文虎克”正确，直接观察并描述活微生物。"
     },
     {
-      "id": "micro-multiple-2",
+      "id": "micro-final-single-002",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "multiple",
-      "typeLabel": "多选题",
-      "stem": "下列被称为是微生物学科奠基人的是（）。",
-      "options": [
-        {
-          "key": "A",
-          "text": "列文·虎克"
-        },
-        {
-          "key": "B",
-          "text": "巴斯德"
-        },
-        {
-          "key": "C",
-          "text": "科赫"
-        },
-        {
-          "key": "D",
-          "text": "达尔文"
-        }
-      ],
-      "answer": "BC",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-single-2",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
+      "chapter": "第1章 绪论",
       "type": "single",
       "typeLabel": "单选题",
-      "stem": "下列被称为是细菌学的奠基人和“世界传染病消防队队长”的微生物学家是（）。",
+      "stem": "曲颈瓶允许空气进入，弯曲处却能留住尘埃。这样设计主要排除了哪种解释？",
+      "isReferenceAnswer": false,
       "options": [
         {
           "key": "A",
-          "text": "列文·虎克"
+          "text": "微生物能够繁殖"
         },
         {
           "key": "B",
-          "text": "巴斯德"
+          "text": "微生物可随尘埃传播"
         },
         {
           "key": "C",
-          "text": "科赫"
+          "text": "缺少空气使液体保持澄清"
         },
         {
           "key": "D",
-          "text": "达尔文"
+          "text": "细胞来自外界"
         }
       ],
       "answer": "C",
-      "explanation": "",
-      "isReferenceAnswer": false
+      "explanation": "“微生物能够繁殖”错误，液体变浑浊与微生物繁殖相符。\n“微生物可随尘埃传播”错误，弯曲处拦截尘埃正是利用这一点。\n“缺少空气使液体保持澄清”正确，空气仍可进入，因而不能归因于隔绝空气。\n“细胞来自外界”错误，尘埃接触后出现生长支持外来来源。"
     },
     {
-      "id": "micro-multiple-3",
+      "id": "micro-final-single-003",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "multiple",
-      "typeLabel": "多选题",
-      "stem": "下列提出了著名的DNA双螺旋学说的代表人物是（）。",
-      "options": [
-        {
-          "key": "A",
-          "text": "沃森"
-        },
-        {
-          "key": "B",
-          "text": "克里克"
-        },
-        {
-          "key": "C",
-          "text": "巴斯德"
-        },
-        {
-          "key": "D",
-          "text": "科赫"
-        }
-      ],
-      "answer": "AB",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-multiple-4",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "multiple",
-      "typeLabel": "多选题",
-      "stem": "根据细胞结构差异将微生物可分为（）。",
-      "options": [
-        {
-          "key": "A",
-          "text": "原核微生物"
-        },
-        {
-          "key": "B",
-          "text": "真核微生物"
-        },
-        {
-          "key": "C",
-          "text": "非细胞型微生物"
-        },
-        {
-          "key": "D",
-          "text": "动物"
-        }
-      ],
-      "answer": "ABC",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-multiple-5",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "multiple",
-      "typeLabel": "多选题",
-      "stem": "根据外表特征把原核生物分为细菌、衣原体、（）等类型。",
-      "options": [
-        {
-          "key": "A",
-          "text": "放线菌"
-        },
-        {
-          "key": "B",
-          "text": "蓝细菌"
-        },
-        {
-          "key": "C",
-          "text": "支原体"
-        },
-        {
-          "key": "D",
-          "text": "立克次氏体"
-        }
-      ],
-      "answer": "ABCD",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-multiple-6",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "multiple",
-      "typeLabel": "多选题",
-      "stem": "细菌细胞的形态构造主要包括（）。",
-      "options": [
-        {
-          "key": "A",
-          "text": "球形"
-        },
-        {
-          "key": "B",
-          "text": "杆形"
-        },
-        {
-          "key": "C",
-          "text": "螺旋形"
-        },
-        {
-          "key": "D",
-          "text": "其它形状"
-        }
-      ],
-      "answer": "ABCD",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-single-3",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
+      "chapter": "第2章 纯培养和显微技术",
       "type": "single",
       "typeLabel": "单选题",
-      "stem": "下列属于自然界长期进化中形成的缺壁细菌是（）。",
+      "stem": "无菌技术中，一项措施同时保护培养物和周围环境，其直接目的是什么？",
+      "isReferenceAnswer": false,
       "options": [
         {
           "key": "A",
-          "text": "支原体"
+          "text": "阻断污染的传入和传出"
         },
         {
           "key": "B",
-          "text": "放线菌"
+          "text": "促使目标细胞加速分裂"
         },
         {
           "key": "C",
-          "text": "蓝细菌"
+          "text": "使所有细胞具有相同基因型"
         },
         {
           "key": "D",
-          "text": "立克次氏体"
+          "text": "鉴定未知微生物"
         }
       ],
       "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
+      "explanation": "“阻断污染的传入和传出”正确，同时保护操作对象与外部环境。\n“促使目标细胞加速分裂”错误，生长速度属于生理问题。\n“使所有细胞具有相同基因型”错误，防污染不能消除遗传变异。\n“鉴定未知微生物”错误，鉴定还需比较特征和参照资料。"
     },
     {
-      "id": "micro-multiple-7",
+      "id": "micro-final-single-004",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "multiple",
-      "typeLabel": "多选题",
-      "stem": "下列属于细胞膜的生理功能的是（）。",
+      "chapter": "第2章 纯培养和显微技术",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "一份培养物只有一种细菌，但无法追溯最初有几个细胞。哪项结论证据最充分？",
+      "isReferenceAnswer": false,
       "options": [
         {
           "key": "A",
-          "text": "选择渗透性"
+          "text": "属于混合培养"
         },
         {
           "key": "B",
-          "text": "参与细胞壁合成"
+          "text": "已经无菌"
         },
         {
           "key": "C",
-          "text": "参与产能代谢"
+          "text": "一定是单细胞克隆"
         },
         {
           "key": "D",
-          "text": "传递遗传信息"
+          "text": "属于纯培养"
         }
       ],
-      "answer": "ABC",
-      "explanation": "",
-      "isReferenceAnswer": false
+      "answer": "D",
+      "explanation": "“属于混合培养”错误，未见不同种类共同存在。\n“已经无菌”错误，仍含目标细菌。\n“一定是单细胞克隆”错误，缺少同一祖细胞的证据。\n“属于纯培养”正确，组成单一符合概念。"
     },
     {
-      "id": "micro-multiple-8",
+      "id": "micro-final-single-005",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "multiple",
-      "typeLabel": "多选题",
-      "stem": "下列属于细菌颗粒状内含物的主要有（）。",
+      "chapter": "第2章 纯培养和显微技术",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "固体表面形成彼此分开的菌落，主要利用了固体基质的哪一特点？",
+      "isReferenceAnswer": false,
       "options": [
         {
           "key": "A",
-          "text": "异染颗粒"
+          "text": "使细胞同时开始分裂"
         },
         {
           "key": "B",
-          "text": "硫粒和液泡"
+          "text": "能识别细胞的遗传信息"
         },
         {
           "key": "C",
-          "text": "肝糖粒和淀粉粒"
+          "text": "只允许一种微生物生长"
         },
         {
           "key": "D",
-          "text": "聚β－羟丁酸"
+          "text": "限制繁殖单位的位置移动"
         }
       ],
-      "answer": "ABCD",
-      "explanation": "",
-      "isReferenceAnswer": false
+      "answer": "D",
+      "explanation": "“使细胞同时开始分裂”错误，空间分散不能保证生理同步。\n“能识别细胞的遗传信息”错误，物理固定不等于鉴定。\n“只允许一种微生物生长”错误，固态不代表具有选择性。\n“限制繁殖单位的位置移动”正确，后代可在局部聚集。"
     },
     {
-      "id": "micro-multiple-9",
+      "id": "micro-final-single-006",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "multiple",
-      "typeLabel": "多选题",
-      "stem": "下列属于细菌质粒特点的是（）。",
+      "chapter": "第2章 纯培养和显微技术",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "在混合群体中发现某种代谢产物，分别考察各成员的主要价值是什么？",
+      "isReferenceAnswer": false,
       "options": [
         {
           "key": "A",
-          "text": "可自我复制，稳定遗传"
+          "text": "确保各成员数量相同"
         },
         {
           "key": "B",
-          "text": "不同质粒携带不同遗传信息"
+          "text": "消除所有突变"
         },
         {
           "key": "C",
-          "text": "通过接合、转化、转导等方式获得，不能自发产生"
+          "text": "证明成员外形一致"
         },
         {
           "key": "D",
-          "text": "对生存不是必要的"
+          "text": "区分单个成员的贡献和相互作用"
         }
       ],
-      "answer": "ABCD",
-      "explanation": "",
-      "isReferenceAnswer": false
+      "answer": "D",
+      "explanation": "“确保各成员数量相同”错误，分开研究不保证数量相等。\n“消除所有突变”错误，分离无法阻止遗传变异。\n“证明成员外形一致”错误，外形与产物归属是不同问题。\n“区分单个成员的贡献和相互作用”正确，产物可能由多种成员共同形成。"
     },
     {
-      "id": "micro-multiple-10",
+      "id": "micro-final-single-007",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "multiple",
-      "typeLabel": "多选题",
-      "stem": "细菌的特殊构造主要包括:（）。",
+      "chapter": "第2章 纯培养和显微技术",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "一份液体中某类细胞的比例由少数上升到九成，另有其他种类。最恰当的描述是？",
+      "isReferenceAnswer": false,
       "options": [
         {
           "key": "A",
+          "text": "已获得纯培养"
+        },
+        {
+          "key": "B",
+          "text": "目标类群得到富集"
+        },
+        {
+          "key": "C",
+          "text": "已完成物种鉴定"
+        },
+        {
+          "key": "D",
+          "text": "已确认单细胞来源"
+        }
+      ],
+      "answer": "B",
+      "explanation": "“已获得纯培养”错误，剩余成员仍存在。\n“目标类群得到富集”正确，相对比例上升但仍有其他类群。\n“已完成物种鉴定”错误，丰度不提供分类身份。\n“已确认单细胞来源”错误，比例数据不能追溯祖先。"
+    },
+    {
+      "id": "micro-final-single-008",
+      "subjectId": "microbiology",
+      "chapter": "第3章 细胞结构与功能",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "细菌在低渗环境中主要靠哪种结构抵抗膨压？",
+      "isReferenceAnswer": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "肽聚糖骨架"
+        },
+        {
+          "key": "B",
+          "text": "质粒"
+        },
+        {
+          "key": "C",
+          "text": "核糖体"
+        },
+        {
+          "key": "D",
+          "text": "鞭毛"
+        }
+      ],
+      "answer": "A",
+      "explanation": "“肽聚糖骨架”正确，网状结构承受机械应力。\n“质粒”错误，主要携带附加遗传信息。\n“核糖体”错误，主要负责翻译。\n“鞭毛”错误，主要提供运动能力。"
+    },
+    {
+      "id": "micro-final-single-009",
+      "subjectId": "microbiology",
+      "chapter": "第3章 细胞结构与功能",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "典型好氧细菌没有线粒体，呼吸链主要分布在哪里？",
+      "isReferenceAnswer": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "核糖体"
+        },
+        {
+          "key": "B",
+          "text": "细胞质膜"
+        },
+        {
+          "key": "C",
           "text": "荚膜"
         },
         {
-          "key": "B",
-          "text": "芽孢"
+          "key": "D",
+          "text": "拟核"
+        }
+      ],
+      "answer": "B",
+      "explanation": "“核糖体”错误，承担蛋白质合成。\n“细胞质膜”正确，电子传递与跨膜离子梯度在此耦联。\n“荚膜”错误，表面糖被主要保护和黏附。\n“拟核”错误，主要容纳染色体。"
+    },
+    {
+      "id": "micro-final-single-010",
+      "subjectId": "microbiology",
+      "chapter": "第3章 细胞结构与功能",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "电镜图中标出了短而多、主要参与附着的细丝。应标为什么？",
+      "isReferenceAnswer": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "普通菌毛"
         },
         {
-          "key": "C",
+          "key": "B",
           "text": "鞭毛"
         },
         {
+          "key": "C",
+          "text": "荚膜"
+        },
+        {
           "key": "D",
-          "text": "细胞核"
+          "text": "芽孢"
         }
       ],
-      "answer": "ABC",
-      "explanation": "",
-      "isReferenceAnswer": false
+      "answer": "A",
+      "explanation": "“普通菌毛”正确，常介导表面附着。\n“鞭毛”错误，通常较长，主要推动运动。\n“荚膜”错误，是覆盖表面的包被。\n“芽孢”错误，位于产芽孢细胞内或释放为休眠体。"
     },
     {
-      "id": "micro-multiple-11",
+      "id": "micro-final-single-011",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "multiple",
-      "typeLabel": "多选题",
-      "stem": "下列属于细菌荚膜功能的是（）、作为透性屏障和离子交换系统、细菌间的信息识别作用。",
+      "chapter": "第3章 细胞结构与功能",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "一个营养细胞形成一个芽孢，后来又恢复为一个营养细胞。这最能说明什么？",
+      "isReferenceAnswer": false,
       "options": [
         {
           "key": "A",
-          "text": "保护作用"
+          "text": "芽孢主要承担存活功能"
         },
         {
           "key": "B",
-          "text": "贮藏养料"
+          "text": "芽孢属于二分裂产物"
         },
         {
           "key": "C",
-          "text": "表面附着作用"
+          "text": "芽孢是细胞外糖被"
         },
         {
           "key": "D",
-          "text": "堆积代谢废物"
+          "text": "芽孢负责接合"
         }
       ],
-      "answer": "ABCD",
-      "explanation": "",
-      "isReferenceAnswer": false
+      "answer": "A",
+      "explanation": "“芽孢主要承担存活功能”正确，过程中个体数没有增加。\n“芽孢属于二分裂产物”错误，二分裂形成两个子细胞。\n“芽孢是细胞外糖被”错误，糖被与细胞内休眠结构不同。\n“芽孢负责接合”错误，接合涉及细胞间遗传物质传递。"
     },
     {
-      "id": "micro-single-4",
+      "id": "micro-final-single-012",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
+      "chapter": "第3章 细胞结构与功能",
       "type": "single",
       "typeLabel": "单选题",
-      "stem": "多数芽孢杆菌，如Bacillus thuringiensis在形成芽孢的同时，会在芽孢旁形成一颗菱形、方形或不规则型的碱溶性蛋白质晶体，为（）。",
+      "stem": "典型革兰氏阴性菌的薄肽聚糖层位于何处？",
+      "isReferenceAnswer": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "内膜与外膜之间"
+        },
+        {
+          "key": "B",
+          "text": "外膜最外侧"
+        },
+        {
+          "key": "C",
+          "text": "荚膜外侧"
+        },
+        {
+          "key": "D",
+          "text": "细胞质内部"
+        }
+      ],
+      "answer": "A",
+      "explanation": "“内膜与外膜之间”正确，位于周质空间内。\n“外膜最外侧”错误，外膜覆盖在肽聚糖外。\n“荚膜外侧”错误，有荚膜时荚膜更靠外。\n“细胞质内部”错误，支撑层在细胞质膜外。"
+    },
+    {
+      "id": "micro-final-single-013",
+      "subjectId": "microbiology",
+      "chapter": "第3章 细胞结构与功能",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "两类细菌都已形成结晶紫与碘的复合物。哪一环节最先造成明显的颜色分化？",
+      "isReferenceAnswer": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "复染"
+        },
+        {
+          "key": "B",
+          "text": "媒染"
+        },
+        {
+          "key": "C",
+          "text": "脱色"
+        },
+        {
+          "key": "D",
+          "text": "初染"
+        }
+      ],
+      "answer": "C",
+      "explanation": "“复染”错误，使已失去紫色的细胞更易观察。\n“媒染”错误，两类均可形成复合物。\n“脱色”正确，两类包被对复合物的保留能力不同。\n“初染”错误，两类通常都显紫色。"
+    },
+    {
+      "id": "micro-final-single-014",
+      "subjectId": "microbiology",
+      "chapter": "第3章 细胞结构与功能",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "典型阳性菌在复染后仍显紫色，最直接的原因是什么？",
+      "isReferenceAnswer": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "脂多糖把复染剂变紫"
+        },
+        {
+          "key": "B",
+          "text": "深色复合物仍被保留"
+        },
+        {
+          "key": "C",
+          "text": "碘本身是红色复染剂"
+        },
+        {
+          "key": "D",
+          "text": "缺少细胞质膜"
+        }
+      ],
+      "answer": "B",
+      "explanation": "“脂多糖把复染剂变紫”错误，脂多糖属于典型阴性菌外膜。\n“深色复合物仍被保留”正确，较深的紫色掩盖复染色。\n“碘本身是红色复染剂”错误，碘起媒染作用。\n“缺少细胞质膜”错误，两类都有细胞质膜。"
+    },
+    {
+      "id": "micro-final-single-015",
+      "subjectId": "microbiology",
+      "chapter": "第4章 营养",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "某微生物能合成大部分有机成分，却必须从环境获得微量的某种维生素。该维生素属于什么？",
+      "isReferenceAnswer": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "主要能源"
+        },
+        {
+          "key": "B",
+          "text": "无机盐"
+        },
+        {
+          "key": "C",
+          "text": "末端电子受体"
+        },
+        {
+          "key": "D",
+          "text": "生长因子"
+        }
+      ],
+      "answer": "D",
+      "explanation": "“主要能源”错误，所述需求是特定合成缺口。\n“无机盐”错误，维生素属于有机物。\n“末端电子受体”错误，没有给出呼吸链受电子的证据。\n“生长因子”正确，自身合成不足且必需的少量有机物。"
+    },
+    {
+      "id": "micro-final-single-016",
+      "subjectId": "microbiology",
+      "chapter": "第4章 营养",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "以光获取能量、以有机物为主要碳源的微生物应归为哪类？",
+      "isReferenceAnswer": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "化能异养型"
+        },
+        {
+          "key": "B",
+          "text": "光能自养型"
+        },
+        {
+          "key": "C",
+          "text": "化能自养型"
+        },
+        {
+          "key": "D",
+          "text": "光能异养型"
+        }
+      ],
+      "answer": "D",
+      "explanation": "“化能异养型”错误，化能依靠化学反应供能。\n“光能自养型”错误，自养主要依靠无机碳。\n“化能自养型”错误，能源和碳源均不吻合。\n“光能异养型”正确，光决定能源，有机碳决定异养，电子供体则是另一分类依据。"
+    },
+    {
+      "id": "micro-final-single-017",
+      "subjectId": "microbiology",
+      "chapter": "第4章 营养",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "培养基使能利用某种底物的细胞呈现特殊颜色，其他种类也能生长。体现了哪种功能？",
+      "isReferenceAnswer": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "鉴别"
+        },
+        {
+          "key": "B",
+          "text": "灭菌"
+        },
+        {
+          "key": "C",
+          "text": "计量干重"
+        },
+        {
+          "key": "D",
+          "text": "防腐"
+        }
+      ],
+      "answer": "A",
+      "explanation": "“鉴别”正确，依据可观察反应区分性状。\n“灭菌”错误，仍有细胞生长。\n“计量干重”错误，呈色不能直接给出质量。\n“防腐”错误，这里关注反应差异而非防止腐败。"
+    },
+    {
+      "id": "micro-final-single-018",
+      "subjectId": "microbiology",
+      "chapter": "第5章 代谢",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "代谢中间物将磷酸基团直接转给 ADP 生成 ATP，属于哪种机制？",
+      "isReferenceAnswer": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "生物固氮"
+        },
+        {
+          "key": "B",
+          "text": "光合磷酸化"
+        },
+        {
+          "key": "C",
+          "text": "氧化磷酸化"
+        },
+        {
+          "key": "D",
+          "text": "底物水平磷酸化"
+        }
+      ],
+      "answer": "D",
+      "explanation": "“生物固氮”错误，指分子氮向氨的转化。\n“光合磷酸化”错误，依赖光能驱动的能量转换。\n“氧化磷酸化”错误，通常由跨膜梯度驱动 ATP 合酶。\n“底物水平磷酸化”正确，磷酸基团来自代谢底物。"
+    },
+    {
+      "id": "micro-final-single-019",
+      "subjectId": "microbiology",
+      "chapter": "第5章 代谢",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "无氧条件下，电子经呼吸链最终交给硝酸盐。这属于什么过程？",
+      "isReferenceAnswer": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "典型乳酸发酵"
+        },
+        {
+          "key": "B",
+          "text": "无氧呼吸"
+        },
+        {
+          "key": "C",
+          "text": "光能自养"
+        },
+        {
+          "key": "D",
+          "text": "有氧呼吸"
+        }
+      ],
+      "answer": "B",
+      "explanation": "“典型乳酸发酵”错误，由丙酮酸等有机物接受电子。\n“无氧呼吸”正确，末端受体不是氧，但有呼吸链。\n“光能自养”错误，题干没有提供光能和碳源证据。\n“有氧呼吸”错误，末端受体应为氧。"
+    },
+    {
+      "id": "micro-final-single-020",
+      "subjectId": "microbiology",
+      "chapter": "第5章 代谢",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "乳酸发酵过程中，丙酮酸接受来自 NADH 的电子。对糖酵解的直接意义是什么？",
+      "isReferenceAnswer": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "直接合成全部 ATP"
+        },
+        {
+          "key": "B",
+          "text": "产生分子氧"
+        },
+        {
+          "key": "C",
+          "text": "建立细胞壁"
+        },
+        {
+          "key": "D",
+          "text": "再生氧化型辅酶"
+        }
+      ],
+      "answer": "D",
+      "explanation": "“直接合成全部 ATP”错误，此还原反应本身不直接产生 ATP。\n“产生分子氧”错误，还原丙酮酸不释放氧气。\n“建立细胞壁”错误，肽聚糖合成属于另一过程。\n“再生氧化型辅酶”正确，补充后续糖酵解所需的 NAD+。"
+    },
+    {
+      "id": "micro-final-single-021",
+      "subjectId": "microbiology",
+      "chapter": "第6章 生长繁殖及其控制",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "要估计给定条件下能形成菌落的繁殖单位数，哪项指标最合适？",
+      "isReferenceAnswer": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "总细胞数"
+        },
+        {
+          "key": "B",
+          "text": "细胞干重"
+        },
+        {
+          "key": "C",
+          "text": "菌落形成单位"
+        },
+        {
+          "key": "D",
+          "text": "光密度"
+        }
+      ],
+      "answer": "C",
+      "explanation": "“总细胞数”错误，可包含失活细胞。\n“细胞干重”错误，反映生物量。\n“菌落形成单位”正确，直接对应可形成菌落的单位。\n“光密度”错误，反映颗粒散射。"
+    },
+    {
+      "id": "micro-final-single-022",
+      "subjectId": "microbiology",
+      "chapter": "第6章 生长繁殖及其控制",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "同一体积样品中细胞未分裂，却积累了大量储藏物质。哪项读数最可能直接反映这种增加？",
+      "isReferenceAnswer": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "世代数"
+        },
+        {
+          "key": "B",
+          "text": "细胞干重"
+        },
+        {
+          "key": "C",
+          "text": "显微总数"
+        },
+        {
+          "key": "D",
+          "text": "菌落种类数"
+        }
+      ],
+      "answer": "B",
+      "explanation": "“世代数”错误，没有出现群体倍增。\n“细胞干重”正确，储藏物质增加了干物质质量。\n“显微总数”错误，细胞数尚未增加。\n“菌落种类数”错误，储藏量不能说明种类变化。"
+    },
+    {
+      "id": "micro-final-single-023",
+      "subjectId": "microbiology",
+      "chapter": "第6章 生长繁殖及其控制",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "某种计数以一组阳性与阴性结果的分布推测数量，给出统计估计值。它是什么方法？",
+      "isReferenceAnswer": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "比浊法"
+        },
+        {
+          "key": "B",
+          "text": "重量法"
+        },
+        {
+          "key": "C",
+          "text": "最大可能数法"
+        },
+        {
+          "key": "D",
+          "text": "直接显微计数"
+        }
+      ],
+      "answer": "C",
+      "explanation": "“比浊法”错误，检测光学变化。\n“重量法”错误，测量细胞物质的质量。\n“最大可能数法”正确，依据结果分布进行概率估计。\n“直接显微计数”错误，直接观察并数细胞。"
+    },
+    {
+      "id": "micro-final-single-024",
+      "subjectId": "microbiology",
+      "chapter": "第6章 生长繁殖及其控制",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "分批培养初期，细胞合成新酶、体积增加，但群体数量变化小。处在哪一期？",
+      "isReferenceAnswer": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "对数期"
+        },
+        {
+          "key": "B",
+          "text": "衰亡期"
+        },
+        {
+          "key": "C",
+          "text": "延滞期"
+        },
+        {
+          "key": "D",
+          "text": "稳定期"
+        }
+      ],
+      "answer": "C",
+      "explanation": "“对数期”错误，数量应持续成倍增加。\n“衰亡期”错误，活菌数应下降。\n“延滞期”正确，细胞正调整代谢以适应环境。\n“稳定期”错误，通常出现在快速增长之后。"
+    },
+    {
+      "id": "micro-final-single-025",
+      "subjectId": "microbiology",
+      "chapter": "第6章 生长繁殖及其控制",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "某群体在对数期经过 120 分钟，细胞数变为原来的 16 倍。平均世代时间是多少？",
+      "isReferenceAnswer": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "40 分钟"
+        },
+        {
+          "key": "B",
+          "text": "30 分钟"
+        },
+        {
+          "key": "C",
+          "text": "60 分钟"
+        },
+        {
+          "key": "D",
+          "text": "7.5 分钟"
+        }
+      ],
+      "answer": "B",
+      "explanation": "“40 分钟”错误，三代只能达到原来的 8 倍。\n“30 分钟”正确，16 为 2 的四次方，120 除以 4 等于 30。\n“60 分钟”错误，两代只能达到原来的 4 倍。\n“7.5 分钟”错误，16 是倍数而非代数。"
+    },
+    {
+      "id": "micro-final-single-026",
+      "subjectId": "microbiology",
+      "chapter": "第6章 生长繁殖及其控制",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "分批培养后期的活菌数曲线出现平台。哪项解读最严谨？",
+      "isReferenceAnswer": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "群体净增长接近零"
+        },
+        {
+          "key": "B",
+          "text": "活菌全已死亡"
+        },
+        {
+          "key": "C",
+          "text": "比生长速率达到最高并保持"
+        },
+        {
+          "key": "D",
+          "text": "全部细胞停止代谢"
+        }
+      ],
+      "answer": "A",
+      "explanation": "“群体净增长接近零”正确，新增与损失可以大致相抵。\n“活菌全已死亡”错误，平台仍有活菌。\n“比生长速率达到最高并保持”错误，那更符合对数期。\n“全部细胞停止代谢”错误，平台不能证明个体代谢消失。"
+    },
+    {
+      "id": "micro-final-single-027",
+      "subjectId": "microbiology",
+      "chapter": "第6章 生长繁殖及其控制",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "能在无氧环境中生长，有氧时还可以利用氧呼吸并生长得更好，属于哪类？",
+      "isReferenceAnswer": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "专性好氧型"
+        },
+        {
+          "key": "B",
+          "text": "兼性厌氧型"
+        },
+        {
+          "key": "C",
+          "text": "专性厌氧型"
+        },
+        {
+          "key": "D",
+          "text": "耐氧厌氧型"
+        }
+      ],
+      "answer": "B",
+      "explanation": "“专性好氧型”错误，不能在无氧条件下正常生长。\n“兼性厌氧型”正确，可在两类条件下采用不同产能方式。\n“专性厌氧型”错误，氧对其有抑制作用。\n“耐氧厌氧型”错误，通常不利用氧呼吸。"
+    },
+    {
+      "id": "micro-final-single-028",
+      "subjectId": "microbiology",
+      "chapter": "第6章 生长繁殖及其控制",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "一种处理的目的只是延缓物品因微生物活动而变质，应优先归入哪类？",
+      "isReferenceAnswer": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "消毒"
+        },
+        {
+          "key": "B",
+          "text": "灭菌"
+        },
+        {
+          "key": "C",
+          "text": "纯培养"
+        },
+        {
+          "key": "D",
+          "text": "防腐"
+        }
+      ],
+      "answer": "D",
+      "explanation": "“消毒”错误，关注病原微生物及卫生要求。\n“灭菌”错误，目标是去除或杀灭全部存活微生物。\n“纯培养”错误，关注培养物的种类组成。\n“防腐”正确，以抑制生长和延缓腐败为目的。"
+    },
+    {
+      "id": "micro-final-single-029",
+      "subjectId": "microbiology",
+      "chapter": "第7章 病毒",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "从病毒粒子中区分出核酸、衣壳和包膜。哪两部分合称核衣壳？",
+      "isReferenceAnswer": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "核酸与衣壳"
+        },
+        {
+          "key": "B",
+          "text": "核酸与包膜"
+        },
+        {
+          "key": "C",
+          "text": "衣壳与包膜"
+        },
+        {
+          "key": "D",
+          "text": "包膜与刺突"
+        }
+      ],
+      "answer": "A",
+      "explanation": "“核酸与衣壳”正确，基因组及其蛋白质外壳构成核衣壳。\n“核酸与包膜”错误，漏掉直接包围核酸的衣壳。\n“衣壳与包膜”错误，缺少核酸且包含额外膜层。\n“包膜与刺突”错误，均可属于粒子外层结构。"
+    },
+    {
+      "id": "micro-final-single-030",
+      "subjectId": "microbiology",
+      "chapter": "第7章 病毒",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "病毒即使携带某些酶，合成病毒蛋白时仍直接依赖宿主的哪种结构？",
+      "isReferenceAnswer": false,
       "options": [
         {
           "key": "A",
@@ -426,1507 +872,782 @@
         },
         {
           "key": "B",
-          "text": "异染颗粒"
+          "text": "鞭毛"
         },
         {
           "key": "C",
-          "text": "伴胞晶体"
+          "text": "细胞壁"
         },
         {
           "key": "D",
-          "text": "玻璃体"
+          "text": "核糖体"
+        }
+      ],
+      "answer": "D",
+      "explanation": "“荚膜”错误，主要位于细胞表面。\n“鞭毛”错误，主要承担运动功能。\n“细胞壁”错误，主要提供机械支持。\n“核糖体”正确，翻译所需的核糖体由宿主提供。"
+    },
+    {
+      "id": "micro-final-single-031",
+      "subjectId": "microbiology",
+      "chapter": "第7章 病毒",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "区分病毒增殖与细菌二分裂，最有代表性的现象是哪一项？",
+      "isReferenceAnswer": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "新合成组分装配成粒子"
+        },
+        {
+          "key": "B",
+          "text": "需要物质与能量"
+        },
+        {
+          "key": "C",
+          "text": "遗传信息被复制"
+        },
+        {
+          "key": "D",
+          "text": "产物含核酸"
+        }
+      ],
+      "answer": "A",
+      "explanation": "“新合成组分装配成粒子”正确，病毒通过组分装配产生子代。\n“需要物质与能量”错误，两者均有需求。\n“遗传信息被复制”错误，两者均有复制。\n“产物含核酸”错误，两者均有遗传物质。"
+    },
+    {
+      "id": "micro-final-single-032",
+      "subjectId": "microbiology",
+      "chapter": "第8章 遗传",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "一个小型 DNA 分子能与染色体分开维持，含有自己的复制起点。最符合哪个概念？",
+      "isReferenceAnswer": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "转座因子"
+        },
+        {
+          "key": "B",
+          "text": "衣壳"
+        },
+        {
+          "key": "C",
+          "text": "质粒"
+        },
+        {
+          "key": "D",
+          "text": "核糖体"
         }
       ],
       "answer": "C",
-      "explanation": "",
-      "isReferenceAnswer": false
+      "explanation": "“转座因子”错误，定义核心是位置移动。\n“衣壳”错误，是病毒的蛋白质结构。\n“质粒”正确，能作为独立复制单位维持。\n“核糖体”错误，由 RNA 和蛋白质组成。"
     },
     {
-      "id": "micro-single-5",
+      "id": "micro-final-single-033",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
+      "chapter": "第8章 遗传",
       "type": "single",
       "typeLabel": "单选题",
-      "stem": "细菌的主要繁殖方式是（）。",
+      "stem": "两株细菌主要染色体相近，一株丢失质粒后不再具有某附加性状。最合理的推断是什么？",
+      "isReferenceAnswer": false,
       "options": [
         {
           "key": "A",
-          "text": "裂殖"
+          "text": "染色体必然全部丢失"
         },
         {
           "key": "B",
-          "text": "芽殖"
+          "text": "该性状可能与质粒基因有关"
         },
         {
           "key": "C",
-          "text": "孢子繁殖"
+          "text": "质粒只由蛋白质构成"
         },
         {
           "key": "D",
-          "text": "有性繁殖"
-        }
-      ],
-      "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-multiple-12",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "multiple",
-      "typeLabel": "多选题",
-      "stem": "下列属于放线菌菌落特征的是（）。",
-      "options": [
-        {
-          "key": "A",
-          "text": "干燥、不透明、表面呈致密的丝绒状"
-        },
-        {
-          "key": "B",
-          "text": "颜色十分多样"
-        },
-        {
-          "key": "C",
-          "text": "菌落和培养基连接紧密，难以挑取"
-        },
-        {
-          "key": "D",
-          "text": "菌落的正反面颜色不一致"
-        }
-      ],
-      "answer": "ABCD",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-multiple-13",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "multiple",
-      "typeLabel": "多选题",
-      "stem": "下列属于蓝细菌的是（）。",
-      "options": [
-        {
-          "key": "A",
-          "text": "螺旋藻"
-        },
-        {
-          "key": "B",
-          "text": "发菜"
-        },
-        {
-          "key": "C",
-          "text": "支原体"
-        },
-        {
-          "key": "D",
-          "text": "衣原体"
-        }
-      ],
-      "answer": "AB",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-single-6",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "single",
-      "typeLabel": "单选题",
-      "stem": "真核微生物（）的膜上附有核糖体颗粒，具有合成和运送胞外分泌蛋白的作用。",
-      "options": [
-        {
-          "key": "A",
-          "text": "糙面内质网"
-        },
-        {
-          "key": "B",
-          "text": "光面内质网"
-        },
-        {
-          "key": "C",
-          "text": "糙面细胞膜网"
-        },
-        {
-          "key": "D",
-          "text": "光面细胞膜网"
-        }
-      ],
-      "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-single-7",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "single",
-      "typeLabel": "单选题",
-      "stem": "真核微生物（）的膜上不含核糖体颗粒，与脂类和钙代谢密切相关。",
-      "options": [
-        {
-          "key": "A",
-          "text": "糙面内质网"
-        },
-        {
-          "key": "B",
-          "text": "光面内质网"
-        },
-        {
-          "key": "C",
-          "text": "糙面细胞膜网"
-        },
-        {
-          "key": "D",
-          "text": "光面细胞膜网"
+          "text": "质粒中一定含全部必需基因"
         }
       ],
       "answer": "B",
-      "explanation": "",
-      "isReferenceAnswer": false
+      "explanation": "“染色体必然全部丢失”错误，题干只提示质粒变化。\n“该性状可能与质粒基因有关”正确，丢失与性状变化相关，仍需进一步证据。\n“质粒只由蛋白质构成”错误，质粒通常是 DNA 分子。\n“质粒中一定含全部必需基因”错误，丢失后细胞仍可存在。"
     },
     {
-      "id": "micro-multiple-14",
+      "id": "micro-final-single-034",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "multiple",
-      "typeLabel": "多选题",
-      "stem": "下列属于真核微生物具有而原核微生物没有的细胞器是（）。",
-      "options": [
-        {
-          "key": "A",
-          "text": "线粒体"
-        },
-        {
-          "key": "B",
-          "text": "叶绿体"
-        },
-        {
-          "key": "C",
-          "text": "高尔基体"
-        },
-        {
-          "key": "D",
-          "text": "液泡"
-        }
-      ],
-      "answer": "ABC",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-multiple-15",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "multiple",
-      "typeLabel": "多选题",
-      "stem": "下列属于酵母菌具有的特点包括（）。",
-      "options": [
-        {
-          "key": "A",
-          "text": "个体一般以单细胞状态存在；多数营出芽生殖；"
-        },
-        {
-          "key": "B",
-          "text": "能发酵糖类产能；"
-        },
-        {
-          "key": "C",
-          "text": "细胞壁常含甘露聚糖；"
-        },
-        {
-          "key": "D",
-          "text": "常生活在含糖量较高、酸度较大的水生环境中；"
-        }
-      ],
-      "answer": "ABCD",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-multiple-16",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "multiple",
-      "typeLabel": "多选题",
-      "stem": "下列属于无隔菌丝的霉菌是（）。",
-      "options": [
-        {
-          "key": "A",
-          "text": "毛霉"
-        },
-        {
-          "key": "B",
-          "text": "根霉"
-        },
-        {
-          "key": "C",
-          "text": "木霉"
-        },
-        {
-          "key": "D",
-          "text": "黑曲霉"
-        }
-      ],
-      "answer": "AB",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-multiple-17",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "multiple",
-      "typeLabel": "多选题",
-      "stem": "下列属于有隔菌丝的霉菌是（）。",
-      "options": [
-        {
-          "key": "A",
-          "text": "毛霉"
-        },
-        {
-          "key": "B",
-          "text": "根霉"
-        },
-        {
-          "key": "C",
-          "text": "木霉"
-        },
-        {
-          "key": "D",
-          "text": "黑曲霉"
-        }
-      ],
-      "answer": "CD",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-multiple-18",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "multiple",
-      "typeLabel": "多选题",
-      "stem": "下列属于真菌营养菌丝的特化形态的是（）。",
-      "options": [
-        {
-          "key": "A",
-          "text": "匍匐枝"
-        },
-        {
-          "key": "B",
-          "text": "假根"
-        },
-        {
-          "key": "C",
-          "text": "吸器"
-        },
-        {
-          "key": "D",
-          "text": "附着胞"
-        }
-      ],
-      "answer": "ABCD",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-multiple-19",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "multiple",
-      "typeLabel": "多选题",
-      "stem": "下列属于真菌气生菌丝的特化形态是（）。",
-      "options": [
-        {
-          "key": "A",
-          "text": "分生孢子头"
-        },
-        {
-          "key": "B",
-          "text": "孢子囊"
-        },
-        {
-          "key": "C",
-          "text": "担子"
-        },
-        {
-          "key": "D",
-          "text": "菌环和菌网"
-        }
-      ],
-      "answer": "ABC",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-multiple-20",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "multiple",
-      "typeLabel": "多选题",
-      "stem": "下列属于霉菌产生的无性孢子的是（）。",
-      "options": [
-        {
-          "key": "A",
-          "text": "厚垣孢子"
-        },
-        {
-          "key": "B",
-          "text": "节孢子"
-        },
-        {
-          "key": "C",
-          "text": "分生孢子"
-        },
-        {
-          "key": "D",
-          "text": "孢囊孢子"
-        }
-      ],
-      "answer": "ABCD",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-multiple-21",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "multiple",
-      "typeLabel": "多选题",
-      "stem": "下列属于霉菌产生的有性孢子的是（）。",
-      "options": [
-        {
-          "key": "A",
-          "text": "接合孢子"
-        },
-        {
-          "key": "B",
-          "text": "卵孢子"
-        },
-        {
-          "key": "C",
-          "text": "分生孢子"
-        },
-        {
-          "key": "D",
-          "text": "孢囊孢子"
-        }
-      ],
-      "answer": "AB",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-single-8",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
+      "chapter": "第8章 遗传",
       "type": "single",
       "typeLabel": "单选题",
-      "stem": "下列属于具假根和匍匐菌丝特征的霉菌是（）",
+      "stem": "某段 DNA 从原位置转到另一基因内部并改变其表达。这最符合哪种现象？",
+      "isReferenceAnswer": false,
       "options": [
         {
           "key": "A",
-          "text": "根霉"
+          "text": "翻译"
         },
         {
           "key": "B",
-          "text": "曲霉"
+          "text": "退火"
         },
         {
           "key": "C",
-          "text": "毛霉"
+          "text": "转座"
         },
         {
           "key": "D",
-          "text": "青霉"
-        }
-      ],
-      "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-single-9",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "single",
-      "typeLabel": "单选题",
-      "stem": "下列属于具有分生孢子梗且是从厚壁而膨大的足细胞生出的霉菌是（）。",
-      "options": [
-        {
-          "key": "A",
-          "text": "根霉"
-        },
-        {
-          "key": "B",
-          "text": "曲霉"
-        },
-        {
-          "key": "C",
-          "text": "毛霉"
-        },
-        {
-          "key": "D",
-          "text": "青霉"
-        }
-      ],
-      "answer": "B",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-single-10",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "single",
-      "typeLabel": "单选题",
-      "stem": "蕈菌是由具有双核的次生菌丝细胞常以（）的方式来增加细胞的个体。",
-      "options": [
-        {
-          "key": "A",
-          "text": "锁状联合"
-        },
-        {
-          "key": "B",
-          "text": "菌丝断裂"
-        },
-        {
-          "key": "C",
-          "text": "裂殖"
-        },
-        {
-          "key": "D",
-          "text": "芽殖"
-        }
-      ],
-      "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-multiple-22",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "multiple",
-      "typeLabel": "多选题",
-      "stem": "下列属于病毒群体形态的是（）。",
-      "options": [
-        {
-          "key": "A",
-          "text": "包涵体"
-        },
-        {
-          "key": "B",
-          "text": "噬菌斑"
-        },
-        {
-          "key": "C",
-          "text": "空斑"
-        },
-        {
-          "key": "D",
-          "text": "枯斑"
-        }
-      ],
-      "answer": "ABCD",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-multiple-23",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "multiple",
-      "typeLabel": "多选题",
-      "stem": "下列属于常见的动物病毒包括（）、疯牛病等病毒。",
-      "options": [
-        {
-          "key": "A",
-          "text": "流感"
-        },
-        {
-          "key": "B",
-          "text": "腮腺炎"
-        },
-        {
-          "key": "C",
-          "text": "艾滋病"
-        },
-        {
-          "key": "D",
-          "text": "狂犬病"
-        }
-      ],
-      "answer": "ABCD",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-multiple-24",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "multiple",
-      "typeLabel": "多选题",
-      "stem": "噬菌体的繁殖过程一般包括（）。",
-      "options": [
-        {
-          "key": "A",
-          "text": "吸附"
-        },
-        {
-          "key": "B",
-          "text": "侵入"
-        },
-        {
-          "key": "C",
-          "text": "增殖"
-        },
-        {
-          "key": "D",
-          "text": "装配和释放"
-        }
-      ],
-      "answer": "ABCD",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-multiple-25",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "multiple",
-      "typeLabel": "多选题",
-      "stem": "亚病毒是一类不具有完整病毒结构的侵染性因子，主要包括（）。",
-      "options": [
-        {
-          "key": "A",
-          "text": "类病毒"
-        },
-        {
-          "key": "B",
-          "text": "拟病毒"
-        },
-        {
-          "key": "C",
-          "text": "朊病毒"
-        },
-        {
-          "key": "D",
-          "text": "噬菌体"
-        }
-      ],
-      "answer": "ABC",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-multiple-26",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "multiple",
-      "typeLabel": "多选题",
-      "stem": "病毒衣壳蛋白质的功能有（）。",
-      "options": [
-        {
-          "key": "A",
-          "text": "主要是构成病毒粒子的外壳，保护病毒核酸；"
-        },
-        {
-          "key": "B",
-          "text": "决定病毒感染的特异性，与宿主特异亲和；"
-        },
-        {
-          "key": "C",
-          "text": "具有抗原性，能刺激机体产生相应的抗体。"
-        },
-        {
-          "key": "D",
-          "text": "控制细胞内外物质的进出。"
-        }
-      ],
-      "answer": "ABC",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-multiple-27",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "multiple",
-      "typeLabel": "多选题",
-      "stem": "下列属于化学消毒剂的是:（）。",
-      "options": [
-        {
-          "key": "A",
-          "text": "碘酒"
-        },
-        {
-          "key": "B",
-          "text": "苯酚"
-        },
-        {
-          "key": "C",
-          "text": "酒精"
-        },
-        {
-          "key": "D",
-          "text": "紫外线"
-        }
-      ],
-      "answer": "ABC",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-multiple-28",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "multiple",
-      "typeLabel": "多选题",
-      "stem": "下列属于干热灭菌方法的是（）",
-      "options": [
-        {
-          "key": "A",
-          "text": "烘箱内热空气灭菌法"
-        },
-        {
-          "key": "B",
-          "text": "火焰灼烧法"
-        },
-        {
-          "key": "C",
-          "text": "高压蒸汽灭菌"
-        },
-        {
-          "key": "D",
-          "text": "煮沸法"
-        }
-      ],
-      "answer": "AB",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-multiple-29",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "multiple",
-      "typeLabel": "多选题",
-      "stem": "下列属于湿热灭菌方法的是（）。",
-      "options": [
-        {
-          "key": "A",
-          "text": "烘箱内热空气灭菌法"
-        },
-        {
-          "key": "B",
-          "text": "火焰灼烧法"
-        },
-        {
-          "key": "C",
-          "text": "高压蒸汽灭菌"
-        },
-        {
-          "key": "D",
-          "text": "煮沸法"
-        }
-      ],
-      "answer": "CD",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-single-11",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "single",
-      "typeLabel": "单选题",
-      "stem": "紫外线是一种波长在100-400nm的短波光，其中（）nm的紫外光对微生物杀伤力最强。",
-      "options": [
-        {
-          "key": "A",
-          "text": "200"
-        },
-        {
-          "key": "B",
-          "text": "265"
-        },
-        {
-          "key": "C",
-          "text": "400"
-        },
-        {
-          "key": "D",
-          "text": "600"
-        }
-      ],
-      "answer": "B",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-multiple-30",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "multiple",
-      "typeLabel": "多选题",
-      "stem": "下列属于有机碳源的是（）",
-      "options": [
-        {
-          "key": "A",
-          "text": "氨基酸"
-        },
-        {
-          "key": "B",
-          "text": "蛋白质"
-        },
-        {
-          "key": "C",
-          "text": "碳酸钠"
-        },
-        {
-          "key": "D",
-          "text": "糖"
-        }
-      ],
-      "answer": "ABD",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-single-12",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "single",
-      "typeLabel": "单选题",
-      "stem": "下列属于无机碳源的是（）",
-      "options": [
-        {
-          "key": "A",
-          "text": "氨基酸"
-        },
-        {
-          "key": "B",
-          "text": "蛋白质"
-        },
-        {
-          "key": "C",
-          "text": "碳酸钠"
-        },
-        {
-          "key": "D",
-          "text": "糖"
+          "text": "二分裂"
         }
       ],
       "answer": "C",
-      "explanation": "",
-      "isReferenceAnswer": false
+      "explanation": "“翻译”错误，以信使 RNA 为模板合成多肽。\n“退火”错误，指互补核酸配对。\n“转座”正确，位置改变可产生插入效应。\n“二分裂”错误，指一个细胞分成两个子细胞。"
     },
     {
-      "id": "micro-multiple-31",
+      "id": "micro-final-single-035",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "multiple",
-      "typeLabel": "多选题",
-      "stem": "下列属于有机氮源的是（）",
-      "options": [
-        {
-          "key": "A",
-          "text": "牛肉膏"
-        },
-        {
-          "key": "B",
-          "text": "蛋白胨"
-        },
-        {
-          "key": "C",
-          "text": "玉米浆"
-        },
-        {
-          "key": "D",
-          "text": "酵母膏"
-        }
-      ],
-      "answer": "ABCD",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-single-13",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
+      "chapter": "第10章 基因工程",
       "type": "single",
       "typeLabel": "单选题",
-      "stem": "下列属于无机氮源的是（）",
+      "stem": "在质粒载体中，与分子能否在受体内复制最直接相关的元件是什么？",
+      "isReferenceAnswer": false,
       "options": [
         {
           "key": "A",
-          "text": "牛肉膏"
+          "text": "克隆位点"
         },
         {
           "key": "B",
-          "text": "硝酸铵"
+          "text": "选择标记"
         },
         {
           "key": "C",
-          "text": "玉米浆"
+          "text": "复制起点"
         },
         {
           "key": "D",
-          "text": "酵母膏"
+          "text": "目的片段"
+        }
+      ],
+      "answer": "C",
+      "explanation": "“克隆位点”错误，用于接纳外源片段。\n“选择标记”错误，帮助识别候选对象。\n“复制起点”正确，启动复制依赖相应识别机制。\n“目的片段”错误，是研究对象，未必有复制功能。"
+    },
+    {
+      "id": "micro-final-single-036",
+      "subjectId": "microbiology",
+      "chapter": "第10章 基因工程",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "PCR 中，引物与互补模板区配对属于哪个环节？",
+      "isReferenceAnswer": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "变性"
+        },
+        {
+          "key": "B",
+          "text": "翻译"
+        },
+        {
+          "key": "C",
+          "text": "退火"
+        },
+        {
+          "key": "D",
+          "text": "延伸"
+        }
+      ],
+      "answer": "C",
+      "explanation": "“变性”错误，使原双链分开。\n“翻译”错误，根据 RNA 合成蛋白质。\n“退火”正确，由碱基互补形成局部双链。\n“延伸”错误，在已有起点上合成新链。"
+    },
+    {
+      "id": "micro-final-single-037",
+      "subjectId": "microbiology",
+      "chapter": "第11章 生态",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "有机氮转变为铵，属于氮循环的哪个环节？",
+      "isReferenceAnswer": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "氨化"
+        },
+        {
+          "key": "B",
+          "text": "反硝化"
+        },
+        {
+          "key": "C",
+          "text": "硝化"
+        },
+        {
+          "key": "D",
+          "text": "固氮"
+        }
+      ],
+      "answer": "A",
+      "explanation": "“氨化”正确，有机氮被分解为氨或铵。\n“反硝化”错误，将硝酸盐等还原为气态氮。\n“硝化”错误，将氨等氧化为亚硝酸盐或硝酸盐。\n“固氮”错误，以分子氮为起点。"
+    },
+    {
+      "id": "micro-final-single-038",
+      "subjectId": "microbiology",
+      "chapter": "第11章 生态",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "某微生物以二氧化碳为主要碳源合成有机物。按这项功能，它是什么角色？",
+      "isReferenceAnswer": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "仅能利用有机碳的异养者"
+        },
+        {
+          "key": "B",
+          "text": "生产者"
+        },
+        {
+          "key": "C",
+          "text": "捕食性消费者"
+        },
+        {
+          "key": "D",
+          "text": "分解者"
         }
       ],
       "answer": "B",
-      "explanation": "",
-      "isReferenceAnswer": false
+      "explanation": "“仅能利用有机碳的异养者”错误，题干中碳的主要来源是无机碳。\n“生产者”正确，固定无机碳形成有机物。\n“捕食性消费者”错误，需有摄食其他生物的证据。\n“分解者”错误，需有分解有机残体的证据。"
     },
     {
-      "id": "micro-multiple-32",
+      "id": "micro-final-single-039",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "multiple",
-      "typeLabel": "多选题",
-      "stem": "下列属于微生物生长因子的物质是（）",
+      "chapter": "第12章 分类鉴定",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "把未知样品的特征与已知类群资料比对，判断它属于哪一类。这项工作称为什么？",
+      "isReferenceAnswer": false,
       "options": [
         {
           "key": "A",
-          "text": "维生素"
+          "text": "分类"
         },
         {
           "key": "B",
-          "text": "氨基酸"
+          "text": "计数"
         },
         {
           "key": "C",
-          "text": "碱基"
+          "text": "鉴定"
         },
         {
           "key": "D",
-          "text": "甾醇"
+          "text": "命名"
+        }
+      ],
+      "answer": "C",
+      "explanation": "“分类”错误，主要建立类群及其层次体系。\n“计数”错误，估计对象数量。\n“鉴定”正确，目标是确定未知对象归属。\n“命名”错误，为类群赋予规范名称。"
+    },
+    {
+      "id": "micro-final-single-040",
+      "subjectId": "microbiology",
+      "chapter": "第12章 分类鉴定",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "两株细菌的 16S rRNA 基因序列高度相似，现有证据最支持哪项结论？",
+      "isReferenceAnswer": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "二者都有细胞核"
+        },
+        {
+          "key": "B",
+          "text": "两者可能亲缘相近"
+        },
+        {
+          "key": "C",
+          "text": "全部代谢能力一致"
+        },
+        {
+          "key": "D",
+          "text": "两个菌株必定相同"
+        }
+      ],
+      "answer": "B",
+      "explanation": "“二者都有细胞核”错误，细菌没有核膜包围的细胞核。\n“两者可能亲缘相近”正确，该标记有助于推断亲缘关系。\n“全部代谢能力一致”错误，其他基因可能有差异。\n“两个菌株必定相同”错误，单一标记分辨力有限。"
+    },
+    {
+      "id": "micro-final-multiple-001",
+      "subjectId": "microbiology",
+      "chapter": "第1章 绪论",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "哪些对象通常纳入微生物学研究范围？",
+      "isReferenceAnswer": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "酵母菌"
+        },
+        {
+          "key": "B",
+          "text": "古菌"
+        },
+        {
+          "key": "C",
+          "text": "显微藻类"
+        },
+        {
+          "key": "D",
+          "text": "病毒"
         }
       ],
       "answer": "ABCD",
-      "explanation": "",
-      "isReferenceAnswer": false
+      "explanation": "“酵母菌”正确，属于真核微生物。\n“古菌”正确，属于原核细胞型微生物。\n“显微藻类”正确，包括许多微小的真核光合生物。\n“病毒”正确，非细胞型因子也在研究范围内。"
     },
     {
-      "id": "micro-multiple-33",
+      "id": "micro-final-multiple-002",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
+      "chapter": "第2章 纯培养和显微技术",
       "type": "multiple",
       "typeLabel": "多选题",
-      "stem": "生长因子未知微生物的培养一般在培养时需要添加下列营养物质（）。",
+      "stem": "在说明无菌技术的目的时，哪些表述恰当？",
+      "isReferenceAnswer": false,
       "options": [
         {
           "key": "A",
-          "text": "酵母膏"
+          "text": "防止外来微生物混入"
         },
         {
           "key": "B",
-          "text": "牛肉膏"
+          "text": "使培养物失去一切生命活动"
         },
         {
           "key": "C",
-          "text": "植物的组织液"
+          "text": "直接判明未知菌的种名"
         },
         {
           "key": "D",
-          "text": "氯化钠"
+          "text": "减少所处理微生物向外扩散"
         }
       ],
-      "answer": "ABC",
-      "explanation": "",
-      "isReferenceAnswer": false
+      "answer": "AD",
+      "explanation": "“防止外来微生物混入”正确，保护操作对象。\n“使培养物失去一切生命活动”错误，目标细胞可保持活性。\n“直接判明未知菌的种名”错误，需另有鉴定依据。\n“减少所处理微生物向外扩散”正确，保护环境。"
     },
     {
-      "id": "micro-multiple-34",
+      "id": "micro-final-multiple-003",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
+      "chapter": "第2章 纯培养和显微技术",
       "type": "multiple",
       "typeLabel": "多选题",
-      "stem": "微生物营养类型以能源需求分 （）类型。",
+      "stem": "哪些情况能解释看似独立的一个菌落未必源自一个细胞？",
+      "isReferenceAnswer": false,
       "options": [
         {
           "key": "A",
-          "text": "无机营养型"
+          "text": "相邻群体长成后融合"
         },
         {
           "key": "B",
-          "text": "有机营养型"
+          "text": "起始细胞彼此相连"
         },
         {
           "key": "C",
-          "text": "光能营养型"
+          "text": "菌落呈圆形"
         },
         {
           "key": "D",
-          "text": "化能营养型"
-        }
-      ],
-      "answer": "CD",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-multiple-35",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "multiple",
-      "typeLabel": "多选题",
-      "stem": "微生物营养类型以氢供体分（）。",
-      "options": [
-        {
-          "key": "A",
-          "text": "无机营养型"
-        },
-        {
-          "key": "B",
-          "text": "有机营养型"
-        },
-        {
-          "key": "C",
-          "text": "光能营养型"
-        },
-        {
-          "key": "D",
-          "text": "化能营养型"
+          "text": "培养基是固体"
         }
       ],
       "answer": "AB",
-      "explanation": "",
-      "isReferenceAnswer": false
+      "explanation": "“相邻群体长成后融合”正确，视觉边界可能消失。\n“起始细胞彼此相连”正确，一团细胞可能只形成一个可见单位。\n“菌落呈圆形”错误，外形无法推出起始细胞数。\n“培养基是固体”错误，固体本身不能证明存在多个起始细胞。"
     },
     {
-      "id": "micro-multiple-36",
+      "id": "micro-final-multiple-004",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
+      "chapter": "第3章 细胞结构与功能",
       "type": "multiple",
       "typeLabel": "多选题",
-      "stem": "微生物营养类型以碳源需求分（）。",
+      "stem": "关于典型细菌结构，哪些功能配对成立？",
+      "isReferenceAnswer": false,
       "options": [
         {
           "key": "A",
-          "text": "自养型"
+          "text": "性菌毛与细胞数倍增"
         },
         {
           "key": "B",
-          "text": "异养型"
+          "text": "细胞质膜与物质运输"
         },
         {
           "key": "C",
-          "text": "腐生"
+          "text": "核糖体与翻译"
         },
         {
           "key": "D",
-          "text": "寄生"
-        }
-      ],
-      "answer": "AB",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-multiple-37",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "multiple",
-      "typeLabel": "多选题",
-      "stem": "微生物营养类型以取食死活有机物分（）。",
-      "options": [
-        {
-          "key": "A",
-          "text": "自养型"
-        },
-        {
-          "key": "B",
-          "text": "异养型"
-        },
-        {
-          "key": "C",
-          "text": "腐生"
-        },
-        {
-          "key": "D",
-          "text": "寄生"
-        }
-      ],
-      "answer": "CD",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-multiple-38",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "multiple",
-      "typeLabel": "多选题",
-      "stem": "下列属于影响微生物对营养物质吸收的因素是（）。",
-      "options": [
-        {
-          "key": "A",
-          "text": "细胞膜"
-        },
-        {
-          "key": "B",
-          "text": "微生物细胞生活的环境"
-        },
-        {
-          "key": "C",
-          "text": "被吸收物质的特性"
-        },
-        {
-          "key": "D",
-          "text": "液泡"
-        }
-      ],
-      "answer": "ABC",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-multiple-39",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "multiple",
-      "typeLabel": "多选题",
-      "stem": "根据微生物对物质的吸收过程是否消耗能量、是否需要载体、是否发生被吸收物的化学变化等，分为以下（）。",
-      "options": [
-        {
-          "key": "A",
-          "text": "单纯扩散"
-        },
-        {
-          "key": "B",
-          "text": "促进扩散"
-        },
-        {
-          "key": "C",
-          "text": "主动运输"
-        },
-        {
-          "key": "D",
-          "text": "基团移位"
-        }
-      ],
-      "answer": "ABCD",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-multiple-40",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "multiple",
-      "typeLabel": "多选题",
-      "stem": "下列用于培养专性厌氧性微生物的除氧方法的是（）。",
-      "options": [
-        {
-          "key": "A",
-          "text": "隔绝、抽真空"
-        },
-        {
-          "key": "B",
-          "text": "加入还原剂"
-        },
-        {
-          "key": "C",
-          "text": "混菌培养"
-        },
-        {
-          "key": "D",
-          "text": "燃烧空气"
-        }
-      ],
-      "answer": "ABCD",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-multiple-41",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "multiple",
-      "typeLabel": "多选题",
-      "stem": "微生物培养基按成分来源可分为（）。",
-      "options": [
-        {
-          "key": "A",
-          "text": "合成培养基"
-        },
-        {
-          "key": "B",
-          "text": "天然培养基"
-        },
-        {
-          "key": "C",
-          "text": "固体培养基"
-        },
-        {
-          "key": "D",
-          "text": "液体培养基"
-        }
-      ],
-      "answer": "AB",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-multiple-42",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "multiple",
-      "typeLabel": "多选题",
-      "stem": "微生物培养基按用途可分为 （）。",
-      "options": [
-        {
-          "key": "A",
-          "text": "固体培养基"
-        },
-        {
-          "key": "B",
-          "text": "鉴别培养基"
-        },
-        {
-          "key": "C",
-          "text": "富集培养基"
-        },
-        {
-          "key": "D",
-          "text": "基本培养基"
+          "text": "拟核与主要遗传信息"
         }
       ],
       "answer": "BCD",
-      "explanation": "",
-      "isReferenceAnswer": false
+      "explanation": "“性菌毛与细胞数倍增”错误，性菌毛参与部分细菌的接合联系，遗传物质传递不等同于细胞分裂。\n“细胞质膜与物质运输”正确，膜蛋白参与跨膜交换。\n“核糖体与翻译”正确，催化多肽合成。\n“拟核与主要遗传信息”正确，染色体集中于此。"
     },
     {
-      "id": "micro-multiple-43",
+      "id": "micro-final-multiple-005",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
+      "chapter": "第3章 细胞结构与功能",
       "type": "multiple",
       "typeLabel": "多选题",
-      "stem": "微生物培养基按物理性状可分为（）。",
+      "stem": "哪些特征属于典型革兰氏阴性菌的包被？",
+      "isReferenceAnswer": false,
       "options": [
         {
           "key": "A",
-          "text": "半固体培养基"
+          "text": "肽聚糖层较薄"
         },
         {
           "key": "B",
-          "text": "天然培养基"
+          "text": "外膜含脂多糖"
         },
         {
           "key": "C",
-          "text": "固体培养基"
+          "text": "厚壁中富含壁磷壁酸"
         },
         {
           "key": "D",
-          "text": "液体培养基"
-        }
-      ],
-      "answer": "ACD",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-multiple-44",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "multiple",
-      "typeLabel": "多选题",
-      "stem": "得到微生物纯培养的过程称为分离纯化，下列属于分离纯化方法的是（）。",
-      "options": [
-        {
-          "key": "A",
-          "text": "稀释倾注平板法"
-        },
-        {
-          "key": "B",
-          "text": "涂布平板法"
-        },
-        {
-          "key": "C",
-          "text": "平板划线法"
-        },
-        {
-          "key": "D",
-          "text": "单细胞挑取法。"
-        }
-      ],
-      "answer": "ABCD",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-single-14",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "single",
-      "typeLabel": "单选题",
-      "stem": "下列属于微生物厌氧培养方法的是（）",
-      "options": [
-        {
-          "key": "A",
-          "text": "薄层培养"
-        },
-        {
-          "key": "B",
-          "text": "振荡培养"
-        },
-        {
-          "key": "C",
-          "text": "二氧化碳箱培养"
-        },
-        {
-          "key": "D",
-          "text": "高压纯氧搅拌培养"
-        }
-      ],
-      "answer": "C",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-multiple-45",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "multiple",
-      "typeLabel": "多选题",
-      "stem": "下列属于微生物好氧培养方法的是（）",
-      "options": [
-        {
-          "key": "A",
-          "text": "薄层培养"
-        },
-        {
-          "key": "B",
-          "text": "振荡培养"
-        },
-        {
-          "key": "C",
-          "text": "二氧化碳箱培养"
-        },
-        {
-          "key": "D",
-          "text": "高压纯氧搅拌培养"
+          "text": "拥有外膜"
         }
       ],
       "answer": "ABD",
-      "explanation": "",
-      "isReferenceAnswer": false
+      "explanation": "“肽聚糖层较薄”正确，位于周质空间中。\n“外膜含脂多糖”正确，是其典型组分。\n“厚壁中富含壁磷壁酸”错误，更符合典型阳性菌。\n“拥有外膜”正确，外膜位于肽聚糖外。"
     },
     {
-      "id": "micro-multiple-46",
+      "id": "micro-final-multiple-006",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
+      "chapter": "第3章 细胞结构与功能",
       "type": "multiple",
       "typeLabel": "多选题",
-      "stem": "下列属于微生物连续培养方法的是（）",
+      "stem": "哪些现象符合典型革兰氏染色的分化过程？",
+      "isReferenceAnswer": false,
       "options": [
         {
           "key": "A",
-          "text": "二氧化碳箱培养"
+          "text": "阳性菌复染后必显红色"
         },
         {
           "key": "B",
-          "text": "薄层培养"
+          "text": "脱色后阴性菌接近无色"
         },
         {
           "key": "C",
-          "text": "恒化培养"
+          "text": "媒染后两类均有复合物"
         },
         {
           "key": "D",
-          "text": "恒浊培养"
+          "text": "初染后两类都显紫色"
+        }
+      ],
+      "answer": "BCD",
+      "explanation": "“阳性菌复染后必显红色”错误，原有深紫色通常掩盖复染色。\n“脱色后阴性菌接近无色”正确，复合物易流失。\n“媒染后两类均有复合物”正确，碘参与媒染。\n“初染后两类都显紫色”正确，均能接受结晶紫。"
+    },
+    {
+      "id": "micro-final-multiple-007",
+      "subjectId": "microbiology",
+      "chapter": "第4章 营养",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "同一种氨基酸在不同微生物的营养中可能承担哪些角色？",
+      "isReferenceAnswer": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "生长因子"
+        },
+        {
+          "key": "B",
+          "text": "碳源"
+        },
+        {
+          "key": "C",
+          "text": "无机盐"
+        },
+        {
+          "key": "D",
+          "text": "氮源"
+        }
+      ],
+      "answer": "ABD",
+      "explanation": "“生长因子”正确，某些微生物不能满足自身合成需要。\n“碳源”正确，碳骨架可被利用。\n“无机盐”错误，氨基酸是有机化合物。\n“氮源”正确，含有可利用的氮。"
+    },
+    {
+      "id": "micro-final-multiple-008",
+      "subjectId": "microbiology",
+      "chapter": "第5章 代谢",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "关于呼吸与发酵的比较，哪些判断成立？",
+      "isReferenceAnswer": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "所有生物氧化都需要氧气"
+        },
+        {
+          "key": "B",
+          "text": "典型发酵必须依靠氧化磷酸化"
+        },
+        {
+          "key": "C",
+          "text": "有氧呼吸用氧作末端受体"
+        },
+        {
+          "key": "D",
+          "text": "无氧呼吸也利用呼吸链"
         }
       ],
       "answer": "CD",
-      "explanation": "",
-      "isReferenceAnswer": false
+      "explanation": "“所有生物氧化都需要氧气”错误，氧化指失去电子。\n“典型发酵必须依靠氧化磷酸化”错误，通常依靠底物水平磷酸化。\n“有氧呼吸用氧作末端受体”正确，氧接受呼吸链传来的电子。\n“无氧呼吸也利用呼吸链”正确，末端受体可为硝酸盐。"
     },
     {
-      "id": "micro-multiple-47",
+      "id": "micro-final-multiple-009",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
+      "chapter": "第6章 生长繁殖及其控制",
       "type": "multiple",
       "typeLabel": "多选题",
-      "stem": "下列可用于微生物菌种保藏的技术是（）。",
+      "stem": "哪些指标可能在细胞失去形成菌落的能力后仍保持较高读数？",
+      "isReferenceAnswer": false,
       "options": [
         {
           "key": "A",
-          "text": "传代培养法"
+          "text": "同条件下的菌落数必然不变"
         },
         {
           "key": "B",
-          "text": "悬液法"
+          "text": "干重"
         },
         {
           "key": "C",
-          "text": "载体法"
+          "text": "浊度"
         },
         {
           "key": "D",
-          "text": "冷冻法和真空干燥法"
+          "text": "显微总数"
+        }
+      ],
+      "answer": "BCD",
+      "explanation": "“同条件下的菌落数必然不变”错误，形成菌落的能力丧失会影响读数。\n“干重”正确，残存细胞物质仍有质量。\n“浊度”正确，完整颗粒仍可散射光。\n“显微总数”正确，完整细胞仍可被观察。"
+    },
+    {
+      "id": "micro-final-multiple-010",
+      "subjectId": "microbiology",
+      "chapter": "第6章 生长繁殖及其控制",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "在典型分批培养的稳定期，哪些情况可能同时出现？",
+      "isReferenceAnswer": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "活菌数持续按固定倍数上升"
+        },
+        {
+          "key": "B",
+          "text": "部分细胞死亡"
+        },
+        {
+          "key": "C",
+          "text": "营养物质出现限制"
+        },
+        {
+          "key": "D",
+          "text": "部分细胞仍在分裂"
+        }
+      ],
+      "answer": "BCD",
+      "explanation": "“活菌数持续按固定倍数上升”错误，这属于对数期特征。\n“部分细胞死亡”正确，损失可抵消新增。\n“营养物质出现限制”正确，可减慢增殖。\n“部分细胞仍在分裂”正确，群体稳定允许个体更新。"
+    },
+    {
+      "id": "micro-final-multiple-011",
+      "subjectId": "microbiology",
+      "chapter": "第6章 生长繁殖及其控制",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "哪些叙述正确区分了灭菌、消毒与防腐？",
+      "isReferenceAnswer": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "消毒后必无任何活菌"
+        },
+        {
+          "key": "B",
+          "text": "防腐可通过抑制生长实现"
+        },
+        {
+          "key": "C",
+          "text": "灭菌要求考虑细菌芽孢"
+        },
+        {
+          "key": "D",
+          "text": "过滤必须破坏细胞结构才有效"
+        }
+      ],
+      "answer": "BC",
+      "explanation": "“消毒后必无任何活菌”错误，消毒按卫生目标评价。\n“防腐可通过抑制生长实现”正确，不一定杀灭全部微生物。\n“灭菌要求考虑细菌芽孢”正确，芽孢是可存活的休眠结构。\n“过滤必须破坏细胞结构才有效”错误，物理阻留也能实现去除。"
+    },
+    {
+      "id": "micro-final-multiple-012",
+      "subjectId": "microbiology",
+      "chapter": "第7章 病毒",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "描述病毒及其粒子时，哪些说法成立？",
+      "isReferenceAnswer": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "每个病毒都有细胞质膜"
+        },
+        {
+          "key": "B",
+          "text": "有些粒子带包膜"
+        },
+        {
+          "key": "C",
+          "text": "翻译依赖宿主核糖体"
+        },
+        {
+          "key": "D",
+          "text": "基因组可由 RNA 构成"
+        }
+      ],
+      "answer": "BCD",
+      "explanation": "“每个病毒都有细胞质膜”错误，病毒不具备完整细胞结构。\n“有些粒子带包膜”正确，包膜不是所有病毒共有。\n“翻译依赖宿主核糖体”正确，病毒不具备完整的自主翻译系统。\n“基因组可由 RNA 构成”正确，存在 RNA 病毒。"
+    },
+    {
+      "id": "micro-final-multiple-013",
+      "subjectId": "microbiology",
+      "chapter": "第8章 遗传",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "关于质粒的自主复制，哪些解释准确？",
+      "isReferenceAnswer": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "仍需宿主提供物质条件"
+        },
+        {
+          "key": "B",
+          "text": "必然能接合转移"
+        },
+        {
+          "key": "C",
+          "text": "一定能在任何细胞中复制"
+        },
+        {
+          "key": "D",
+          "text": "有相应的复制起点"
+        }
+      ],
+      "answer": "AD",
+      "explanation": "“仍需宿主提供物质条件”正确，自主复制并非脱离细胞复制。\n“必然能接合转移”错误，转移能力需要另有遗传基础。\n“一定能在任何细胞中复制”错误，复制系统有兼容性要求。\n“有相应的复制起点”正确，可作为复制单位维持。"
+    },
+    {
+      "id": "micro-final-multiple-014",
+      "subjectId": "microbiology",
+      "chapter": "第10章 基因工程",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "以下哪些变化属于 PCR 循环中的分子事件？",
+      "isReferenceAnswer": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "引物与模板配对"
+        },
+        {
+          "key": "B",
+          "text": "新链从引物的 3′ 端延长"
+        },
+        {
+          "key": "C",
+          "text": "核糖体读取密码子"
+        },
+        {
+          "key": "D",
+          "text": "互补模板链分开"
+        }
+      ],
+      "answer": "ABD",
+      "explanation": "“引物与模板配对”正确，退火决定延伸起点。\n“新链从引物的 3′ 端延长”正确，聚合酶按模板添加核苷酸。\n“核糖体读取密码子”错误，这是翻译的环节。\n“互补模板链分开”正确，变性破坏链间相互作用。"
+    },
+    {
+      "id": "micro-final-multiple-015",
+      "subjectId": "microbiology",
+      "chapter": "第11章 生态",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "判断微生物修复效果时，哪些证据有助于区分污染物转化与简单转移？",
+      "isReferenceAnswer": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "比较处理前后毒性"
+        },
+        {
+          "key": "B",
+          "text": "比较原污染物及转化产物"
+        },
+        {
+          "key": "C",
+          "text": "考察吸附部分"
+        },
+        {
+          "key": "D",
+          "text": "只凭液体变清即可定论"
+        }
+      ],
+      "answer": "ABC",
+      "explanation": "“比较处理前后毒性”正确，评估产物造成的影响。\n“比较原污染物及转化产物”正确，有助于判断物质去向。\n“考察吸附部分”正确，排查从液体转移到固体的可能。\n“只凭液体变清即可定论”错误，澄清不能给出污染物身份。"
+    },
+    {
+      "id": "micro-final-multiple-016",
+      "subjectId": "microbiology",
+      "chapter": "第12章 分类鉴定",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "进行多相分类时，可以综合哪些类型的证据？",
+      "isReferenceAnswer": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "核酸序列"
+        },
+        {
+          "key": "B",
+          "text": "基因组整体相似度"
+        },
+        {
+          "key": "C",
+          "text": "形态和生理性状"
+        },
+        {
+          "key": "D",
+          "text": "细胞化学组分"
         }
       ],
       "answer": "ABCD",
-      "explanation": "",
-      "isReferenceAnswer": false
+      "explanation": "“核酸序列”正确，提供遗传与亲缘信息。\n“基因组整体相似度”正确，可补充单个标记的分辨率。\n“形态和生理性状”正确，反映表型。\n“细胞化学组分”正确，提供化学分类依据。"
     },
     {
-      "id": "micro-single-15",
+      "id": "micro-final-judge-001",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "single",
-      "typeLabel": "单选题",
-      "stem": "微生物的个体生长指菌体 的增大， 的增加。（）",
-      "options": [
-        {
-          "key": "A",
-          "text": "体积 质量"
-        },
-        {
-          "key": "B",
-          "text": "体积 密度"
-        },
-        {
-          "key": "C",
-          "text": "质量 密度"
-        },
-        {
-          "key": "D",
-          "text": "液泡 密度"
-        }
-      ],
-      "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-multiple-48",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "multiple",
-      "typeLabel": "多选题",
-      "stem": "下列属于影响微生物延滞期长短的因素有（）。",
-      "options": [
-        {
-          "key": "A",
-          "text": "菌龄"
-        },
-        {
-          "key": "B",
-          "text": "接种量"
-        },
-        {
-          "key": "C",
-          "text": "培养基成分"
-        },
-        {
-          "key": "D",
-          "text": "菌种"
-        }
-      ],
-      "answer": "ABCD",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-multiple-49",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "multiple",
-      "typeLabel": "多选题",
-      "stem": "下列属于影响微生物代时长短的因素有（）。",
-      "options": [
-        {
-          "key": "A",
-          "text": "菌种"
-        },
-        {
-          "key": "B",
-          "text": "营养成分"
-        },
-        {
-          "key": "C",
-          "text": "营养物浓度"
-        },
-        {
-          "key": "D",
-          "text": "培养温度"
-        }
-      ],
-      "answer": "ABCD",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-single-16",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "single",
-      "typeLabel": "单选题",
-      "stem": "细菌细胞膜是由球形蛋白与磷脂构成的流体镶嵌式，流动的脂类双分子层构成了膜的连续体，而（）像孤岛一样无规则地漂流在磷脂类的海洋当中。",
-      "options": [
-        {
-          "key": "A",
-          "text": "蛋白质"
-        },
-        {
-          "key": "B",
-          "text": "磷脂"
-        },
-        {
-          "key": "C",
-          "text": "糖脂"
-        },
-        {
-          "key": "D",
-          "text": "几丁质"
-        }
-      ],
-      "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-single-17",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "single",
-      "typeLabel": "单选题",
-      "stem": "酵母菌的主要无性繁殖方式是（）。",
-      "options": [
-        {
-          "key": "A",
-          "text": "裂殖"
-        },
-        {
-          "key": "B",
-          "text": "孢子繁殖"
-        },
-        {
-          "key": "C",
-          "text": "芽殖"
-        },
-        {
-          "key": "D",
-          "text": "有性繁殖"
-        }
-      ],
-      "answer": "C",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-judge-1",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
+      "chapter": "第1章 绪论",
       "type": "judge",
       "typeLabel": "判断题",
-      "stem": "微生物就具有一个体积小、比表面积大的系统，该特点是微生物五大共性的基础。",
+      "stem": "放线菌能形成分枝状菌丝，仍可属于原核生物。",
+      "isReferenceAnswer": false,
       "options": [
         {
           "key": "A",
@@ -1938,1066 +1659,16 @@
         }
       ],
       "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
+      "explanation": "形态与细胞组织层次要分开判断，放线菌属于细菌。"
     },
     {
-      "id": "micro-judge-2",
+      "id": "micro-final-judge-002",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
+      "chapter": "第1章 绪论",
       "type": "judge",
       "typeLabel": "判断题",
-      "stem": "细胞质是新陈代谢的主要场所，含有丰富的内含物。",
-      "options": [
-        {
-          "key": "A",
-          "text": "对（√）"
-        },
-        {
-          "key": "B",
-          "text": "错（×）"
-        }
-      ],
-      "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-judge-3",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "judge",
-      "typeLabel": "判断题",
-      "stem": "微生物的生长包括个体生长和群体生长。",
-      "options": [
-        {
-          "key": "A",
-          "text": "对（√）"
-        },
-        {
-          "key": "B",
-          "text": "错（×）"
-        }
-      ],
-      "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-judge-4",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "judge",
-      "typeLabel": "判断题",
-      "stem": "在正常生长条件下，不同种的细菌形态是相对固定的，但若培养时间、温度、pH、以及培养基的组成与浓度等环境条件发生改变时，也会引起相应的改变。",
-      "options": [
-        {
-          "key": "A",
-          "text": "对（√）"
-        },
-        {
-          "key": "B",
-          "text": "错（×）"
-        }
-      ],
-      "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-judge-5",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "judge",
-      "typeLabel": "判断题",
-      "stem": "细菌细胞膜是紧贴在细胞壁内侧的一层由磷脂和蛋白质组成的柔软、富有弹性的半透性薄膜。",
-      "options": [
-        {
-          "key": "A",
-          "text": "对（√）"
-        },
-        {
-          "key": "B",
-          "text": "错（×）"
-        }
-      ],
-      "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-judge-6",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "judge",
-      "typeLabel": "判断题",
-      "stem": "质粒是细菌染色体DNA外的遗传物质，由共价闭合环状双链DNA分子组成。",
-      "options": [
-        {
-          "key": "A",
-          "text": "对（√）"
-        },
-        {
-          "key": "B",
-          "text": "错（×）"
-        }
-      ],
-      "answer": "A",
-      "explanation": "考试常按经典定义判对；补充：大多数质粒为共价闭合环状双链 DNA（cccDNA），少数（如链霉菌等）为线状 DNA。",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-judge-7",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "judge",
-      "typeLabel": "判断题",
-      "stem": "细菌核糖体是分散在细胞质中的颗粒状结构，由核糖体核酸（占60%）和蛋白质（占40%）组成，是细胞合成蛋白质的机构。",
-      "options": [
-        {
-          "key": "A",
-          "text": "对（√）"
-        },
-        {
-          "key": "B",
-          "text": "错（×）"
-        }
-      ],
-      "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-judge-8",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "judge",
-      "typeLabel": "判断题",
-      "stem": "细菌菌落是在固体培养基上或培养基内，由单个细胞不断增殖形成的，肉眼可见的，有一定形态构造的，稠密的细胞群体。",
-      "options": [
-        {
-          "key": "A",
-          "text": "对（√）"
-        },
-        {
-          "key": "B",
-          "text": "错（×）"
-        }
-      ],
-      "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-judge-9",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "judge",
-      "typeLabel": "判断题",
-      "stem": "细菌菌落特征是湿润、较光滑、较透明、较粘稠、易挑取、质地均匀、菌落正反面颜色一致等。",
-      "options": [
-        {
-          "key": "A",
-          "text": "对（√）"
-        },
-        {
-          "key": "B",
-          "text": "错（×）"
-        }
-      ],
-      "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-judge-10",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "judge",
-      "typeLabel": "判断题",
-      "stem": "放线菌是一类呈菌丝状生长、介于细菌与丝状真菌之间而又接近于细菌、主要以孢子繁殖和陆生性强的一类G+多核单细胞的丝状原核生物。",
-      "options": [
-        {
-          "key": "A",
-          "text": "对（√）"
-        },
-        {
-          "key": "B",
-          "text": "错（×）"
-        }
-      ],
-      "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-judge-11",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "judge",
-      "typeLabel": "判断题",
-      "stem": "放线菌多数为腐生，少数为寄生，在固体培养基上呈放射状菌落，主要分布在碱性有机质丰富的土壤。",
-      "options": [
-        {
-          "key": "A",
-          "text": "对（√）"
-        },
-        {
-          "key": "B",
-          "text": "错（×）"
-        }
-      ],
-      "answer": "A",
-      "explanation": "考试常按教材简述判对；严格表述为放线菌偏好“中性或偏碱性（pH 7.5–8.0）”、有机质丰富的土壤。",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-judge-12",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "judge",
-      "typeLabel": "判断题",
-      "stem": "支原体是目前已知的一类能独立生活的最小型的原核微生物。",
-      "options": [
-        {
-          "key": "A",
-          "text": "对（√）"
-        },
-        {
-          "key": "B",
-          "text": "错（×）"
-        }
-      ],
-      "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-judge-13",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "judge",
-      "typeLabel": "判断题",
-      "stem": "支原体在固体培养基上形成中间厚且颜色深，边缘薄，透明而颜色浅“油煎蛋”状菌落。",
-      "options": [
-        {
-          "key": "A",
-          "text": "对（√）"
-        },
-        {
-          "key": "B",
-          "text": "错（×）"
-        }
-      ],
-      "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-judge-14",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "judge",
-      "typeLabel": "判断题",
-      "stem": "真核微生物是一大类细胞核具有核膜，能进行有丝分裂，细胞质内存在线粒体或同时存在叶绿体等多种细胞器的生物。",
-      "options": [
-        {
-          "key": "A",
-          "text": "对（√）"
-        },
-        {
-          "key": "B",
-          "text": "错（×）"
-        }
-      ],
-      "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-judge-15",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "judge",
-      "typeLabel": "判断题",
-      "stem": "酵母菌是单细胞微生物，一般呈圆形、卵圆形、柱形或柠檬形等。",
-      "options": [
-        {
-          "key": "A",
-          "text": "对（√）"
-        },
-        {
-          "key": "B",
-          "text": "错（×）"
-        }
-      ],
-      "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-judge-16",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "judge",
-      "typeLabel": "判断题",
-      "stem": "酵母菌的细胞壁具有“三明治”结构，外层为甘露聚糖，中层为蛋白质, 内层是葡聚糖。",
-      "options": [
-        {
-          "key": "A",
-          "text": "对（√）"
-        },
-        {
-          "key": "B",
-          "text": "错（×）"
-        }
-      ],
-      "answer": "A",
-      "explanation": "已将原卷漏字“甘露糖”规范为“甘露聚糖”（mannan）；酵母菌细胞壁经典“三明治”结构为外层甘露聚糖、中层蛋白质、内层葡聚糖。",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-judge-17",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "judge",
-      "typeLabel": "判断题",
-      "stem": "酵母菌具备完整的细胞核，有核膜、核仁（真核），一般幼时位于中央，成年后偏向一边。",
-      "options": [
-        {
-          "key": "A",
-          "text": "对（√）"
-        },
-        {
-          "key": "B",
-          "text": "错（×）"
-        }
-      ],
-      "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-judge-18",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "judge",
-      "typeLabel": "判断题",
-      "stem": "芽殖是酵母菌的最主要的繁殖方式。",
-      "options": [
-        {
-          "key": "A",
-          "text": "对（√）"
-        },
-        {
-          "key": "B",
-          "text": "错（×）"
-        }
-      ],
-      "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-judge-19",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "judge",
-      "typeLabel": "判断题",
-      "stem": "霉菌的菌落一般是菌落大、蔓延、质地疏松、外观干燥、绒毛状、棉絮状或毡状，菌落不易挑起，有或无颜色。",
-      "options": [
-        {
-          "key": "A",
-          "text": "对（√）"
-        },
-        {
-          "key": "B",
-          "text": "错（×）"
-        }
-      ],
-      "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-judge-20",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "judge",
-      "typeLabel": "判断题",
-      "stem": "蕈菌，又称伞菌，是指能形成大型肉质子实体或菌核的真菌。",
-      "options": [
-        {
-          "key": "A",
-          "text": "对（√）"
-        },
-        {
-          "key": "B",
-          "text": "错（×）"
-        }
-      ],
-      "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-judge-21",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "judge",
-      "typeLabel": "判断题",
-      "stem": "蕈菌的初生菌丝（单核菌丝）是由担孢子萌发形成的菌丝，其细胞内含有一个细胞核，在整个生活史中占据的时间短。",
-      "options": [
-        {
-          "key": "A",
-          "text": "对（√）"
-        },
-        {
-          "key": "B",
-          "text": "错（×）"
-        }
-      ],
-      "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-judge-22",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "judge",
-      "typeLabel": "判断题",
-      "stem": "蕈菌由性别不同的两初生菌丝只进行质配，不进行核配所形成的双核菌丝。次生菌丝占据生活史的大部分时期。",
-      "options": [
-        {
-          "key": "A",
-          "text": "对（√）"
-        },
-        {
-          "key": "B",
-          "text": "错（×）"
-        }
-      ],
-      "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-judge-23",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "judge",
-      "typeLabel": "判断题",
-      "stem": "在蕈菌的有性繁殖过程中，双核菌丝的顶端细胞发育成担子，在担子上形成的有性孢子称为担孢子。",
-      "options": [
-        {
-          "key": "A",
-          "text": "对（√）"
-        },
-        {
-          "key": "B",
-          "text": "错（×）"
-        }
-      ],
-      "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-judge-24",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "judge",
-      "typeLabel": "判断题",
-      "stem": "凡有细胞的生物生存之处，都有与其相对应的病毒存在。",
-      "options": [
-        {
-          "key": "A",
-          "text": "对（√）"
-        },
-        {
-          "key": "B",
-          "text": "错（×）"
-        }
-      ],
-      "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-judge-25",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "judge",
-      "typeLabel": "判断题",
-      "stem": "在某些感染病毒的宿主细胞内，出现光学显微镜可见的大小、形态和数量不等的小体，称为包涵体。",
-      "options": [
-        {
-          "key": "A",
-          "text": "对（√）"
-        },
-        {
-          "key": "B",
-          "text": "错（×）"
-        }
-      ],
-      "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-judge-26",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "judge",
-      "typeLabel": "判断题",
-      "stem": "将少量烈性噬菌体与大量宿主细胞的混合液与培养基充分混匀，经培养，在平板表面布满宿主细胞的菌苔上出现用肉眼可见的透亮的小圆斑，称为噬菌斑。",
-      "options": [
-        {
-          "key": "A",
-          "text": "对（√）"
-        },
-        {
-          "key": "B",
-          "text": "错（×）"
-        }
-      ],
-      "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-judge-27",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "judge",
-      "typeLabel": "判断题",
-      "stem": "植物病毒大多是单链RNA病毒，形态包括两种：螺旋对称体、二十面体。",
-      "options": [
-        {
-          "key": "A",
-          "text": "对（√）"
-        },
-        {
-          "key": "B",
-          "text": "错（×）"
-        }
-      ],
-      "answer": "A",
-      "explanation": "考试常判对；补充：植物病毒大多数为单链 RNA 病毒，形态以螺旋对称和二十面体为主，但也有少数为双链 RNA 或 DNA 病毒（如花椰菜花叶病毒）。",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-judge-28",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "judge",
-      "typeLabel": "判断题",
-      "stem": "细菌性病毒又称噬菌体，种类多，发现早，分布广，专一性较强，一般一种噬菌体只能侵染一种或一株细菌。",
-      "options": [
-        {
-          "key": "A",
-          "text": "对（√）"
-        },
-        {
-          "key": "B",
-          "text": "错（×）"
-        }
-      ],
-      "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-judge-29",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "judge",
-      "typeLabel": "判断题",
-      "stem": "大多病毒对热不稳定，55~60摄氏度时，几或十几分钟可灭活，但对低温，病毒保持感染性。",
-      "options": [
-        {
-          "key": "A",
-          "text": "对（√）"
-        },
-        {
-          "key": "B",
-          "text": "错（×）"
-        }
-      ],
-      "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-judge-30",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "judge",
-      "typeLabel": "判断题",
-      "stem": "凡吸附并侵入宿主细胞后，噬菌体的DNA只整合在宿主的染色体组上，并随宿主DNA的复制而进行同步复制，在一般情况下不引起宿主细胞裂解的噬菌体。此现象称溶源性或溶源现象，其宿主称溶源菌。",
-      "options": [
-        {
-          "key": "A",
-          "text": "对（√）"
-        },
-        {
-          "key": "B",
-          "text": "错（×）"
-        }
-      ],
-      "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-judge-31",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "judge",
-      "typeLabel": "判断题",
-      "stem": "朊病毒又称为蛋白质侵染因子，是一类能侵染动物神经系统并在宿主细胞内自主复制的无免疫性小分子蛋白质，常引起疯牛病、羊瘙痒病、早老性痴呆。",
-      "options": [
-        {
-          "key": "A",
-          "text": "对（√）"
-        },
-        {
-          "key": "B",
-          "text": "错（×）"
-        }
-      ],
-      "answer": "A",
-      "explanation": "考试常按早期教材表述判对；严格而言，朊病毒不含核酸，并非真正意义上的“自主复制”，而是诱导宿主正常 PrPᶜ 蛋白发生构象转变为致病型 PrPˢᶜ。",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-judge-32",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "judge",
-      "typeLabel": "判断题",
-      "stem": "化学治疗剂是一类能选择性抑制或杀死人畜或家禽内的病原微生物，并可用于临床治疗的特殊化学药剂，按其作用与性质可分为：抗代谢药物和抗生素。",
-      "options": [
-        {
-          "key": "A",
-          "text": "对（√）"
-        },
-        {
-          "key": "B",
-          "text": "错（×）"
-        }
-      ],
-      "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-judge-33",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "judge",
-      "typeLabel": "判断题",
-      "stem": "抗生素是微生物或其他生物产生的一类次级代谢产物或其人工衍生物，在低浓度下能抑制或影响其他生物的生命活动。",
-      "options": [
-        {
-          "key": "A",
-          "text": "对（√）"
-        },
-        {
-          "key": "B",
-          "text": "错（×）"
-        }
-      ],
-      "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-judge-34",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "judge",
-      "typeLabel": "判断题",
-      "stem": "微生物的抗药性主要通过遗传途径产生，如基因突变、遗传重组或质粒转移等。",
-      "options": [
-        {
-          "key": "A",
-          "text": "对（√）"
-        },
-        {
-          "key": "B",
-          "text": "错（×）"
-        }
-      ],
-      "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-judge-35",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "judge",
-      "typeLabel": "判断题",
-      "stem": "紫外线对细菌杀菌效果好，而对真菌的杀菌作用弱，并且紫外线对物体的穿透力弱，只能作用接种室、培养室等空间和桌面的杀菌处理。",
-      "options": [
-        {
-          "key": "A",
-          "text": "对（√）"
-        },
-        {
-          "key": "B",
-          "text": "错（×）"
-        }
-      ],
-      "answer": "A",
-      "explanation": "考试常按教材简述判对；补充：“只能”属简化表述，紫外线也可用于透明液体或水体薄层的消毒，但因穿透力弱不适用于不透明固体内部。",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-judge-36",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "judge",
-      "typeLabel": "判断题",
-      "stem": "有培养基的器皿，应先刮去培养基再洗涤。但带菌的器皿应先用2%来苏儿或0.25%新洁尔灭消毒液浸泡24小时，或用沸水煮沸0.5小时后，再用上述方法洗涤。若含有致病菌时，应先高压蒸汽灭菌，然后趁热将培养物倒掉，再洗涤。",
-      "options": [
-        {
-          "key": "A",
-          "text": "对（√）"
-        },
-        {
-          "key": "B",
-          "text": "错（×）"
-        }
-      ],
-      "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-judge-37",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "judge",
-      "typeLabel": "判断题",
-      "stem": "洗净的培养皿烘干后每6-10套（根据需要而定）按相同顺序叠在一起，用牢固的牛皮纸或报纸卷成一筒，或装入特制的铁筒中，然后进行干热或湿热灭菌。",
-      "options": [
-        {
-          "key": "A",
-          "text": "对（√）"
-        },
-        {
-          "key": "B",
-          "text": "错（×）"
-        }
-      ],
-      "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-judge-38",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "judge",
-      "typeLabel": "判断题",
-      "stem": "吸管（移液管）一般洗净烘干后，在吸口处塞入少许棉花，然后用报纸条从尖端处开始卷好，并打好结以免散开，标上容量后若干支包扎成一束进行干热或湿热灭菌，使用时从管中间拧断纸条，从口部抽出移液管。",
-      "options": [
-        {
-          "key": "A",
-          "text": "对（√）"
-        },
-        {
-          "key": "B",
-          "text": "错（×）"
-        }
-      ],
-      "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-judge-39",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "judge",
-      "typeLabel": "判断题",
-      "stem": "玻璃器皿的灭菌可用干热法（烘箱法），也可选用湿热法（高压蒸汽法）。",
-      "options": [
-        {
-          "key": "A",
-          "text": "对（√）"
-        },
-        {
-          "key": "B",
-          "text": "错（×）"
-        }
-      ],
-      "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-judge-40",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "judge",
-      "typeLabel": "判断题",
-      "stem": "因热而改变性质的溶液的灭菌，如含酶或维生素的溶液、血清以及啤酒等，可采用微孔膜过滤器除菌法。",
-      "options": [
-        {
-          "key": "A",
-          "text": "对（√）"
-        },
-        {
-          "key": "B",
-          "text": "错（×）"
-        }
-      ],
-      "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-judge-41",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "judge",
-      "typeLabel": "判断题",
-      "stem": "烘箱内热空气灭菌法一般采用150~170℃, 1~2h的彻底杀灭细菌, 适用于金属和玻璃器皿的灭菌。",
-      "options": [
-        {
-          "key": "A",
-          "text": "对（√）"
-        },
-        {
-          "key": "B",
-          "text": "错（×）"
-        }
-      ],
-      "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-judge-42",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "judge",
-      "typeLabel": "判断题",
-      "stem": "火焰灼烧法仅适用于接种环、接种针的灭菌或带病原菌的材料、动物尸体的烧毁等。",
-      "options": [
-        {
-          "key": "A",
-          "text": "对（√）"
-        },
-        {
-          "key": "B",
-          "text": "错（×）"
-        }
-      ],
-      "answer": "A",
-      "explanation": "考试常按教材简述判对；补充：“仅适用于”偏绝对，实验中火焰灼烧也常用于试管口、三角瓶口及涂布棒等的表面灭菌。",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-judge-43",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "judge",
-      "typeLabel": "判断题",
-      "stem": "间歇灭菌法可以实现在较低的灭菌温度下彻底灭菌。",
-      "options": [
-        {
-          "key": "A",
-          "text": "对（√）"
-        },
-        {
-          "key": "B",
-          "text": "错（×）"
-        }
-      ],
-      "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-judge-44",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "judge",
-      "typeLabel": "判断题",
-      "stem": "每种微生物都需在适宜的水分活度和渗透压下，才能正常生长繁殖, 低渗条件下易细胞破裂；高渗条件下易产生质壁分离现象。",
-      "options": [
-        {
-          "key": "A",
-          "text": "对（√）"
-        },
-        {
-          "key": "B",
-          "text": "错（×）"
-        }
-      ],
-      "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-judge-45",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "judge",
-      "typeLabel": "判断题",
-      "stem": "同一微生物的不同生长阶段对pH要求也不一样，如丙酮丁醇梭菌在5.5-7.0时以菌体生长为主，在4.3-5.3时以发酵产生丙酮和丁醇为主。",
-      "options": [
-        {
-          "key": "A",
-          "text": "对（√）"
-        },
-        {
-          "key": "B",
-          "text": "错（×）"
-        }
-      ],
-      "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-judge-46",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "judge",
-      "typeLabel": "判断题",
-      "stem": "同一种微生物在不同pH范围，会积累不同代谢产物，如黑曲霉在2-3时产柠檬酸为主，改变pH时则以产草酸为主。",
-      "options": [
-        {
-          "key": "A",
-          "text": "对（√）"
-        },
-        {
-          "key": "B",
-          "text": "错（×）"
-        }
-      ],
-      "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-judge-47",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "judge",
-      "typeLabel": "判断题",
-      "stem": "一切能满足微生物生长繁殖所需碳元素的营养物称为碳源，是微生物需求量最大营养物。",
-      "options": [
-        {
-          "key": "A",
-          "text": "对（√）"
-        },
-        {
-          "key": "B",
-          "text": "错（×）"
-        }
-      ],
-      "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-judge-48",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "judge",
-      "typeLabel": "判断题",
-      "stem": "生长因子是微生物生长所必需、需要量很小、一般不能用简单的碳、氮源自行合成、需要从外界吸收的有机物。",
-      "options": [
-        {
-          "key": "A",
-          "text": "对（√）"
-        },
-        {
-          "key": "B",
-          "text": "错（×）"
-        }
-      ],
-      "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-judge-49",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "judge",
-      "typeLabel": "判断题",
-      "stem": "不同的微生物，它们生长所需要的生长因子各不相同。",
-      "options": [
-        {
-          "key": "A",
-          "text": "对（√）"
-        },
-        {
-          "key": "B",
-          "text": "错（×）"
-        }
-      ],
-      "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-judge-50",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "judge",
-      "typeLabel": "判断题",
-      "stem": "培养基的作用是为微生物提供理想的人工培养环境，以进行微生物生命活动规律的研究和微生物生物制品的生产。",
-      "options": [
-        {
-          "key": "A",
-          "text": "对（√）"
-        },
-        {
-          "key": "B",
-          "text": "错（×）"
-        }
-      ],
-      "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-judge-51",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "judge",
-      "typeLabel": "判断题",
-      "stem": "同一种微生物在不同C/N培养基培养时，表现不同。",
-      "options": [
-        {
-          "key": "A",
-          "text": "对（√）"
-        },
-        {
-          "key": "B",
-          "text": "错（×）"
-        }
-      ],
-      "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-judge-52",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "judge",
-      "typeLabel": "判断题",
-      "stem": "专性好氧性微生物可通过薄层培养、振荡培养等供氧，工业上常采用通入高压纯氧并搅拌进行供氧。",
+      "stem": "曲颈瓶中液体保持澄清，说明只要有空气便会阻止微生物繁殖。",
+      "isReferenceAnswer": false,
       "options": [
         {
           "key": "A",
@@ -3009,16 +1680,37 @@
         }
       ],
       "answer": "B",
-      "explanation": "原卷标注为 √，但工业好氧发酵中通常通入的是“无菌压缩空气”而非“高压纯氧”。高压纯氧成本高昂，且易对微生物产生氧毒性并存在安全隐患。",
-      "isReferenceAnswer": false
+      "explanation": "空气可进入，尘埃被阻挡才是关键，不能把空气当作抑制因素。"
     },
     {
-      "id": "micro-judge-53",
+      "id": "micro-final-judge-003",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
+      "chapter": "第2章 纯培养和显微技术",
       "type": "judge",
       "typeLabel": "判断题",
-      "stem": "选择性培养基是根据某种微生物的特殊营养要求或其对某理化因素的敏感性而设计的培养基，其功能是使混合菌样中的劣势菌变成优势菌，从而提高该菌的筛选效率。",
+      "stem": "两种外形相同的细菌共同存在于一份培养物中，仍可按一种外形认定为纯培养。",
+      "isReferenceAnswer": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "B",
+      "explanation": "纯度取决于种类组成，形态相同不能消除两种细菌共存的事实。"
+    },
+    {
+      "id": "micro-final-judge-004",
+      "subjectId": "microbiology",
+      "chapter": "第2章 纯培养和显微技术",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "防止目标微生物污染周围环境也属于无菌操作需要考虑的内容。",
+      "isReferenceAnswer": false,
       "options": [
         {
           "key": "A",
@@ -3030,16 +1722,16 @@
         }
       ],
       "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
+      "explanation": "防污染既涉及外来微生物进入，也涉及操作对象向外扩散。"
     },
     {
-      "id": "micro-judge-54",
+      "id": "micro-final-judge-005",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
+      "chapter": "第2章 纯培养和显微技术",
       "type": "judge",
       "typeLabel": "判断题",
-      "stem": "鉴别性培养基是在培养基中加有能与某一菌的无色代谢产物发生显色反应的指示剂，从而用肉眼就能使该菌菌落与外形相似的其它菌落相区别的培养基。",
+      "stem": "即使各成员都能单独生长，纯培养结果也未必能完全解释混合群体的行为。",
+      "isReferenceAnswer": false,
       "options": [
         {
           "key": "A",
@@ -3051,16 +1743,100 @@
         }
       ],
       "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
+      "explanation": "分开后可能失去营养互补或代谢产物交叉利用等作用。"
     },
     {
-      "id": "micro-judge-55",
+      "id": "micro-final-judge-006",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
+      "chapter": "第2章 纯培养和显微技术",
       "type": "judge",
       "typeLabel": "判断题",
-      "stem": "培养基的分装量不得超过容器装盛量的2/3。 做琼脂斜面时以1/3试管量为恰当。",
+      "stem": "液体出现浑浊，可以据此断定其中只含一种微生物。",
+      "isReferenceAnswer": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "B",
+      "explanation": "浑浊主要反映颗粒散射，既不能确定种类，也不能直接证明纯度。"
+    },
+    {
+      "id": "micro-final-judge-007",
+      "subjectId": "microbiology",
+      "chapter": "第3章 细胞结构与功能",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "一种细菌没有典型细胞壁，就一定没有细胞质膜。",
+      "isReferenceAnswer": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "B",
+      "explanation": "细胞壁和细胞质膜是不同结构，支原体无细胞壁但有膜。"
+    },
+    {
+      "id": "micro-final-judge-008",
+      "subjectId": "microbiology",
+      "chapter": "第3章 细胞结构与功能",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "细菌核糖体的两个亚基分别为 50S 和 30S，因此完整核糖体是 80S。",
+      "isReferenceAnswer": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "B",
+      "explanation": "沉降系数不能直接相加，细菌胞质核糖体通常为 70S。"
+    },
+    {
+      "id": "micro-final-judge-009",
+      "subjectId": "microbiology",
+      "chapter": "第3章 细胞结构与功能",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "荚膜与细胞壁都位于细胞质膜外，因此二者可视为同一结构。",
+      "isReferenceAnswer": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "B",
+      "explanation": "荚膜是外层糖被，典型细菌细胞壁以肽聚糖为支撑骨架。"
+    },
+    {
+      "id": "micro-final-judge-010",
+      "subjectId": "microbiology",
+      "chapter": "第3章 细胞结构与功能",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "阴性菌脱色后接近无色，并不表示它从未结合过初染剂。",
+      "isReferenceAnswer": false,
       "options": [
         {
           "key": "A",
@@ -3072,16 +1848,16 @@
         }
       ],
       "answer": "A",
-      "explanation": "常见实验讲义按此判对；补充：液体培养基分装量一般不超过容器容积的 1/2–2/3，琼脂斜面多为试管长度的 1/5–1/4（部分教材也写不超过 1/3）。",
-      "isReferenceAnswer": false
+      "explanation": "初染后两类细胞均可呈紫色，颜色差异来自复合物的保留程度。"
     },
     {
-      "id": "micro-judge-56",
+      "id": "micro-final-judge-011",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
+      "chapter": "第4章 营养",
       "type": "judge",
       "typeLabel": "判断题",
-      "stem": "培养基的灭菌既要达到完全灭菌目的，又要注意不因加热而降低其营养价值，一般121℃15min即可。",
+      "stem": "水分总量相同的两份材料，其水活度可能不同。",
+      "isReferenceAnswer": false,
       "options": [
         {
           "key": "A",
@@ -3093,16 +1869,58 @@
         }
       ],
       "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
+      "explanation": "水活度反映水的可利用程度，溶质和结合状态会影响它。"
     },
     {
-      "id": "micro-judge-57",
+      "id": "micro-final-judge-012",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
+      "chapter": "第4章 营养",
       "type": "judge",
       "typeLabel": "判断题",
-      "stem": "血液、体液和抗生素等则应以无菌操作技术抽取和加入已经冷却至约50℃左右的培养基中。一些不能加热的试剂如亚碲酸钾、卵黄、TTC、抗菌素等，待基础琼脂高压灭菌后凉至50℃左右再加入。",
+      "stem": "能够利用铵盐合成氨基酸，就足以证明该微生物能固定分子氮。",
+      "isReferenceAnswer": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "B",
+      "explanation": "利用铵是氮同化的一种途径，固氮要求将分子氮转成氨。"
+    },
+    {
+      "id": "micro-final-judge-013",
+      "subjectId": "microbiology",
+      "chapter": "第5章 代谢",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "细胞进行合成代谢时，有 ATP 就可以省去碳骨架和还原力。",
+      "isReferenceAnswer": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "B",
+      "explanation": "能量不能代替构成产物的原料，许多合成反应还需要还原力。"
+    },
+    {
+      "id": "micro-final-judge-014",
+      "subjectId": "microbiology",
+      "chapter": "第5章 代谢",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "发酵过程中即使没有分子氧参与，也可以发生氧化还原反应。",
+      "isReferenceAnswer": false,
       "options": [
         {
           "key": "A",
@@ -3114,16 +1932,16 @@
         }
       ],
       "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
+      "explanation": "电子可从一种有机中间物转移给另一种受体，氧化的本质是失去电子。"
     },
     {
-      "id": "micro-judge-58",
+      "id": "micro-final-judge-015",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
+      "chapter": "第6章 生长繁殖及其控制",
       "type": "judge",
       "typeLabel": "判断题",
-      "stem": "配制好的培养基应存放于冷暗处，最好能放于普通冰箱内。放置时间不宜超过一周，倾注的平板培养基不宜超过3天。",
+      "stem": "在相同条件下，一团相连的活细胞可能只贡献一个 CFU。",
+      "isReferenceAnswer": false,
       "options": [
         {
           "key": "A",
@@ -3135,16 +1953,37 @@
         }
       ],
       "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
+      "explanation": "菌落形成单位与单个细胞不一定一一对应。"
     },
     {
-      "id": "micro-judge-59",
+      "id": "micro-final-judge-016",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
+      "chapter": "第6章 生长繁殖及其控制",
       "type": "judge",
       "typeLabel": "判断题",
-      "stem": "微生物的接种操作一般要求在无菌环境条件下进行，通常是在无菌室的超净工作台上完成，条件不足时也要在酒精灯火焰的无菌区（火焰周围1-2厘米，火焰前端3-5厘米）完成操作。",
+      "stem": "微生物生长曲线纵轴取活菌数的对数时，上升直线段意味着每小时增加相同数量的细胞。",
+      "isReferenceAnswer": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "B",
+      "explanation": "直线表示相等时间内对数增量相等，原数量按固定倍数变化。"
+    },
+    {
+      "id": "micro-final-judge-017",
+      "subjectId": "microbiology",
+      "chapter": "第6章 生长繁殖及其控制",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "延滞期群体数量变化不大，细胞内仍可能大量合成适应新环境所需的酶。",
+      "isReferenceAnswer": false,
       "options": [
         {
           "key": "A",
@@ -3156,16 +1995,58 @@
         }
       ],
       "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
+      "explanation": "个体的物质积累和群体数量增加不必同步发生。"
     },
     {
-      "id": "micro-judge-60",
+      "id": "micro-final-judge-018",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
+      "chapter": "第6章 生长繁殖及其控制",
       "type": "judge",
       "typeLabel": "判断题",
-      "stem": "微生物实验中用到的器具都要进行先灭菌后使用，如：培养皿、试管、移液管、三角瓶、接种针、涂布棒等。",
+      "stem": "微需氧菌能适应较低氧水平，因此也能在完全无氧时正常生长。",
+      "isReferenceAnswer": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "B",
+      "explanation": "微需氧仍然需要氧，低氧与完全无氧不同。"
+    },
+    {
+      "id": "micro-final-judge-019",
+      "subjectId": "microbiology",
+      "chapter": "第6章 生长繁殖及其控制",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "一种处理只把微生物从对象中移除而没有杀死它们，就绝不可能达到灭菌目的。",
+      "isReferenceAnswer": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "B",
+      "explanation": "物理过滤可通过阻留去除微生物。若全部去除，也可达到无菌状态。热和化学物质则可通过使蛋白质失活等方式发挥作用。"
+    },
+    {
+      "id": "micro-final-judge-020",
+      "subjectId": "microbiology",
+      "chapter": "第7章 病毒",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "能携带某种聚合酶的病毒仍需利用宿主的翻译系统。",
+      "isReferenceAnswer": false,
       "options": [
         {
           "key": "A",
@@ -3177,16 +2058,16 @@
         }
       ],
       "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
+      "explanation": "聚合酶参与核酸合成，不能代替核糖体进行翻译。"
     },
     {
-      "id": "micro-judge-61",
+      "id": "micro-final-judge-021",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
+      "chapter": "第7章 病毒",
       "type": "judge",
       "typeLabel": "判断题",
-      "stem": "涂布棒一般先在75%酒精中浸泡后再在酒精灯火焰上灼烧灭菌，也可用湿热和干热法灭菌。",
+      "stem": "判断病毒属于 DNA 病毒还是 RNA 病毒，应以其基因组的核酸类型为依据。",
+      "isReferenceAnswer": false,
       "options": [
         {
           "key": "A",
@@ -3198,16 +2079,37 @@
         }
       ],
       "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
+      "explanation": "复制过程中出现另一种核酸形式，不改变基因组的类别。"
     },
     {
-      "id": "micro-judge-62",
+      "id": "micro-final-judge-022",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
+      "chapter": "第7章 病毒",
       "type": "judge",
       "typeLabel": "判断题",
-      "stem": "将微生物接到适于它生长繁殖的人工培养基上或活的生物体内的过程叫做接种。",
+      "stem": "无包膜病毒缺少包膜，因此也必然缺少蛋白质衣壳。",
+      "isReferenceAnswer": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "B",
+      "explanation": "衣壳包围核酸，包膜只是部分病毒在其外另有的膜层。"
+    },
+    {
+      "id": "micro-final-judge-023",
+      "subjectId": "microbiology",
+      "chapter": "第8章 遗传",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "细菌质粒通常为环状双链 DNA，也有线性形式。",
+      "isReferenceAnswer": false,
       "options": [
         {
           "key": "A",
@@ -3219,16 +2121,37 @@
         }
       ],
       "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
+      "explanation": "环状是常见形态，自主复制能力才是重要的概念特征。"
     },
     {
-      "id": "micro-judge-63",
+      "id": "micro-final-judge-024",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
+      "chapter": "第8章 遗传",
       "type": "judge",
       "typeLabel": "判断题",
-      "stem": "做穿刺接种时，用的接种工具是接种针，用的培养基一般是半固体培养基。",
+      "stem": "转座因子能改变位置，就必然能在细胞中作为独立复制单位稳定存在。",
+      "isReferenceAnswer": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "B",
+      "explanation": "位置移动与自主复制不同，转座因子可依附于染色体或质粒。"
+    },
+    {
+      "id": "micro-final-judge-025",
+      "subjectId": "microbiology",
+      "chapter": "第10章 基因工程",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "已经确认目的 DNA 片段存在，仍可能检测不到有功能的相应蛋白质。",
+      "isReferenceAnswer": false,
       "options": [
         {
           "key": "A",
@@ -3240,16 +2163,37 @@
         }
       ],
       "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
+      "explanation": "遗传信息存在、表达及产物功能需要不同层次的证据。"
     },
     {
-      "id": "micro-judge-64",
+      "id": "micro-final-judge-026",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
+      "chapter": "第10章 基因工程",
       "type": "judge",
       "typeLabel": "判断题",
-      "stem": "一个菌落中所有细胞均来自于一个亲代细胞，那么这个菌落称为纯培养。在进行菌种鉴定时，所用的微生物一般均要求为纯培养物。",
+      "stem": "PCR 的变性阶段通常需要把每条 DNA 链的磷酸二酯骨架切断。",
+      "isReferenceAnswer": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "对（√）"
+        },
+        {
+          "key": "B",
+          "text": "错（×）"
+        }
+      ],
+      "answer": "B",
+      "explanation": "变性主要使互补链分开，单链共价骨架通常保持完整。"
+    },
+    {
+      "id": "micro-final-judge-027",
+      "subjectId": "microbiology",
+      "chapter": "第11章 生态",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "stem": "微生物可以使某些重金属离子的存在形态发生改变，但不能把金属元素降解消失。",
+      "isReferenceAnswer": false,
       "options": [
         {
           "key": "A",
@@ -3261,16 +2205,16 @@
         }
       ],
       "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
+      "explanation": "价态和溶解性可以改变，元素本身仍在体系中或转移至别处。"
     },
     {
-      "id": "micro-judge-65",
+      "id": "micro-final-judge-028",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
+      "chapter": "第12章 分类鉴定",
       "type": "judge",
       "typeLabel": "判断题",
-      "stem": "菌种分离时，划线的目的是当接种环在培养基表面上往后移动时，接种环上的菌液逐渐稀释，最后在所划的线上分散着单个细胞，经培养，每一个细胞长成一个菌落。",
+      "stem": "在未知样品的谱图比对中，数据库缺少相应类群会限制鉴定结果的可靠性。",
+      "isReferenceAnswer": false,
       "options": [
         {
           "key": "A",
@@ -3282,431 +2226,403 @@
         }
       ],
       "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
+      "explanation": "匹配只在已有参照范围内进行，最接近的条目未必就是目标类群。"
     },
     {
-      "id": "micro-judge-66",
+      "id": "micro-final-term-001",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "judge",
-      "typeLabel": "判断题",
-      "stem": "恒浊培养是一种根据培养器内微生物的生长密度，并借光电控制系统来控制培养液流速，使细菌培养液保持恒定的连续培养方法；主要用于获得大量菌体或与菌体相平行的代谢产物。",
-      "options": [
-        {
-          "key": "A",
-          "text": "对（√）"
-        },
-        {
-          "key": "B",
-          "text": "错（×）"
-        }
-      ],
-      "answer": "A",
-      "explanation": "考试常判对；严格表述为借光电控制系统调节流速，使培养液中的“菌体浓度（浊度）”保持恒定。",
-      "isReferenceAnswer": false
+      "chapter": "第1章 绪论",
+      "type": "term",
+      "typeLabel": "名词解释",
+      "stem": "微生物",
+      "isReferenceAnswer": true,
+      "answer": "微生物是个体通常微小、结构相对简单，常需借助显微镜观察形态的一类生物及非细胞型生物因子的统称。",
+      "explanation": "自评要点（3 分）　微小及观察特点、结构相对简单、包含非细胞型因子，每项 1 分。\n解析　该名称概括共同特征，不代表独立分类阶元。"
     },
     {
-      "id": "micro-judge-67",
+      "id": "micro-final-term-002",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "judge",
-      "typeLabel": "判断题",
-      "stem": "恒化培养是一种设法使培养液的流速保持不变，并使微生物始终在低于其最高生长速率的条件下进行繁殖的连续培养装置，主要获得不同生长速率的菌体。",
-      "options": [
-        {
-          "key": "A",
-          "text": "对（√）"
-        },
-        {
-          "key": "B",
-          "text": "错（×）"
-        }
-      ],
-      "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
+      "chapter": "第2章 纯培养和显微技术",
+      "type": "term",
+      "typeLabel": "名词解释",
+      "stem": "无菌技术",
+      "isReferenceAnswer": true,
+      "answer": "无菌技术是在微生物学操作中防止外来微生物混入操作对象，并防止所处理微生物污染周围环境的一系列措施。",
+      "explanation": "自评要点（3 分）　操作中的技术措施、防止外来污染、防止向外污染，每项 1 分。\n解析　定义落在污染控制，不能写成杀灭培养物中的全部细胞。"
     },
     {
-      "id": "micro-judge-68",
+      "id": "micro-final-term-003",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "judge",
-      "typeLabel": "判断题",
-      "stem": "微生物群体生长是指个体的生长和菌体数量的增加，即个体生长+个体繁殖。",
-      "options": [
-        {
-          "key": "A",
-          "text": "对（√）"
-        },
-        {
-          "key": "B",
-          "text": "错（×）"
-        }
-      ],
-      "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
+      "chapter": "第2章 纯培养和显微技术",
+      "type": "term",
+      "typeLabel": "名词解释",
+      "stem": "纯培养",
+      "isReferenceAnswer": true,
+      "answer": "纯培养是仅由同一种微生物构成、不混有其他种类微生物的培养物。",
+      "explanation": "自评要点（3 分）　培养物、同一种微生物、不混有其他种类，每项 1 分。\n解析　纯培养强调组成，克隆强调共同祖先。"
     },
     {
-      "id": "micro-judge-69",
+      "id": "micro-final-term-004",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "judge",
-      "typeLabel": "判断题",
-      "stem": "对以生产菌体或与菌体生长相平行的代谢产物(SCP、乳酸)等为目的的一些发酵生产来说，稳定期是产物的最佳收获期。",
-      "options": [
-        {
-          "key": "A",
-          "text": "对（√）"
-        },
-        {
-          "key": "B",
-          "text": "错（×）"
-        }
-      ],
-      "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
+      "chapter": "第2章 纯培养和显微技术",
+      "type": "term",
+      "typeLabel": "名词解释",
+      "stem": "菌落",
+      "isReferenceAnswer": true,
+      "answer": "菌落是一个繁殖单位在固体培养基上生长繁殖后形成的肉眼可见的局部微生物群体。",
+      "explanation": "自评要点（3 分）　固体培养基、繁殖单位生长形成、可见的局部群体，每项 1 分。\n解析　繁殖单位可能是一个细胞或细胞团。"
     },
     {
-      "id": "micro-judge-70",
+      "id": "micro-final-term-005",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "judge",
-      "typeLabel": "判断题",
-      "stem": "稳定期是对维生素、碱基和氨基酸等生长因子进行生物测定的最佳测定时期。",
-      "options": [
-        {
-          "key": "A",
-          "text": "对（√）"
-        },
-        {
-          "key": "B",
-          "text": "错（×）"
-        }
-      ],
-      "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
+      "chapter": "第3章 细胞结构与功能",
+      "type": "term",
+      "typeLabel": "名词解释",
+      "stem": "拟核",
+      "isReferenceAnswer": true,
+      "answer": "拟核是原核细胞内染色体 DNA 相对集中、没有核膜包围的区域，承载主要遗传信息。",
+      "explanation": "自评要点（3 分）　原核细胞内、染色体集中区域、无核膜，每项 1 分。\n解析　它有遗传功能，但不具备真核细胞核的膜性边界。"
     },
     {
-      "id": "micro-judge-71",
+      "id": "micro-final-term-006",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "judge",
-      "typeLabel": "判断题",
-      "stem": "通过对稳定期到来原因的研究，促进了连续培养原理的提出和工艺、技术的创建。",
-      "options": [
-        {
-          "key": "A",
-          "text": "对（√）"
-        },
-        {
-          "key": "B",
-          "text": "错（×）"
-        }
-      ],
-      "answer": "A",
-      "explanation": "",
-      "isReferenceAnswer": false
+      "chapter": "第3章 细胞结构与功能",
+      "type": "term",
+      "typeLabel": "名词解释",
+      "stem": "细菌芽孢",
+      "isReferenceAnswer": true,
+      "answer": "芽孢是部分细菌在细胞内形成的、具有较强抗逆性和低代谢水平的休眠结构，条件适宜时可恢复为营养细胞。",
+      "explanation": "自评要点（3 分）　部分细菌细胞内形成、耐受性强的休眠结构、可恢复营养状态，每项 1 分。\n解析　形成芽孢通常不增加个体数量。"
     },
     {
-      "id": "micro-short-1",
+      "id": "micro-final-term-007",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
+      "chapter": "第4章 营养",
+      "type": "term",
+      "typeLabel": "名词解释",
+      "stem": "生长因子",
+      "isReferenceAnswer": true,
+      "answer": "生长因子是微生物生长所必需、自身不能合成或合成不足、须从外界获取的少量有机物。",
+      "explanation": "自评要点（3 分）　生长必需、自身合成不足而需外源供给、少量有机物，每项 1 分。\n解析　是否属于生长因子取决于研究对象的合成能力。"
+    },
+    {
+      "id": "micro-final-term-008",
+      "subjectId": "microbiology",
+      "chapter": "第4章 营养",
+      "type": "term",
+      "typeLabel": "名词解释",
+      "stem": "培养基",
+      "isReferenceAnswer": true,
+      "answer": "培养基是为满足微生物生长繁殖或维持特定生理活动而人工配制、提供营养和适宜理化条件的基质。",
+      "explanation": "自评要点（3 分）　人工配制、提供营养和理化条件、生长繁殖或生理活动，每项 1 分。\n解析　不应把培养基限定为固体。"
+    },
+    {
+      "id": "micro-final-term-009",
+      "subjectId": "microbiology",
+      "chapter": "第5章 代谢",
+      "type": "term",
+      "typeLabel": "名词解释",
+      "stem": "生物氧化",
+      "isReferenceAnswer": true,
+      "answer": "生物氧化是细胞内物质在酶催化下失去电子，经电子转移逐步释放能量的过程。",
+      "explanation": "自评要点（3 分）　细胞内酶催化、电子转移、释放能量，每项 1 分。\n解析　不宜把参与反应的受体一律写成分子氧。"
+    },
+    {
+      "id": "micro-final-term-010",
+      "subjectId": "microbiology",
+      "chapter": "第6章 生长繁殖及其控制",
+      "type": "term",
+      "typeLabel": "名词解释",
+      "stem": "世代时间",
+      "isReferenceAnswer": true,
+      "answer": "在稳定的指数增长阶段，细菌群体数量增加到原来两倍所需要的时间称为世代时间。",
+      "explanation": "自评要点（3 分）　指数增长阶段、群体数量加倍、所需时间，每项 1 分。\n解析　倍数和代数不同，连续两代对应四倍。"
+    },
+    {
+      "id": "micro-final-term-011",
+      "subjectId": "microbiology",
+      "chapter": "第6章 生长繁殖及其控制",
+      "type": "term",
+      "typeLabel": "名词解释",
+      "stem": "灭菌",
+      "isReferenceAnswer": true,
+      "answer": "灭菌是杀灭或去除处理对象中全部存活微生物，包括细菌芽孢，使对象达到无菌状态的过程。",
+      "explanation": "自评要点（3 分）　杀灭或去除、全部存活微生物、包括芽孢，每项 1 分。\n解析　应交代处理范围，不能只写消灭病原菌。"
+    },
+    {
+      "id": "micro-final-term-012",
+      "subjectId": "microbiology",
+      "chapter": "第6章 生长繁殖及其控制",
+      "type": "term",
+      "typeLabel": "名词解释",
+      "stem": "消毒",
+      "isReferenceAnswer": true,
+      "answer": "消毒是杀灭或清除物体及环境中的病原微生物，使其达到相应卫生要求的处理过程。",
+      "explanation": "自评要点（3 分）　物体或环境、杀灭或清除病原微生物、达到卫生要求，每项 1 分。\n解析　消毒不必达到所有芽孢均被消除的程度。"
+    },
+    {
+      "id": "micro-final-term-013",
+      "subjectId": "microbiology",
+      "chapter": "第6章 生长繁殖及其控制",
+      "type": "term",
+      "typeLabel": "名词解释",
+      "stem": "防腐",
+      "isReferenceAnswer": true,
+      "answer": "防腐是通过抑制微生物生长繁殖或代谢活动，防止或延缓物品腐败变质的措施。",
+      "explanation": "自评要点（3 分）　抑制作用、生长繁殖或代谢、防止或延缓腐败，每项 1 分。\n解析　以延缓变质为目的，处理后仍可能有活细胞。"
+    },
+    {
+      "id": "micro-final-term-014",
+      "subjectId": "microbiology",
+      "chapter": "第7章 病毒",
+      "type": "term",
+      "typeLabel": "名词解释",
+      "stem": "病毒",
+      "isReferenceAnswer": true,
+      "answer": "病毒是以 DNA 或 RNA 为基因组、不具完整细胞结构、必须依赖活宿主细胞才能增殖的生物因子。",
+      "explanation": "自评要点（3 分）　基因组类型、无完整细胞结构、依赖活宿主增殖，每项 1 分。\n解析　描述典型病毒粒子时还可补充蛋白质衣壳，包膜并非必有。"
+    },
+    {
+      "id": "micro-final-term-015",
+      "subjectId": "microbiology",
+      "chapter": "第8章 遗传",
+      "type": "term",
+      "typeLabel": "名词解释",
+      "stem": "质粒",
+      "isReferenceAnswer": true,
+      "answer": "质粒是通常独立于染色体存在、具有自主复制能力的遗传单位，在细菌中多为环状双链 DNA。",
+      "explanation": "自评要点（3 分）　通常独立于染色体、自主复制、常见分子形态，每项 1 分。\n解析　写出“通常”与“多为”，可容纳整合及线性质粒等情况。"
+    },
+    {
+      "id": "micro-final-term-016",
+      "subjectId": "microbiology",
+      "chapter": "第10章 基因工程",
+      "type": "term",
+      "typeLabel": "名词解释",
+      "stem": "聚合酶链式反应（PCR）",
+      "isReferenceAnswer": true,
+      "answer": "PCR 是借助引物限定目标区段，利用耐热 DNA 聚合酶，经变性、退火、延伸的反复循环，在体外选择性扩增 DNA 的技术。",
+      "explanation": "自评要点（3 分）　体外选择性扩增 DNA、引物与耐热聚合酶、三个循环环节，每项 1 分。\n解析　强调核酸扩增，不能与基因表达混写。"
+    },
+    {
+      "id": "micro-final-short-001",
+      "subjectId": "microbiology",
+      "chapter": "第1章 绪论",
       "type": "short",
       "typeLabel": "简答题",
-      "stem": "简述微生物的共性特点。",
-      "answer": "体积小、比表面积大；吸收多、转化快；生长旺、繁殖快；适应强，易变异；分布广、种类多；食谱杂、易培养",
-      "explanation": "",
-      "isReferenceAnswer": false
+      "stem": "列文虎克和巴斯德的工作分别回答了什么问题？用曲颈瓶实验说明巴斯德的证据。",
+      "isReferenceAnswer": true,
+      "answer": "① 列文虎克用单式显微镜观察和描述活微生物，直接显示微小生物的存在。\n② 巴斯德研究微生物与发酵的联系，并通过曲颈瓶实验检验微生物是否自然发生。\n③ 曲颈允许空气进入却拦住带菌尘埃，液体保持澄清。接触外来尘埃后可出现生长，支持微生物来自已有微生物。",
+      "explanation": "自评要点（6 分）　列文虎克的观察对象与贡献、巴斯德的研究问题、曲颈瓶现象及结论，每项 2 分。\n解析　区分观察存在和解释来源，写清空气与尘埃的不同作用。"
     },
     {
-      "id": "micro-short-2",
+      "id": "micro-final-short-002",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
+      "chapter": "第2章 纯培养和显微技术",
       "type": "short",
       "typeLabel": "简答题",
-      "stem": "简述微生物四个不同水平的分类鉴定方法。",
-      "answer": "1）.经典的研究方法：形态特征、运动性、酶反应、营养要求、生长条件、代谢特性、致病性、抗原性和生态学特性等；\n2）.细胞组分水平：细胞壁、脂类、醌类和光合色素等成分的分析，所用的技术除常规技术外还使用红外光谱、气相光谱、高效液相光谱和质谱分析等；\n3）.蛋白质水平：氨基酸序列分析、凝胶电泳和各种免疫标记技术；\n4）.核酸水平：G+C mol%值的测定、核酸分子杂交、 16S rRNA和18S rRNA的寡核苷酸序列分析、重要基因序列分析和全基因组测序等。",
-      "explanation": "",
-      "isReferenceAnswer": false
+      "stem": "无菌技术与纯培养的目的有何联系和区别？",
+      "isReferenceAnswer": true,
+      "answer": "① 无菌技术控制操作中的污染，既防止杂菌进入，又减少操作对象向环境扩散。\n② 纯培养要求培养物中仅有一种微生物，便于把性状和代谢产物归属于特定成员。\n③ 无菌操作有助于维持纯度，但不能自动分开原有的混合成员。混合样品仍需分离并确认纯度。",
+      "explanation": "自评要点（6 分）　双向防污染、纯培养的组成和意义、无菌技术与分离的区别，每项 2 分。\n解析　从过程、结果和两者关系三个角度作答。"
     },
     {
-      "id": "micro-short-3",
+      "id": "micro-final-short-003",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
+      "chapter": "第2章 纯培养和显微技术",
       "type": "short",
       "typeLabel": "简答题",
-      "stem": "简述革兰氏染色的机理及基本步骤。",
-      "answer": "1）原理：革兰氏阳性菌肽聚糖的含量高，网状结构紧密，细胞壁厚，含脂量低；当被酒精脱色时，细胞壁肽聚糖的网状结构孔径缩小以至关闭，从而阻止不溶性结晶紫-碘复合物的逸出，故菌体呈深紫色；而革兰氏阴性菌细胞壁的肽聚糖含量低，网层结构疏松且薄，脂含量高；当用酒精脱色时，脂类物质溶解，增加了细胞壁的通透性，结果结晶紫-碘复合物被乙醇抽提出来，经复染后呈红色。\n2）步骤：新鲜菌纯培养 → 无菌涂片 → 干燥、固定 → 草酸铵结晶紫初染 → 水洗 → 碘液媒染 → 水洗 → 95%乙醇脱色 → 水洗 → 番红（或沙黄）复染 → 水洗 → 干燥 → 镜检。",
-      "explanation": "已按标准微生物学教材更正：原卷将“孔径”误作“孔经”，且步骤漏掉了“碘液媒染”并误将“草酸铵结晶紫”拆写为“草酸铵染色-水洗-结晶紫染色”。",
-      "isReferenceAnswer": false
+      "stem": "比较固体和液体条件下获得纯培养所依据的原理及各自的证据局限。",
+      "isReferenceAnswer": true,
+      "answer": "① 固体基质限制细胞移动，空间上分开的繁殖单位可形成独立的局部群体。\n② 液体中繁殖单位的分布存在随机性，某一小份可能仅含一个繁殖单位，依据是数量分布与概率。\n③ 一个菌落可能来自细胞团，液体浑浊也不能显示种类。两者均需另有证据确认纯度。",
+      "explanation": "自评要点（6 分）　空间分离、随机分布、菌落与浑浊各自的局限，每项 2 分。\n解析　空间分离与概率分离要分别解释，不能只列方法名称。"
     },
     {
-      "id": "micro-short-4",
+      "id": "micro-final-short-004",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
+      "chapter": "第3章 细胞结构与功能",
       "type": "short",
       "typeLabel": "简答题",
-      "stem": "简述细菌细胞壁的功能。",
-      "answer": "（1） 维持外形：没有细胞壁，原来无论什么形状的菌都变成球状\n（2） 保护作用：细胞壁坚硬，在一定范围内可抵抗外界机械损伤和渗透作用，并能阻拦大分子进入。\n（3） 辅助鞭毛运动：当把细胞壁除去时，鞭毛仍在，但不能运动\n（4）正常细胞分裂所必需\n（5）与细菌的抗原性，噬菌体的敏感性，阳离子吸附，毒性等有关。",
-      "explanation": "",
-      "isReferenceAnswer": false
+      "stem": "按位置和功能区分荚膜、细胞壁与细胞质膜。",
+      "isReferenceAnswer": true,
+      "answer": "① 荚膜位于细胞壁外，是较致密的糖被，可参与保护、保水和黏附。\n② 细胞壁位于细胞质膜外，典型细菌以肽聚糖为骨架，维持形状并抵抗膨压。\n③ 细胞质膜包围细胞质，具有选择透过性，也是细菌呼吸链等能量转换系统所在位置。",
+      "explanation": "自评要点（6 分）　荚膜的位置与功能、细胞壁的位置与功能、细胞质膜的位置与功能，每项 2 分。\n解析　每一项同时说明位置与功能，荚膜只见于部分细菌。"
     },
     {
-      "id": "micro-short-5",
+      "id": "micro-final-short-005",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
+      "chapter": "第3章 细胞结构与功能",
       "type": "short",
       "typeLabel": "简答题",
-      "stem": "简述一般从哪些方面来描述菌落特征（不少于4个方面）。",
-      "answer": "1）大小；2）形状；3）颜色；4）透明程度；5）隆起状态；6）边缘情况；7）表面状态；8）表面光泽。",
-      "explanation": "",
-      "isReferenceAnswer": false
+      "stem": "为什么两类细菌在媒染后同为紫色，复染后却呈现不同颜色？",
+      "isReferenceAnswer": true,
+      "answer": "① 初染时两类细胞均接受结晶紫。碘使其形成较大的结晶紫与碘的复合物。\n② 脱色时，典型阳性菌厚肽聚糖层脱水、孔隙缩小，较易保留复合物。阴性菌外膜脂质受影响，薄肽聚糖层较难阻止复合物流失。\n③ 阳性菌保留的深紫色掩盖复染色，阴性菌已近无色，显出复染剂的红色或粉红色。",
+      "explanation": "自评要点（6 分）　初染与媒染、两类细菌的脱色差异、复染结果及原因，每项 2 分。\n解析　核心是用包被结构解释脱色差异，不能只背最后颜色。"
     },
     {
-      "id": "micro-short-6",
+      "id": "micro-final-short-006",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
+      "chapter": "第4章 营养",
       "type": "short",
       "typeLabel": "简答题",
-      "stem": "举例说明病毒的有益和有害之处。",
-      "answer": "1）有益：制成生物杀虫剂；生物学基础研究和基因工程的重要材料；\n2）有害：引起动、植物和人类的各种疾病和发酵工业中的噬菌体污染；传染病80%都有病毒引起。",
-      "explanation": "",
-      "isReferenceAnswer": false
+      "stem": "列出五类营养物质及其功能，并说明同一种物质能否兼有不同营养作用。",
+      "isReferenceAnswer": true,
+      "answer": "① 碳源提供碳骨架。氮源提供合成氨基酸、核苷酸等所需的氮。\n② 无机盐参与结构组成、酶活性调节及渗透平衡。水是溶剂、运输介质和部分反应的反应物。\n③ 生长因子补充自身合成不足的必需有机物。同一氨基酸可提供碳、氮，也可因特定微生物不能合成而成为生长因子。",
+      "explanation": "自评要点（6 分）　碳源与氮源、无机盐与水、生长因子与兼用实例，每项 2 分。\n解析　五类均须出现，举例时写明兼有不同作用的条件。"
     },
     {
-      "id": "micro-short-7",
+      "id": "micro-final-short-007",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
+      "chapter": "第5章 代谢",
       "type": "short",
       "typeLabel": "简答题",
-      "stem": "简述病毒的主要特征。",
-      "answer": "1）形体微小，必须在电镜下观察，可通过细菌滤器；\n2）无细胞构造，化学结构简单：大多成分为核酸和蛋白质，且只含有一种核酸，不是DNA就是RNA；\n3）专性活细胞寄生：利用宿主细胞内的代谢系统实现自身的繁殖；\n4）离体条件下，以无生命的生物大分子状态存在并保持其侵染活性；\n5）对一般抗生素不敏感，但对干扰素敏感；\n6）有些病毒的核酸还能整合到宿主的基因组上，并诱发潜伏性感染。",
-      "explanation": "",
-      "isReferenceAnswer": false
+      "stem": "比较有氧呼吸、无氧呼吸与典型发酵的电子去向和 ATP 形成方式。",
+      "isReferenceAnswer": true,
+      "answer": "① 有氧呼吸以氧作末端电子受体，电子经呼吸链传递，主要依靠氧化磷酸化形成 ATP。\n② 无氧呼吸也利用呼吸链，受体是氧以外的物质，如硝酸盐，可利用跨膜梯度合成 ATP。\n③ 典型发酵把电子交给有机中间物，再生氧化型辅酶，主要依靠底物水平磷酸化获得 ATP。",
+      "explanation": "自评要点（6 分）　氧作受体及产能、非氧受体与呼吸链、有机受体与底物水平磷酸化，每项 2 分。\n解析　先比较是否有呼吸链，再答末端受体及能量转换。"
     },
     {
-      "id": "micro-short-8",
+      "id": "micro-final-short-008",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
+      "chapter": "第6章 生长繁殖及其控制",
       "type": "short",
       "typeLabel": "简答题",
-      "stem": "简述检查溶源菌的方法。",
-      "answer": "将少量溶源菌与大量敏感指示菌混合，然后与琼脂培养基混匀后倒平板，能长出特殊菌落形态的为溶源菌。",
-      "explanation": "",
-      "isReferenceAnswer": false
+      "stem": "测定微生物生长繁殖可从哪三类指标入手？各举一例并说明局限。",
+      "isReferenceAnswer": true,
+      "answer": "① 计数法反映数量。如显微计数可估计总细胞数，普通观察难以区分死活。\n② 重量法反映生物量。如细胞干重可反映物质积累，但不能直接反映细胞数量及存活比例。\n③ 生理指标法根据耗氧、产酸等代谢活动间接判断生长，单位细胞代谢强度改变会影响推断。",
+      "explanation": "自评要点（6 分）　计数法示例和局限、重量法示例和局限、生理指标示例和局限，每项 2 分。\n解析　每类都应包括指标、例子和局限。比浊法可作间接估计的补充。"
     },
     {
-      "id": "micro-short-9",
+      "id": "micro-final-short-009",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
+      "chapter": "第6章 生长繁殖及其控制",
       "type": "short",
       "typeLabel": "简答题",
-      "stem": "举例说明抗生素的作用机制。",
-      "answer": "1）抑制细胞壁合成：如青霉素；\n2）干扰细胞膜的功能：多粘菌素等；\n3）抑制蛋白质的合成：链霉素等；\n4）抑制核酸的合成：新生霉素等；",
-      "explanation": "",
-      "isReferenceAnswer": false
+      "stem": "画出典型分批培养的细菌生长曲线，说明坐标与四期特点。",
+      "isReferenceAnswer": true,
+      "answer": "① 横轴为时间，纵轴为活菌数的对数。曲线依次呈近水平、直线上升、平台和下降。\n② 延滞期细胞适应环境，数量变化小。对数期细胞数量按指数增加，世代时间相对稳定。\n③ 稳定期新增与损失大致抵消。衰亡期死亡或失去可培养能力的细胞增多，活菌数下降。",
+      "explanation": "自评要点（6 分）　坐标与曲线趋势、延滞期和对数期、稳定期和衰亡期，每项 2 分。\n解析　将四期标到相应曲线段上，区分群体净增长和个体代谢。"
     },
     {
-      "id": "micro-short-10",
+      "id": "micro-final-short-010",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
+      "chapter": "第6章 生长繁殖及其控制",
       "type": "short",
       "typeLabel": "简答题",
-      "stem": "微生物产生抗药性的原因及解决方法。",
-      "answer": "微生物产生抗药性的原因\n1）、产生一种能使药物失去活性的酶；\n2）、把药物作用的靶位加以修饰；\n3）、形成“救护途径”；\n4）、使药物不能透过细胞膜；\n5）、通过主动外排系统把进入细胞内的药物泵出细胞外。\n解决办法:\n1）筛选新的抗生素；\n2） 对天然抗生素的结构进行改造；\n3） 寻找比抗生素疗效更为广泛的生理活性产物，如生物药物素（具有多种生理活性的微生物次生代谢物）：酶抑制剂、免疫调节剂、受体拮抗剂、抗氧化剂等。",
-      "explanation": "",
-      "isReferenceAnswer": false
+      "stem": "以能否耐氧、能否利用氧呼吸和是否依赖氧为依据，区分五类微生物。",
+      "isReferenceAnswer": true,
+      "answer": "① 专性好氧型必须有氧才能正常生长。微需氧型也需要氧，但适宜氧水平低于大气氧水平。\n② 兼性厌氧型能利用氧呼吸，无氧时也能生长。耐氧厌氧型可耐受氧，但通常不利用氧进行呼吸。\n③ 专性厌氧型受氧抑制，可在适宜无氧环境中生长。能耐氧并不必然意味着能用氧供能。",
+      "explanation": "自评要点（6 分）　专性好氧与微需氧、兼性厌氧与耐氧厌氧、专性厌氧与耐氧辨析，每项 2 分。\n解析　分清低氧与无氧、耐氧与用氧两组差异。"
     },
     {
-      "id": "micro-short-11",
+      "id": "micro-final-short-011",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
+      "chapter": "第7章 病毒",
       "type": "short",
       "typeLabel": "简答题",
-      "stem": "简述紫外线的杀菌机理。",
-      "answer": "1）紫外光使细菌DNA吸收能量，形成胸腺嘧啶二聚体，导致腺嘌呤无法正常配对，从而干扰DNA的复制和蛋白质的合成，造成微生物的死亡。\n2）紫外线能使空气中的氧气电离形成活性氧，氧化成臭氧，从而具有杀菌作用。",
-      "explanation": "",
-      "isReferenceAnswer": false
+      "stem": "比较典型细菌、酵母和病毒产生新个体的方式。",
+      "isReferenceAnswer": true,
+      "answer": "① 细菌常以二分裂繁殖，遗传物质复制分配，细胞分成两个子细胞。\n② 酵母属于真核微生物，可通过出芽繁殖。芽体生长并获得分配的细胞核，随后可与母细胞分开。\n③ 病毒无完整细胞结构，依靠宿主完成核酸复制和蛋白质合成，组分装配成子代粒子。",
+      "explanation": "自评要点（6 分）　细菌二分裂、酵母出芽、病毒依赖宿主装配，每项 2 分。\n解析　举例说明典型方式，不把酵母出芽概括为所有真核生物的唯一方式。"
     },
     {
-      "id": "micro-short-12",
+      "id": "micro-final-short-012",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
+      "chapter": "第8章 遗传",
       "type": "short",
       "typeLabel": "简答题",
-      "stem": "简述影响紫外线杀菌因素。",
-      "answer": "1)剂量：照射强度与照射时间的乘积。剂量越大杀菌力越强。一般灭菌常选用30W紫外灯，菌种诱变多选择用15W紫外灯。照射时间多为20-30分钟。\n2）杀菌距离：距离越远，杀菌效果越差。一般将距离保持在1.0-2.0米以内，以1.0米内效果最好。\n3）照射前，适量喷洒75%酒精或煤酚皂溶液等消毒剂，并且保持场所稍暗，能增强杀菌效果。\n4）当空气湿度超过55-60%时，紫外线杀菌效果减弱。",
-      "explanation": "",
-      "isReferenceAnswer": false
+      "stem": "概括质粒的主要特点及其在微生物遗传中的意义。",
+      "isReferenceAnswer": true,
+      "answer": "① 质粒通常位于染色体之外，常为环状双链 DNA，能在宿主内自主复制，拷贝数可不同。\n② 可携带影响代谢等附加性状的基因，获得或丢失质粒可能改变表型。\n③ 可随分裂传给后代，部分可在细胞间转移，增加遗传多样性。一些质粒可作为构建载体的基础。",
+      "explanation": "自评要点（6 分）　存在形式与复制、附加性状与变异、遗传传递及用途，每项 2 分。\n解析　主体是遗传学意义，载体用途不能替代性状和传递机制。"
     },
     {
-      "id": "micro-short-13",
+      "id": "micro-final-short-013",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
+      "chapter": "第10章 基因工程",
       "type": "short",
       "typeLabel": "简答题",
-      "stem": "简述无菌室无菌程度的检测方法。",
-      "answer": "常用平板法检测：在灭菌前和操作完后两个时间段检测。\n步骤1：取牛肉膏蛋白胨平板和马铃薯蔗糖平板，启开皿盖暴露于无菌室内15分钟，盖好皿盖。在无菌室不同地方取样，共做三套，另有一套不打开的作对照。\n步骤2：将培养皿倒置，于37度培养24小时，观察菌落情况，统计菌落数。\n步骤3：若每个皿内菌落不超过4个，则可以认为无菌效果良好。若杂菌多为霉菌，则表明室内湿度过大，需干燥后再灭菌。若杂菌主要是细菌，可采用乳酸再次熏蒸。",
-      "explanation": "",
-      "isReferenceAnswer": false
+      "stem": "概述基因工程的基本步骤，解释筛选和鉴定为什么不能互相替代。",
+      "isReferenceAnswer": true,
+      "answer": "① 明确并获取目的基因，将其与合适的载体连接形成重组 DNA。\n② 将重组分子导入受体。通过筛选缩小候选范围，再鉴定候选对象是否含预期的目的片段。\n③ 仅有标记不能排除没有目的片段的载体。若研究要求表达，还须分别验证产物及其功能。",
+      "explanation": "自评要点（6 分）　获取与构建、导入与筛选鉴定、标记的局限与表达验证，每项 2 分。\n解析　顺序写清分子构建、受体、筛选鉴定及表达验证，注意不同证据能证明的范围。"
     },
     {
-      "id": "micro-short-14",
+      "id": "micro-final-short-014",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
+      "chapter": "第12章 分类鉴定",
       "type": "short",
       "typeLabel": "简答题",
-      "stem": "简述超净工作台的操作方法。",
-      "answer": "1）使用前将所用物品事先放入超净台内，再将无菌风及紫外灯开启，对工作区域进行照射杀菌30分钟。\n2）使用时，关闭紫外灯，但无菌风不能关，打开照明灯。\n3）使用酒精棉或白纱布将台面和双手擦拭，再进行操作。操作过程尽量连续完成。\n4）操作过程中，人员应尽量避免能引起扰乱气流的动作，如讲话、咳嗽等。\n5）工作完毕后，将台面清理干净，取出培养物品及废物，再次使用酒精棉擦拭台面，再打开紫外灯照射半小时，关闭无菌风，放下防尘帘，切断电源后方可离开。",
-      "explanation": "",
-      "isReferenceAnswer": false
+      "stem": "面对两株外形相似的未知细菌，为什么不能只凭形态定种？可补充哪些证据？",
+      "isReferenceAnswer": true,
+      "answer": "① 外形相似可能见于不同类群，形态和染色只能初步缩小范围。\n② 可比较底物利用、酶活性等生理生化特征，以及细胞壁组分、脂肪酸等化学特征。\n③ 可结合 16S rRNA 基因序列和基因组证据，与可靠资料比对。近缘种可能无法由单一标记区分。",
+      "explanation": "自评要点（6 分）　形态证据局限、生化和化学证据、遗传证据及其分辨力，每项 2 分。\n解析　从表型、化学、遗传证据相互印证的角度解释多相分类。"
     },
     {
-      "id": "micro-short-15",
+      "id": "micro-final-essay-001",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "short",
-      "typeLabel": "简答题",
-      "stem": "简述玻璃器材的干热灭菌方法。",
-      "answer": "1）装入待灭菌物品：不要太挤，不超过总容量的2/3，物品也不要与烘箱内壁接触，以免烘焦着火。\n2）升温：关好门，插上电源，打开开关，调节至所需温度160-170℃.\n3）恒温：当温度达到设定温度时，红灯亮，当温度低于设定温度时绿灯亮，烘箱自动控制温度，保持此温度2小时。\n4）降温：切断电源，自然降温。\n5）开箱取物：当温度降到60℃下，打开箱门，取出物品或放置在箱内保存备用。",
-      "explanation": "",
-      "isReferenceAnswer": false
+      "chapter": "第2章 纯培养和显微技术",
+      "type": "essay",
+      "typeLabel": "论述题",
+      "stem": "某混合群体能分解一种物质，分开研究各成员时却发现单个成员的作用都很弱。如何理解纯培养的价值与局限？",
+      "isReferenceAnswer": true,
+      "answer": "① 混合群体的总体表现不能直接归给其中某一成员，最终产物可能来自多个连续反应。\n② 分离可将成员彼此分开，纯培养使同一种微生物的性状与代谢表现更容易对应。\n③ 无菌技术有助于排除后来混入的杂菌，但不能自动消除原有混合状态，也不能凭菌落外观证明纯度。\n④ 不同成员可能存在营养互补，一个成员形成的中间物又被另一成员利用。分开后失去这种联系，整体作用可能减弱。\n⑤ 应分别评价单个成员的能力与群落相互作用，并注意环境差异。现象支持协作假设，但不能仅凭这一观察锁定具体机制。",
+      "explanation": "自评要点（10 分）　归属问题、纯培养价值、无菌技术边界、群落协作解释、结论及局限，每项 2 分。\n解析　讨论从现象到结论的证据边界，协作属于合理解释，不宜写成已证明的事实。"
     },
     {
-      "id": "micro-short-16",
+      "id": "micro-final-essay-002",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "short",
-      "typeLabel": "简答题",
-      "stem": "简述高压蒸汽灭菌锅使用方法。",
-      "answer": "1）、检查水位，若水位不足需加水至止水线；\n2）、把待灭菌物品放置在灭菌锅内，锁紧锅盖；\n3）、设定灭菌温度和时间，并启动自动灭菌键；\n4）、自动灭菌程序结束时，关闭热源，打开锅盖，取出物品。\n5）、灭菌物品无菌检查。",
-      "explanation": "",
-      "isReferenceAnswer": false
+      "chapter": "第3章 细胞结构与功能",
+      "type": "essay",
+      "typeLabel": "论述题",
+      "stem": "有人认为“革兰氏阴性菌既然有外膜，染色时就一定比阳性菌更能留住紫色”。请从结构、染色过程和证据范围评价。",
+      "isReferenceAnswer": true,
+      "answer": "① 该推断不成立。包被层数不能直接代表对染料复合物的保留能力。\n② 典型阳性菌肽聚糖厚，常有磷壁酸。典型阴性菌肽聚糖薄，外有含脂多糖的外膜。\n③ 初染后两者均为紫色，媒染使结晶紫与碘形成复合物。此时还不能根据颜色区分。\n④ 按经典解释，脱色使阳性菌厚肽聚糖脱水而更易保留复合物，阴性菌外膜受影响，较薄的肽聚糖难以阻止复合物流出。\n⑤ 复染后阳性菌仍呈紫色，阴性菌呈红色或粉红色。染色有助于初步区分包被类型，不能据此直接确定物种。",
+      "explanation": "自评要点（10 分）　明确反驳、包被比较、初染与媒染、脱色机制、复染与鉴定边界，每项 2 分。\n解析　围绕原命题解释为何外膜存在并不等于保留能力强。"
     },
     {
-      "id": "micro-short-17",
+      "id": "micro-final-essay-003",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "short",
-      "typeLabel": "简答题",
-      "stem": "相同温度下，湿热灭菌比干热灭菌好，简述其原因。",
-      "answer": "1）、热蒸汽比热空气穿透力更强，对细胞成分的破坏作用更强；\n2）、蒸汽存在潜热，当气体转变成液体时可放出大量热量，可迅速提高灭菌物体的温度。",
-      "explanation": "",
-      "isReferenceAnswer": false
+      "chapter": "第6章 生长繁殖及其控制",
+      "type": "essay",
+      "typeLabel": "论述题",
+      "stem": "同一批培养物后期出现菌落形成单位减少、光密度下降不明显、干重仍较高的情况。请判断这些结果是否矛盾，并说明还需什么证据才能判断生长阶段。",
+      "isReferenceAnswer": true,
+      "answer": "① 三项结果可以同时成立。它们衡量可培养单位、光散射及干物质质量，测量对象不同。\n② 失去形成菌落能力的细胞不再贡献相应的 CFU。细胞聚集也可能使多个细胞只贡献一个单位。\n③ 完整的失活细胞或残留颗粒仍可散射光，所以光密度可能暂时保持较高。\n④ 只要细胞物质没有明显分解或流失，干重可继续维持，不能据此推出活菌数不变。\n⑤ 应观察可比条件下连续时间点的活菌数趋势，并排除聚集等干扰。持续下降符合衰亡期，单次读数不能确定阶段。",
+      "explanation": "自评要点（10 分）　区分指标、菌落数下降、光散射保留、干物质残留、连续趋势与干扰因素，每项 2 分。\n解析　写出三项指标各自的物理或生物学意义，并给出有条件的阶段判断。"
     },
     {
-      "id": "micro-short-18",
+      "id": "micro-final-essay-004",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "short",
-      "typeLabel": "简答题",
-      "stem": "比较天然培养基和合成培养基的优缺点和应用差别。",
-      "answer": "1）天然培养基指一些利用动、植物、微生物体或其提取物制成的培养基，人们无法确切知道其中的成分。如含蛋白胨、牛肉膏、玉米浆、血液、血清、马铃薯等的培养基。\n优点：营养丰富、价格低廉\n缺点：成分不清楚、不稳定\n适于：菌种培养、发酵生产\n2）.合成培养基是一类用多种高纯化学试剂配制成的、各成分的量都确切知道的培养基。如组织细胞培养液、高氏1号等培养基。\n优点：成分精确、重现性高\n缺点：价格较高、微生物生长一般\n适于：生理、生化、代谢、菌种鉴定研究等",
-      "explanation": "",
-      "isReferenceAnswer": false
+      "chapter": "第7章 病毒",
+      "type": "essay",
+      "typeLabel": "论述题",
+      "stem": "同样能产生大量后代，为什么病毒增殖不能简单看成更快的细胞分裂？结合结构、遗传信息和新个体形成过程说明。",
+      "isReferenceAnswer": true,
+      "answer": "① 判断繁殖方式要看新个体怎样形成，后代数量和速度不能单独说明机制。\n② 细菌有细胞质膜、核糖体和代谢系统，通常复制染色体并将细胞内容物分配给两个子细胞。\n③ 真核微生物有细胞核，酵母出芽时伴随核的分裂与分配，仍以已有细胞为基础。\n④ 病毒由核酸及蛋白质等组成，无完整的细胞结构和翻译系统。即使携带特定酶，也依赖活细胞。\n⑤ 病毒基因组复制与蛋白质合成后，组分装配成熟并释放。多个粒子可源自同一宿主细胞，过程并非母粒子分裂。",
+      "explanation": "自评要点（10 分）　比较标准、原核细胞分裂、真核细胞出芽、病毒依赖宿主、装配与释放，每项 2 分。\n解析　用同一组角度比较三者，突出细胞连续性与组分装配的差别。"
     },
     {
-      "id": "micro-short-19",
+      "id": "micro-final-essay-005",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "short",
-      "typeLabel": "简答题",
-      "stem": "简述微生物对营养物质吸收的主要方式及其特点。",
-      "answer": "1）单纯扩散(又称被动扩散)：被吸收物质依靠其在细胞内外的浓度梯度为动力，从浓度高的地区向浓度低的胞内扩散的过程。\n特点：高浓度--低浓度；运送速度慢；无特异载体；运送动力：浓度差；运送终点：内外浓度相等；运送前后溶质分子：结构不变\n2）促进扩散：以细胞内外的浓度梯度为动力，在载体物质参与下，物质从浓度高的胞外向浓度低的胞内扩散。\n特点：高浓度---低浓度；运送速度快；有特异载体；运送动力：浓度差；运送终点：内外浓度相等；运送前后溶质分子：结构不变。\n3）主动运输：以代谢能为动力，在载体参与下，将物质从胞外的低浓度向胞内的高浓度方向转运。\n特点：低浓度到高浓度；运送速度快；有特异载体；运送动力：消耗能量ATP；运送终点：内外浓度高得多；运送前后溶质分子：结构不变。\n4）基团移位：被吸收物质以微生物的代谢能为动力，通过一个复杂的运输系统从胞外转运到胞内，并发生化学变化。\n特点：低浓度到高浓度；运送速度快；有特异载体；运送动力：消耗能量ATP；运送终点：内外浓度高得多；运送前后溶质分子：结构改变。",
-      "explanation": "",
-      "isReferenceAnswer": false
+      "chapter": "第8章 遗传",
+      "type": "essay",
+      "typeLabel": "论述题",
+      "stem": "某细胞含有带目的片段的质粒，且检出了相应 DNA。有人据此断言目的蛋白一定具有预期功能。请结合质粒与 PCR 的原理分析。",
+      "isReferenceAnswer": true,
+      "answer": "① 质粒可在合适的宿主内自主复制，能携带外源遗传信息，但维持 DNA 与产生功能蛋白是不同问题。\n② PCR 利用引物与模板的互补配对限定目标区域，依靠耐热 DNA 聚合酶扩增相应片段。\n③ 变性使双链分开，退火形成引物模板配对，延伸合成新链。前一轮产物也可作为后续模板。\n④ 核酸检测支持相应 DNA 存在，不能仅凭这一结果证明目标基因已转录、翻译或正确折叠。\n⑤ 需区分转录产物、蛋白质产物及其活性等层次。判断功能要有相应功能证据，原结论超出了现有证据。",
+      "explanation": "自评要点（10 分）　质粒的维持、引物与聚合酶、三阶段及循环、核酸证据的局限、表达和功能的证据，每项 2 分。\n解析　围绕“存在、表达、功能”分别说明，兼顾 PCR 的机制和结论边界。"
     },
     {
-      "id": "micro-short-20",
+      "id": "micro-final-essay-006",
       "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "short",
-      "typeLabel": "简答题",
-      "stem": "简述选用和设计培养基的原则。",
-      "answer": "1）目的明确，选择适宜的营养物质；\n2）培养基的各种营养成分的浓度及配比合适\n3）物理化学条件适宜\n4）原料来源的选择—经济节约",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-short-21",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "short",
-      "typeLabel": "简答题",
-      "stem": "简述营养素的选择——生长谱试验的方法。（以碳源为例）",
-      "answer": "(1)先准备一个不加碳源的琼脂培养基；2)待融化并冷却至45℃左右时，混入供试菌悬液，摇匀后倒成琼脂平板；3)待其凝固后，将待试碳源用小镊子夹取少许并整齐地放在平板上；4)经温箱培养适当时间后，凡在某碳源周围出现该菌的“生长圈”者，即为它可利用的碳源。",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-short-22",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "short",
-      "typeLabel": "简答题",
-      "stem": "简述选择琼脂作为固体培养基的凝固剂的原因。",
-      "answer": "a) 不被微生物液化分解和利用；\nb) 在微生物的生长温度范围内能保持固体状态；\nc) 凝固点的温度对微生物无害；\nd) 不会因培养基灭菌而被破坏；\ne) 透明度好，粘着力强；\nf) 配制方便、价格低。",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-short-23",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "short",
-      "typeLabel": "简答题",
-      "stem": "简述培养基配制时容易出现的异常现象和可能原因。",
-      "answer": "1）培养基不能凝固：制备过程中过度加热； 低pH值造成培养基发生酸水解； 称量不正确； 琼脂未完全溶解； 培养基成分未充分混匀\n2）pH值不正确：制备过程中过度加热； 水质不佳； 外部化学物质污染； 测pH值时温度不正确； pH计未正确校准； 脱水培养基质量差\n3）颜色异常：外部化学物质污染； pH不正确； 过度加热;\n4）产生沉淀：制备过程中过度加热； 水质不佳； 脱水培养基质量差； pH值未正确控制\n5）培养基出现抑制/重复性差：制备过程中过度加热； 水质不佳； 脱水培养基质量差； 使用成分不正确，如成分称量不准、添加物浓度不正确\n6）选择性差：制备过程中过度加热； 配方使用不对； 脱水培养基质量差；添加成分不正确，如加入成分时培养基过热或错误的添加浓度",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-short-24",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "short",
-      "typeLabel": "简答题",
-      "stem": "简述接种针（环）用火焰灼烧法灭菌的操作方法。",
-      "answer": "将接种环在火焰上充分烧红，转动接种柄将铝制部分慢慢地来回通过火焰三次，并灼烧环与柄结合部位，冷却，先接触一下培养基，待接种环冷却到室温后，方可用它来挑取含菌材料或菌体，迅速地接种到新的培养基上。然后，将接种环从柄部至环端逐渐通过火焰灭菌，复原。",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-short-25",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "short",
-      "typeLabel": "简答题",
-      "stem": "简述连续培养的优缺点。",
-      "answer": "1）优点：高效；自控；产品质量稳定；节约动力、人力、水和蒸汽等\n2）缺点：菌种容易退化；容易污染杂菌；营养物的利用率低于单批培养",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-short-26",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "short",
-      "typeLabel": "简答题",
-      "stem": "简述微生物的典型生长曲线的四个时期及其各自特点。",
-      "answer": "Ⅰ）延滞期 (lag phase)：指少量微生物接种到新鲜培养液中后，在开始培养的一段时间内细胞数目不增加的时期。特点：\n① 生长速率常数R等于零。② 细胞体积变大或增长。③ 细胞内RNA尤其是rRNA含量增高，原生质呈嗜碱性。④ 合成代谢活跃，核糖体、酶类和ATP的合成加快，易产生诱导酶。⑤ 对外界不良条件（如NaCl浓度、温度和抗生素等化学药物）反应敏感，抵抗力弱。\nⅡ）对数生长期：又叫指数期， 是指在生长曲线中，紧接着延滞期的一段细胞数以几何级数增长的时期。特点：\n① 菌体以几何级数增加，生长速率常数R最大，代时稳定且代时最短；\n② 整个群体的生理特性较一致；\n③ 细胞各成分平衡增长，生长速率恒定；\n④ 酶系活跃，代谢旺盛，对理化因素影响敏感。\nⅢ） 稳定期\n①生长速率常数R=0，即新繁殖的细胞数与衰亡的细胞数相等；\n②菌体产量达到最高点，且产量与营养物质的消耗出现有规律的比例关系\nIV） 衰亡期，特点：\n①微生物个体死亡速度超过新生速度，整个群体呈现负生长状态；\n② 细胞形态发生变化，出现畸形；\n③有的发生自溶；\n④有的合成或释放次生代谢产物；\n⑤芽孢此期释放；",
-      "explanation": "",
-      "isReferenceAnswer": false
-    },
-    {
-      "id": "micro-short-27",
-      "subjectId": "microbiology",
-      "chapter": "课程复习题",
-      "type": "short",
-      "typeLabel": "简答题",
-      "stem": "简述微生物生长曲线对工业生产的指导意义。",
-      "answer": "（1）缩短延滞期：延滞期是发酵周期延长，为提高设备利用率及降低生产成本，应缩短延滞期。措施：使用活力菌种；加大接种量；丰富培养基。\n（2）把握对数期：菌种活力最强，形态最典型时期。\n（3）延长稳定期：代谢产物积累的最佳时期。\n（4）监控衰亡期：及时判断发酵终点。",
-      "explanation": "",
-      "isReferenceAnswer": false
+      "chapter": "第11章 生态",
+      "type": "essay",
+      "typeLabel": "论述题",
+      "stem": "从生态角色、物质循环和生物修复三个角度，论述微生物在生态系统中的作用。",
+      "isReferenceAnswer": true,
+      "answer": "① 自养微生物固定无机碳形成有机物，是初级生产者。部分原生动物摄食其他微生物，参与消费和种群调节。\n② 许多细菌和真菌分解残体，使元素回到可被利用的形态。呼吸等过程使部分有机碳以二氧化碳形式返回环境。\n③ 固氮将分子氮转为氨，氨化将有机氮转为氨或铵。两者可以产生相近产物，但氮的来源不同。\n④ 硝化使氨等逐步氧化为亚硝酸盐、硝酸盐，反硝化使氧化态氮回到气态。不同类群共同推动元素循环。\n⑤ 微生物可降解某些有机污染物，也可改变重金属形态。评价修复效果要看物质去向及毒性变化，不能只看原物质浓度。",
+      "explanation": "自评要点（10 分）　生产与消费、分解与碳循环、固氮与氨化、硝化与反硝化、生物修复及其评价，每项 2 分。\n解析　用具体转化过程连接生态角色与应用，避免只列名词。"
     }
   ]
 }

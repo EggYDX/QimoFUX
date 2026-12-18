@@ -46,7 +46,7 @@
     {
       "id": "microbiology",
       "name": "微生物学",
-      "subtitle": "课程复习题（单选、多选、判断、简答）",
+      "subtitle": "期末专项练习（六类题型）",
       "file": "data/subjects/microbiology.json",
       "accent": "#059669"
     }
