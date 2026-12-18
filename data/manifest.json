@@ -42,6 +42,13 @@
       "subtitle": "章节复习（第1–5章）",
       "file": "data/subjects/modern-chinese-history.json",
       "accent": "#be123c"
+    },
+    {
+      "id": "microbiology",
+      "name": "微生物学",
+      "subtitle": "课程复习题（单选、多选、判断、简答）",
+      "file": "data/subjects/microbiology.json",
+      "accent": "#059669"
     }
   ]
 }
