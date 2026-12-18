@@ -80,6 +80,8 @@ html[data-font-size="xl"] {
 }
 
 html, body {
+  /* Disable double-tap zoom while keeping scrolling and pinch zoom. */
+  touch-action: manipulation;
   margin: 0;
   padding: 0;
   background: var(--bg);
