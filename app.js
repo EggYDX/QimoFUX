@@ -2494,14 +2494,13 @@
 
   // ---------- Favorites & Mistake Vault View ----------
   function formatFullAnswerPreview(q) {
-    let ansText = `答案：${q.answer}`;
     if (q.options && q.type !== 'judge') {
       const matched = q.options.filter((o) => q.answer.includes(o.key)).map((o) => `${o.key}. ${o.text}`).join('  ');
-      if (matched) ansText = `答案：${matched}`;
+      if (matched) return `答案：${matched}`;
     } else if (q.type === 'judge') {
-      ansText = `答案：${q.answer === 'A' ? '对（√）' : '错（×）'}`;
+      return `答案：${q.answer === 'A' ? '对（√）' : '错（×）'}`;
     }
-    return ansText;
+    return String(q.answer || '').includes('\n') ? `答案：\n${q.answer}` : `答案：${q.answer}`;
   }
 
   function renderFavoritesView() {

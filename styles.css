@@ -136,6 +136,7 @@ button:focus:not(:focus-visible) {
   position: sticky;
   top: 0;
   z-index: 30;
+  padding-top: env(safe-area-inset-top);
   background: var(--surface-glass);
   backdrop-filter: saturate(180%) blur(20px);
   -webkit-backdrop-filter: saturate(180%) blur(20px);
@@ -457,6 +458,8 @@ button:focus:not(:focus-visible) {
   color: var(--accent);
   padding: 5px 10px;
   border-radius: 999px;
+  white-space: nowrap;
+  flex-shrink: 0;
   transition: background-color 0.18s var(--ease);
 }
 
@@ -1884,14 +1887,15 @@ button:focus:not(:focus-visible) {
 
 .fav-card-head {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   justify-content: space-between;
-  gap: 8px;
+  gap: 10px;
   margin-bottom: 10px;
 }
 
 .fav-card-stem {
   font-weight: 600;
+  line-height: 1.6;
   margin-bottom: 10px;
   white-space: pre-wrap;
 }
@@ -2165,9 +2169,9 @@ dialog::backdrop {
 
 .gsearch-item-head {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   justify-content: space-between;
-  gap: 8px;
+  gap: 10px;
 }
 
 .gsearch-stem {
@@ -2539,13 +2543,13 @@ mark.hl {
 
 @media (max-width: 600px) {
   .topbar-inner {
-    padding: 8px 10px;
-    gap: 6px;
+    padding: 10px 12px;
+    gap: 8px;
   }
 
   .brand {
-    gap: 5px;
-    font-size: 14px;
+    gap: 6px;
+    font-size: 14.5px;
     padding: 2px;
   }
 
@@ -2561,17 +2565,17 @@ mark.hl {
   }
 
   .topbar-actions {
-    gap: 3px;
+    gap: 5px;
   }
 
   .nav-pill {
-    padding: 5px 8px;
-    font-size: 12.5px;
+    padding: 5px 9px;
+    font-size: 13px;
     gap: 4px;
   }
 
   .theme-track {
-    width: 72px;
+    width: 74px;
     height: 28px;
     padding: 2px;
   }
@@ -2592,33 +2596,103 @@ mark.hl {
   }
 
   .topbar-search-btn {
-    width: 26px;
-    height: 26px;
+    width: 28px;
+    height: 28px;
   }
 
   .topbar-search-btn svg {
-    width: 14px;
-    height: 14px;
+    width: 15px;
+    height: 15px;
   }
 
   .main-wrap {
-    padding: 16px 12px 40px;
+    padding: 18px 14px 48px;
   }
 
-  .panel, .q-card {
-    padding: 18px 16px;
+  .panel {
+    padding: 20px 16px;
     border-radius: var(--radius-md);
+    margin-bottom: 16px;
+  }
+
+  .panel-head {
+    gap: 14px;
+    margin-bottom: 18px;
+  }
+
+  .studio-grid {
+    gap: 16px;
+  }
+
+  .subject-grid {
+    gap: 14px;
+  }
+
+  .subject-card {
+    padding: 17px 16px 15px;
+    gap: 12px;
+  }
+
+  .control-group {
+    margin-bottom: 18px;
+  }
+
+  .chip-grid {
+    gap: 8px;
+  }
+
+  .preset-btn, .seg-btn {
+    padding: 7px 8px;
+  }
+
+  .practice-top {
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+
+  .practice-left, .practice-right {
+    gap: 8px;
   }
 
   .q-card {
+    padding: 20px 16px;
+    border-radius: var(--radius-md);
     overflow: visible;
+  }
+
+  .q-meta-row {
+    margin-bottom: 16px;
+    align-items: flex-start;
+  }
+
+  .q-tags {
+    gap: 7px;
+  }
+
+  .q-stem {
+    margin-bottom: 20px;
+    line-height: 1.7;
+  }
+
+  .q-options {
+    gap: 11px;
+    margin-bottom: 20px;
+  }
+
+  .opt-btn {
+    padding: 14px;
+  }
+
+  .q-feedback {
+    padding: 16px 15px;
+    margin-bottom: 18px;
   }
 
   .q-actions {
     position: sticky;
     bottom: 0;
     z-index: 15;
-    margin: 14px -16px -18px;
+    margin: 16px -16px -20px;
     padding: 12px 16px max(12px, env(safe-area-inset-bottom));
     background: var(--surface-glass);
     backdrop-filter: saturate(180%) blur(16px);
@@ -2630,8 +2704,58 @@ mark.hl {
     min-height: 40px;
   }
 
+  .fav-toolbar {
+    width: 100%;
+    gap: 10px 8px;
+  }
+
   .search-sm {
     width: 100%;
+    padding: 9px 14px;
+    font-size: 14px;
+  }
+
+  .fav-toolbar .select-sm {
+    flex: 1 1 110px;
+    min-width: 0;
+    padding: 8px 12px;
+    font-size: 13.5px;
+  }
+
+  .fav-toolbar .btn-sm {
+    padding: 8px 14px;
+    font-size: 13.5px;
+    flex-shrink: 0;
+  }
+
+  .fav-list {
+    gap: 14px;
+  }
+
+  .fav-card {
+    padding: 16px;
+  }
+
+  .fav-card-head {
+    margin-bottom: 12px;
+  }
+
+  .fav-card-stem {
+    margin-bottom: 12px;
+    font-size: 15px;
+    line-height: 1.65;
+  }
+
+  .fav-card-ans {
+    padding: 13px 14px;
+  }
+
+  .modal-box {
+    padding: 20px 18px;
+  }
+
+  .preferences {
+    gap: 12px;
   }
 
   .sheet-grid {
@@ -2653,17 +2777,17 @@ mark.hl {
 
 @media (max-width: 420px) {
   .topbar-inner {
-    padding: 8px 8px;
-    gap: 4px;
+    padding: 9px 10px;
+    gap: 5px;
   }
 
   .nav-pill {
-    padding: 4px 7px;
-    font-size: 12px;
+    padding: 5px 8px;
+    font-size: 12.5px;
   }
 
   .theme-track {
-    width: 66px;
+    width: 68px;
   }
 }
 
