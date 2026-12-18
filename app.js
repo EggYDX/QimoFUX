@@ -682,7 +682,7 @@
       els.modalOverlay.showModal();
     }
     els.modalOverlay.scrollTop = 0;
-    (els.modalFooter.querySelector('button') || els.modalCloseBtn).focus();
+    if (box) box.focus({ preventScroll: true });
   }
 
   function closeModal() {

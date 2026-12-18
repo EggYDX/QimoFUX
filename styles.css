@@ -118,6 +118,14 @@ button:focus:not(:focus-visible) {
   outline: none;
 }
 
+@media (pointer: coarse) {
+  button:focus,
+  button:focus-visible,
+  .modal-box:focus {
+    outline: none;
+  }
+}
+
 .hidden {
   display: none !important;
 }
@@ -2101,6 +2109,11 @@ dialog::backdrop {
   box-shadow: var(--shadow-lg);
   padding: 22px 24px;
   animation: modalPop 0.24s var(--spring);
+}
+
+.modal-box:focus,
+dialog.modal-overlay:focus {
+  outline: none;
 }
 
 .modal-box.modal-box-wide {
