@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-font-size="md">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>期末刷题</title>
-  <link rel="stylesheet" href="styles.css?v=2" />
+  <title>刷题大王</title>
+  <link rel="stylesheet" href="styles.css?v=6" />
 </head>
 <body>
   <div id="app" class="app-shell">
@@ -14,20 +14,27 @@
         <button type="button" id="brand-btn" class="brand" aria-label="返回首页">
           <span class="brand-mark" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>
-              <path d="m9 10 2 2 4-4"/>
+              <path d="M5 18h14"/>
+              <path d="M5 14l2-8 5 4 5-4 2 8z"/>
             </svg>
           </span>
-          <span class="brand-title">期末题库</span>
+          <span class="brand-title">刷题大王</span>
         </button>
 
         <nav class="topbar-actions" aria-label="主导航">
           <button type="button" id="nav-setup-btn" class="nav-pill active">练习</button>
           <button type="button" id="nav-fav-btn" class="nav-pill">
-            收藏夹
+            题集
             <span id="fav-badge" class="badge hidden">0</span>
           </button>
           <button type="button" id="settings-btn" class="nav-pill">设置</button>
+          <button type="button" id="global-search-btn" class="icon-btn topbar-search-btn" title="搜索题库 (Ctrl+K)" aria-label="搜索题库">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="7"/>
+              <path d="m20 20-3.5-3.5"/>
+            </svg>
+          </button>
+
           <div id="theme-slider" class="theme-slider" role="radiogroup" aria-label="外观模式">
             <input type="radio" id="theme-opt-light" name="theme-mode" value="light" />
             <input type="radio" id="theme-opt-system" name="theme-mode" value="system" checked />
@@ -54,6 +61,13 @@
               </label>
             </div>
           </div>
+
+          <button type="button" id="fish-egg-btn" class="fish-egg-btn" title="摸一条鱼" aria-label="摸一条鱼">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 12c-2.5-3.2-6.2-4.5-9.5-3.2L4 6.5l1.4 5.5L4 17.5l4.5-2.3c3.3 1.3 7 0 9.5-3.2Z"/>
+              <circle cx="14.2" cy="11.2" r="0.9" fill="currentColor" stroke="none"/>
+            </svg>
+          </button>
         </nav>
       </div>
     </header>
@@ -65,13 +79,33 @@
         <!-- Resume Card -->
         <div id="resume-banner" class="resume-card hidden">
           <div class="resume-info">
-            <div class="resume-tag">未完成进度</div>
+            <div class="resume-head-line">
+              <span class="resume-tag">未完成进度</span>
+              <span id="resume-meta" class="resume-meta"></span>
+            </div>
             <div id="resume-title" class="resume-title"></div>
-            <div id="resume-meta" class="resume-meta"></div>
+            <div class="resume-bar" aria-hidden="true">
+              <div id="resume-bar-fill" class="resume-bar-fill"></div>
+            </div>
           </div>
           <div class="resume-actions">
             <button type="button" id="resume-continue-btn" class="btn btn-primary">继续作答</button>
             <button type="button" id="resume-discard-btn" class="btn btn-ghost">清除</button>
+          </div>
+        </div>
+
+        <!-- Mistake Vault Card -->
+        <div id="mistake-banner" class="mistake-card hidden">
+          <div class="resume-info">
+            <div class="resume-head-line">
+              <span class="mistake-tag">错题本</span>
+              <span id="mistake-meta" class="resume-meta"></span>
+            </div>
+            <div id="mistake-title" class="resume-title"></div>
+          </div>
+          <div class="resume-actions">
+            <button type="button" id="mistake-practice-btn" class="btn btn-primary btn-sm">刷错题</button>
+            <button type="button" id="mistake-view-btn" class="btn btn-secondary btn-sm">查看</button>
           </div>
         </div>
 
@@ -93,43 +127,48 @@
           </div>
         </div>
 
-        <!-- Step 1: Select Subject(s) -->
-        <div class="panel">
-          <div class="panel-head">
-            <div class="step-label">
-              <span class="step-num">1</span>
-              <h2>选择学科</h2>
+        <!-- Asymmetric Editorial Studio Layout -->
+        <div class="studio-grid">
+          <!-- Left: Subject Bookshelf -->
+          <section class="panel studio-library" aria-label="学科书架">
+            <div class="panel-head">
+              <div class="step-label">
+                <span class="step-num">1</span>
+                <h2>选择学科</h2>
+                <span id="selected-subject-count" class="muted-inline"></span>
+              </div>
+              <div class="panel-head-actions">
+                <button type="button" id="select-all-subjects-btn" class="text-btn">全选</button>
+                <button type="button" id="clear-subjects-btn" class="text-btn">清空</button>
+              </div>
             </div>
-            <div class="panel-head-actions">
-              <button type="button" id="select-all-subjects-btn" class="text-btn">全选</button>
-              <button type="button" id="clear-subjects-btn" class="text-btn">清空</button>
-            </div>
-          </div>
-          <div id="subject-grid" class="subject-grid"></div>
-        </div>
+            <div id="subject-grid" class="subject-grid"></div>
+          </section>
 
-        <!-- Step 2: Select Types & Count (revealed when >=1 subject selected) -->
-        <div id="step2-panel" class="panel step2-panel disabled">
-          <div class="panel-head">
-            <div class="step-label">
-              <span class="step-num">2</span>
-              <h2>题型与题量</h2>
-            </div>
-            <div class="panel-head-actions">
-              <button type="button" id="select-all-types-btn" class="text-btn">全选题型</button>
-            </div>
-          </div>
-
-          <div id="step2-placeholder" class="empty-hint">请先选择至少一个学科</div>
-
-          <div id="step2-controls" class="step2-controls hidden">
-            <div class="control-group">
-              <div class="control-label">题目类型</div>
-              <div id="type-chips" class="chip-grid"></div>
+          <!-- Right: Sticky Quiz Composer -->
+          <aside id="step2-panel" class="panel studio-composer step2-panel disabled" aria-label="组卷台">
+            <div class="panel-head">
+              <div class="step-label">
+                <span class="step-num">2</span>
+                <h2>题型与题量</h2>
+              </div>
+              <div class="panel-head-actions">
+                <button type="button" id="select-all-types-btn" class="text-btn">全选题型</button>
+              </div>
             </div>
 
-            <div class="control-row">
-              <div class="control-group flex-1">
+            <div id="step2-placeholder" class="composer-empty">
+              <div id="library-overview" class="library-overview"></div>
+              <div class="empty-hint">请先选择学科后再开始组卷</div>
+            </div>
+
+            <div id="step2-controls" class="step2-controls hidden">
+              <div class="control-group">
+                <div class="control-label">题目类型</div>
+                <div id="type-chips" class="chip-grid"></div>
+              </div>
+
+              <div class="control-group">
                 <div class="control-label">
                   题量
                   <span id="available-count-hint" class="muted-inline"></span>
@@ -146,28 +185,41 @@
                 </div>
               </div>
 
-              <div class="control-group">
-                <div class="control-label">模式</div>
-                <div id="setup-mode-segmented" class="segmented" role="group" aria-label="练习模式">
-                  <button type="button" class="seg-btn active" data-mode="quiz">刷题</button>
-                  <button type="button" class="seg-btn" data-mode="study">背题</button>
+              <div class="control-row-2">
+                <div class="control-group">
+                  <div class="control-label">模式</div>
+                  <div id="setup-mode-segmented" class="segmented segmented-full" role="group" aria-label="练习模式">
+                    <button type="button" class="seg-btn active" data-mode="quiz">刷题</button>
+                    <button type="button" class="seg-btn" data-mode="study">背题</button>
+                  </div>
+                </div>
+
+                <div class="control-group">
+                  <div class="control-label">顺序</div>
+                  <div id="order-segmented" class="segmented segmented-full" role="group" aria-label="出题顺序">
+                    <button type="button" class="seg-btn active" data-order="seq">顺序</button>
+                    <button type="button" class="seg-btn" data-order="random">随机</button>
+                  </div>
                 </div>
               </div>
 
               <div class="control-group">
-                <div class="control-label">出题顺序</div>
-                <div id="order-segmented" class="segmented" role="group" aria-label="出题顺序">
-                  <button type="button" class="seg-btn active" data-order="seq">顺序</button>
-                  <button type="button" class="seg-btn" data-order="random">随机</button>
+                <div class="control-label">计时</div>
+                <div id="timer-presets" class="preset-group timer-presets" role="group" aria-label="计时模式">
+                  <button type="button" class="preset-btn active" data-timer="none">不计时</button>
+                  <button type="button" class="preset-btn" data-timer="up">正计时</button>
+                  <button type="button" class="preset-btn" data-timer="1800">30分</button>
+                  <button type="button" class="preset-btn" data-timer="2700">45分</button>
+                  <button type="button" class="preset-btn" data-timer="3600">60分</button>
                 </div>
               </div>
-            </div>
 
-            <div class="start-bar">
-              <div id="start-summary" class="start-summary"></div>
-              <button type="button" id="start-quiz-btn" class="btn btn-primary btn-lg">开始练习</button>
+              <div class="start-bar">
+                <div id="start-summary" class="start-summary"></div>
+                <button type="button" id="start-quiz-btn" class="btn btn-primary btn-lg btn-block">开始练习</button>
+              </div>
             </div>
-          </div>
+          </aside>
         </div>
       </section>
 
@@ -184,6 +236,8 @@
             <div class="progress-text">
               <span id="q-counter">1 / 10</span>
             </div>
+            <div id="practice-live-stats" class="practice-live-stats hidden" aria-live="polite"></div>
+            <div id="practice-timer" class="practice-timer hidden" aria-live="off">00:00</div>
           </div>
 
           <div class="practice-right">
@@ -191,9 +245,11 @@
               <button type="button" class="seg-btn active" data-mode="quiz">刷题</button>
               <button type="button" class="seg-btn" data-mode="study">背题</button>
             </div>
+            <button type="button" id="study-mask-btn" class="btn btn-secondary btn-sm hidden" title="遮挡答案以自测 (Space 显答案)">遮挡自测</button>
             <button type="button" id="save-progress-btn" class="btn btn-secondary btn-sm">保存进度</button>
             <button type="button" id="sheet-toggle-btn" class="btn btn-secondary btn-sm">
               答题卡
+              <span id="sheet-btn-count" class="sheet-btn-count"></span>
             </button>
             <button type="button" id="finish-quiz-btn" class="btn btn-ghost btn-sm">交卷</button>
           </div>
@@ -203,7 +259,7 @@
           <div id="progress-fill" class="progress-fill"></div>
         </div>
 
-        <div class="practice-layout">
+        <div id="practice-layout" class="practice-layout">
           <!-- Question Card Column -->
           <div class="question-col">
             <article id="question-card" class="q-card">
@@ -243,17 +299,25 @@
                 <div id="q-actions-right" class="q-actions-right"></div>
               </div>
             </article>
+            <div id="kbd-hint-bar" class="kbd-hint-bar" aria-hidden="true"></div>
           </div>
 
           <!-- Desktop Persistent / Mobile Drawer Answer Sheet -->
           <aside id="answer-sheet" class="sheet-panel" aria-label="答题卡">
+            <div id="sheet-drag-handle" class="sheet-handle" aria-hidden="true"><span></span></div>
             <div class="sheet-header">
               <h3>答题卡</h3>
-              <button type="button" id="sheet-close-btn" class="icon-btn sheet-close" aria-label="关闭答题卡">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M18 6 6 18M6 6l12 12"/>
-                </svg>
-              </button>
+              <div class="sheet-header-actions">
+                <button type="button" id="sheet-next-pending-btn" class="text-btn sheet-jump-btn">下一未答</button>
+                <button type="button" id="sheet-close-btn" class="icon-btn sheet-close" aria-label="关闭答题卡">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M18 6 6 18M6 6l12 12"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="sheet-progress-track" aria-hidden="true">
+              <div id="sheet-progress-fill" class="sheet-progress-fill"></div>
             </div>
             <div id="sheet-legend" class="sheet-legend">
               <span><i class="dot dot-correct"></i>正确</span>
@@ -273,10 +337,17 @@
         <div class="panel">
           <div class="panel-head">
             <div class="step-label">
-              <h2>收藏夹</h2>
+              <div id="vault-tab-switch" class="segmented segmented-sm" role="tablist" aria-label="题集切换">
+                <button type="button" class="seg-btn active" data-tab="favorites" role="tab">收藏夹</button>
+                <button type="button" class="seg-btn" data-tab="mistakes" role="tab">
+                  错题本
+                  <span id="mistake-tab-badge" class="badge badge-rose hidden">0</span>
+                </button>
+              </div>
               <span id="fav-total-label" class="muted-inline"></span>
             </div>
-            <div class="panel-head-actions">
+            <div class="panel-head-actions fav-toolbar">
+              <input type="search" id="fav-search-input" class="search-sm" placeholder="搜索题目或答案..." aria-label="搜索收藏题目" />
               <select id="fav-subject-filter" class="select-sm" aria-label="按学科筛选收藏">
                 <option value="all">全部学科</option>
               </select>
@@ -291,6 +362,7 @@
       <!-- Summary View -->
       <section id="summary-view" class="view">
         <div class="panel summary-panel">
+          <div id="summary-ring" class="summary-ring"></div>
           <h2 id="summary-heading">练习完成</h2>
           <div id="summary-stats" class="summary-stats"></div>
           <div class="summary-actions">
@@ -301,6 +373,18 @@
         </div>
       </section>
     </main>
+  </div>
+
+  <!-- Update Prompt Banner -->
+  <div id="update-banner" class="update-banner hidden" role="status" aria-live="polite">
+    <div class="update-banner-text">
+      <strong id="update-banner-title">发现新版本</strong>
+      <span>更新以加载最新界面与功能</span>
+    </div>
+    <div class="update-banner-actions">
+      <button type="button" id="update-later-btn" class="btn btn-ghost btn-sm">稍后</button>
+      <button type="button" id="update-now-btn" class="btn btn-primary btn-sm">立即更新</button>
+    </div>
   </div>
 
   <!-- Toast Stack -->
@@ -323,6 +407,6 @@
     </div>
   </dialog>
 
-  <script src="app.js?v=2"></script>
+  <script src="app.js?v=8"></script>
 </body>
 </html>
