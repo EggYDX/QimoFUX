@@ -1,13 +1,15 @@
 {
   "id": "modern-chinese-history",
   "name": "中国近现代史纲要",
-  "subtitle": "章节复习（第1–5章）",
+  "subtitle": "章节复习（第1–7章）",
   "chapters": [
     "第一章 进入近代后中华民族的磨难与抗争",
     "第二章 不同社会力量对国家出路的早期探索",
     "第三章 辛亥革命与君主专制制度的终结",
     "第四章 中国共产党成立和中国革命新局面",
-    "第五章 中国革命的新道路"
+    "第五章 中国革命的新道路",
+    "第六章 中华民族的抗日战争",
+    "第七章 为建立新中国而奋斗"
   ],
   "questions": [
     {
@@ -5562,6 +5564,2149 @@
       "typeLabel": "简答题",
       "stem": "土地革命战争时期，中国共产党是如何总结历史经验、加强党的思想理论建设的？",
       "answer": "土地革命时期，党内连续发生“左”倾错误，毛泽东强调必须端正思想路线，实行马克思列宁主义与中国实际相结合的原则：\n① 1930年5月，毛泽东写了《反对本本主义》一文，明确提出要注重调查研究，反对本本主义，强调中国革命的胜利要靠中国同志了解中国的情况。\n② 1935年12月，毛泽东作了《论反对日本帝国主义的策略》的报告，阐明党的抗日民族统一战线政策，批判了左倾“关门主义”错误，系统地解决了党的政治路线上的问题。\n③ 1936年12月，毛泽东写了《中国革命战争的战略问题》，总结土地革命战争中党内在军事问题上的大争论，系统说明了有关中国革命战争战略方面的诸多问题。\n④ 1937年夏，毛泽东在抗日军政大学讲授《实践论》和《矛盾论》，总结中国共产党的历史经验，揭露和批判党内的主观主义尤其是教条主义错误，深入论证马克思列宁主义基本原理同中国具体实际相结合的原则，科学阐明了党的思想路线。\n总结：以毛泽东为主要代表的中共中央所进行的理论工作，对党的政治路线、军事路线和思想路线进行了拨乱反正，从思想上、理论上武装了中国共产党人，使他们满怀信心地去迎接伟大的抗日民族解放战争。",
+      "explanation": "",
+      "isReferenceAnswer": true
+    },
+    {
+      "id": "mch-c06-single-001",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第六章 中华民族的抗日战争",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "毛泽东明确地提出“马克思主义的中国化”这个命题是在中国共产党的（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "二大"
+        },
+        {
+          "key": "B",
+          "text": "七大"
+        },
+        {
+          "key": "C",
+          "text": "六届六中全会"
+        },
+        {
+          "key": "D",
+          "text": "八七会议"
+        }
+      ],
+      "answer": "C",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c06-single-002",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第六章 中华民族的抗日战争",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "近代以来中国第一次取得反侵略完全胜利的战争是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "中法战争"
+        },
+        {
+          "key": "B",
+          "text": "甲午战争"
+        },
+        {
+          "key": "C",
+          "text": "抗日战争"
+        },
+        {
+          "key": "D",
+          "text": "抗美援朝战争"
+        }
+      ],
+      "answer": "C",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c06-single-003",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第六章 中华民族的抗日战争",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "全国抗战爆发后，国民党正面战场取得的第一个大的胜利是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "平型关战役"
+        },
+        {
+          "key": "B",
+          "text": "枣宜战役"
+        },
+        {
+          "key": "C",
+          "text": "豫湘桂战役"
+        },
+        {
+          "key": "D",
+          "text": "台儿庄战役"
+        }
+      ],
+      "answer": "D",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c06-single-004",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第六章 中华民族的抗日战争",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "全国抗战爆发后，共产党领导的敌后战场取得的第一个大的胜利是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "平型关伏击战"
+        },
+        {
+          "key": "B",
+          "text": "台儿庄战役"
+        },
+        {
+          "key": "C",
+          "text": "百团大战"
+        },
+        {
+          "key": "D",
+          "text": "淞沪会战"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c06-single-005",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第六章 中华民族的抗日战争",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "抗日战争进入相持阶段的时间是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "1937年7月"
+        },
+        {
+          "key": "B",
+          "text": "1938年5月"
+        },
+        {
+          "key": "C",
+          "text": "1938年10月"
+        },
+        {
+          "key": "D",
+          "text": "1941年12月"
+        }
+      ],
+      "answer": "C",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c06-single-006",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第六章 中华民族的抗日战争",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "1936年，东北各抗日武装统一为（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "东北抗日联军"
+        },
+        {
+          "key": "B",
+          "text": "东北义勇军"
+        },
+        {
+          "key": "C",
+          "text": "东北人民革命军"
+        },
+        {
+          "key": "D",
+          "text": "抗日游击队"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c06-single-007",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第六章 中华民族的抗日战争",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "抗日战争进入相持阶段后，日本帝国主义对国民党采取的政策是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "军事打击为主，政治诱降为辅"
+        },
+        {
+          "key": "B",
+          "text": "政治诱降为主，军事打击为辅"
+        },
+        {
+          "key": "C",
+          "text": "军事打击和政治诱降齐头并进"
+        },
+        {
+          "key": "D",
+          "text": "政治诱降取代军事进攻"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c06-single-008",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第六章 中华民族的抗日战争",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "确立毛泽东思想为全党的指导思想的会议是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "遵义会议"
+        },
+        {
+          "key": "B",
+          "text": "瓦窑堡会议"
+        },
+        {
+          "key": "C",
+          "text": "洛川会议"
+        },
+        {
+          "key": "D",
+          "text": "中共七大"
+        }
+      ],
+      "answer": "D",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c06-single-009",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第六章 中华民族的抗日战争",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "面对日军的大举侵略，蒋介石在1931年7月的方针是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "“绝对不抵抗”"
+        },
+        {
+          "key": "B",
+          "text": "“以华制华”"
+        },
+        {
+          "key": "C",
+          "text": "“自强之术，必先练兵”"
+        },
+        {
+          "key": "D",
+          "text": "“攘外必先安内”"
+        }
+      ],
+      "answer": "D",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c06-single-010",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第六章 中华民族的抗日战争",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "延安整风运动的最主要任务是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "反对主观主义以整顿学风"
+        },
+        {
+          "key": "B",
+          "text": "反对宗派主义以整顿党风"
+        },
+        {
+          "key": "C",
+          "text": "反对党八股以整顿文风"
+        },
+        {
+          "key": "D",
+          "text": "反对官僚主义以整顿作风"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c06-single-011",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第六章 中华民族的抗日战争",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "1941年中共中央批准颁布的、全面体现党关于根据地建设基本方针的是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "《论持久战》"
+        },
+        {
+          "key": "B",
+          "text": "《关于若干历史问题的决议》"
+        },
+        {
+          "key": "C",
+          "text": "《陕甘宁边区施政纲领》"
+        },
+        {
+          "key": "D",
+          "text": "《停战议和一致抗日通电》"
+        }
+      ],
+      "answer": "C",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c06-single-012",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第六章 中华民族的抗日战争",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "中国人民抗日战争取得完全胜利的标志是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "1945年8月14日，日本政府表示接受波茨坦公告"
+        },
+        {
+          "key": "B",
+          "text": "1945年8月15日，日本天皇发表终战诏书"
+        },
+        {
+          "key": "C",
+          "text": "1945年9月2日，日本向同盟国投降签字"
+        },
+        {
+          "key": "D",
+          "text": "1945年10月25日，中国收回被日本占领的台湾及澎湖列岛"
+        }
+      ],
+      "answer": "D",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c06-single-013",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第六章 中华民族的抗日战争",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "标志以国共合作为基础的抗日民族统一战线正式形成的是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "西安事变的和平解决"
+        },
+        {
+          "key": "B",
+          "text": "国民党五届三中全会确定实行联共政策"
+        },
+        {
+          "key": "C",
+          "text": "国民党公布了合作宣言和蒋介石发表承认中共合法地位的谈话"
+        },
+        {
+          "key": "D",
+          "text": "7月17日，周恩来、秦邦宪等在庐山同蒋介石、张冲等进行谈判"
+        }
+      ],
+      "answer": "C",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c06-single-014",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第六章 中华民族的抗日战争",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "毛泽东在《论持久战》中分析交战的中日双方存在着相互矛盾的特点是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "敌强我弱；敌退步我进步；敌小国我大国；敌寡助我多助"
+        },
+        {
+          "key": "B",
+          "text": "抗日战争是持久战，最后胜利是中国的"
+        },
+        {
+          "key": "C",
+          "text": "战争要经过战略防御、战略相持、战略反攻"
+        },
+        {
+          "key": "D",
+          "text": "中国是正义战争，日本是侵略战争"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c06-single-015",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第六章 中华民族的抗日战争",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "在新民主主义革命时期，曾以“团结的大会，胜利的大会”载入中国共产党史册的一次具有重要意义的会议是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "瓦窑堡会议"
+        },
+        {
+          "key": "B",
+          "text": "六届六中全会"
+        },
+        {
+          "key": "C",
+          "text": "党的“七大”"
+        },
+        {
+          "key": "D",
+          "text": "洛川会议"
+        }
+      ],
+      "answer": "C",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c06-single-016",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第六章 中华民族的抗日战争",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "抗日战争时期，中国共产党解决农民问题的基本政策是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "土地国有"
+        },
+        {
+          "key": "B",
+          "text": "没收地主土地"
+        },
+        {
+          "key": "C",
+          "text": "减租减息"
+        },
+        {
+          "key": "D",
+          "text": "按人口平均分配土地"
+        }
+      ],
+      "answer": "C",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c06-single-017",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第六章 中华民族的抗日战争",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "抗日战争时期，国民党第二次反共高潮达到顶点的标志是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "晋西事变"
+        },
+        {
+          "key": "B",
+          "text": "陇东事变"
+        },
+        {
+          "key": "C",
+          "text": "平江惨案"
+        },
+        {
+          "key": "D",
+          "text": "皖南事变"
+        }
+      ],
+      "answer": "D",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c06-single-018",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第六章 中华民族的抗日战争",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "毛泽东比较完整阐明新民主主义基本理论、纲领和政策的著作是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "《论反对日本帝国主义的策略》"
+        },
+        {
+          "key": "B",
+          "text": "《新民主主义论》"
+        },
+        {
+          "key": "C",
+          "text": "《中国共产党在民族战争中的地位》"
+        },
+        {
+          "key": "D",
+          "text": "《抗日游击战争的战略问题》"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c06-single-019",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第六章 中华民族的抗日战争",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "下列关于抗战历史意义的表述，不恰当的是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "是中国人民近百年来第一次取得的反对帝国主义侵略斗争的完全胜利"
+        },
+        {
+          "key": "B",
+          "text": "增强了全国人民的自尊心和自信心"
+        },
+        {
+          "key": "C",
+          "text": "是世界反法西斯战争的重要组成部分"
+        },
+        {
+          "key": "D",
+          "text": "结束了中国半殖民地半封建社会的历史"
+        }
+      ],
+      "answer": "D",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c06-single-020",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第六章 中华民族的抗日战争",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "中国共产党领导的民主政权实行“三三制”原则是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "解放战争时期"
+        },
+        {
+          "key": "B",
+          "text": "抗日战争时期"
+        },
+        {
+          "key": "C",
+          "text": "土地革命时期"
+        },
+        {
+          "key": "D",
+          "text": "大革命时期"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c06-single-021",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第六章 中华民族的抗日战争",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "最早为中国抗日战争提供援助的国家是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "美国"
+        },
+        {
+          "key": "B",
+          "text": "英国"
+        },
+        {
+          "key": "C",
+          "text": "法国"
+        },
+        {
+          "key": "D",
+          "text": "苏联"
+        }
+      ],
+      "answer": "D",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c06-single-022",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第六章 中华民族的抗日战争",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "标志着中国人民抗日救亡运动新高潮的到来的是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "第十九路军抗战"
+        },
+        {
+          "key": "B",
+          "text": "卢沟桥抗战"
+        },
+        {
+          "key": "C",
+          "text": "华北事变"
+        },
+        {
+          "key": "D",
+          "text": "一二九运动"
+        }
+      ],
+      "answer": "D",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c06-single-023",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第六章 中华民族的抗日战争",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "抗战后期，国民党军队遭到大溃败的战役是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "长沙会战"
+        },
+        {
+          "key": "B",
+          "text": "豫湘桂战役"
+        },
+        {
+          "key": "C",
+          "text": "淞沪会战"
+        },
+        {
+          "key": "D",
+          "text": "武汉会战"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c06-single-024",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第六章 中华民族的抗日战争",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "1937年8月，中国共产党制定《抗日救国十大纲领》的会议是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "瓦窑堡会议"
+        },
+        {
+          "key": "B",
+          "text": "中共七大"
+        },
+        {
+          "key": "C",
+          "text": "洛川会议"
+        },
+        {
+          "key": "D",
+          "text": "中共扩大的六届六中全会"
+        }
+      ],
+      "answer": "C",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c06-single-025",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第六章 中华民族的抗日战争",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "中国共产党在抗日民族统一战线中必须坚持独立自主原则的实质是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "力争中国共产党对抗日战争的领导权"
+        },
+        {
+          "key": "B",
+          "text": "扩充自己的军事实力"
+        },
+        {
+          "key": "C",
+          "text": "防止国民党顽固派的反共政策"
+        },
+        {
+          "key": "D",
+          "text": "独自抗击日本侵略者"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c06-multiple-001",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第六章 中华民族的抗日战争",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "延安整风运动是一场伟大的思想解放运动。这一运动最主要的任务是反对主观主义，主观主义的主要表现形式为（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "教条主义"
+        },
+        {
+          "key": "B",
+          "text": "形式主义"
+        },
+        {
+          "key": "C",
+          "text": "经验主义"
+        },
+        {
+          "key": "D",
+          "text": "宗派主义"
+        }
+      ],
+      "answer": "AC",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c06-multiple-002",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第六章 中华民族的抗日战争",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "抗战初期国民党正面战场上组织的会战是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "忻口会战"
+        },
+        {
+          "key": "B",
+          "text": "淞沪会战"
+        },
+        {
+          "key": "C",
+          "text": "徐州会战"
+        },
+        {
+          "key": "D",
+          "text": "武汉会战"
+        }
+      ],
+      "answer": "ABCD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c06-multiple-003",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第六章 中华民族的抗日战争",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "新民主主义革命的三大法宝是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "独立自主"
+        },
+        {
+          "key": "B",
+          "text": "统一战线"
+        },
+        {
+          "key": "C",
+          "text": "武装斗争"
+        },
+        {
+          "key": "D",
+          "text": "党的建设"
+        }
+      ],
+      "answer": "BCD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c06-multiple-004",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第六章 中华民族的抗日战争",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "20世纪30年代后期和40年代前期，毛泽东撰写的重要的理论著作有（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "《反对本本主义》"
+        },
+        {
+          "key": "B",
+          "text": "《〈共产党人〉发刊词》"
+        },
+        {
+          "key": "C",
+          "text": "《中国革命和中国共产党》"
+        },
+        {
+          "key": "D",
+          "text": "《新民主主义论》"
+        }
+      ],
+      "answer": "BCD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c06-multiple-005",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第六章 中华民族的抗日战争",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "1941年和1942年毛泽东为延安整风所做的报告和演讲是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "《改造我们的学习》"
+        },
+        {
+          "key": "B",
+          "text": "《整顿党的作风》"
+        },
+        {
+          "key": "C",
+          "text": "《反对党八股》"
+        },
+        {
+          "key": "D",
+          "text": "《中国革命和中国共产党》"
+        }
+      ],
+      "answer": "ABC",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c06-multiple-006",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第六章 中华民族的抗日战争",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "延安整风运动的主要内容是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "反对主观主义以整顿学风"
+        },
+        {
+          "key": "B",
+          "text": "反对主观主义以整顿党风"
+        },
+        {
+          "key": "C",
+          "text": "反对宗派主义以整顿党风"
+        },
+        {
+          "key": "D",
+          "text": "反对党八股以整顿文风"
+        }
+      ],
+      "answer": "ACD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c06-multiple-007",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第六章 中华民族的抗日战争",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "抗日民族统一战线中，中间势力指的是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "民族资产阶级"
+        },
+        {
+          "key": "B",
+          "text": "开明绅士"
+        },
+        {
+          "key": "C",
+          "text": "城市小资产阶级"
+        },
+        {
+          "key": "D",
+          "text": "地方实力派"
+        }
+      ],
+      "answer": "ABD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c06-multiple-008",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第六章 中华民族的抗日战争",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "1939年7月，中共中央发表宣言，明确提出的口号是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "坚持抗战到底，反对中途妥协"
+        },
+        {
+          "key": "B",
+          "text": "巩固国内团结，反对内部分裂"
+        },
+        {
+          "key": "C",
+          "text": "力求全国进步，反对向后倒退"
+        },
+        {
+          "key": "D",
+          "text": "放手发动群众，壮大人民力量"
+        }
+      ],
+      "answer": "ABC",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c06-multiple-009",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第六章 中华民族的抗日战争",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "毛泽东在《新民主主义论》中提出了党关于新民主主义革命的三大纲领是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "政治纲领"
+        },
+        {
+          "key": "B",
+          "text": "经济纲领"
+        },
+        {
+          "key": "C",
+          "text": "军事纲领"
+        },
+        {
+          "key": "D",
+          "text": "文化纲领"
+        }
+      ],
+      "answer": "ABD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c06-multiple-010",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第六章 中华民族的抗日战争",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "毛泽东在《论持久战》中指出，抗日战争要经过三个阶段是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "战略相持"
+        },
+        {
+          "key": "B",
+          "text": "战略反攻"
+        },
+        {
+          "key": "C",
+          "text": "战略防御"
+        },
+        {
+          "key": "D",
+          "text": "战略退却"
+        }
+      ],
+      "answer": "ABC",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c06-multiple-011",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第六章 中华民族的抗日战争",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "抗日战争是近代以来中华民族反抗外敌入侵第一次取得完全胜利的民族解放战争，中国赢得抗日战争胜利的主要原因是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "中国共产党发挥了中流砥柱的作用"
+        },
+        {
+          "key": "B",
+          "text": "中国的国力空前强大"
+        },
+        {
+          "key": "C",
+          "text": "得到了国际反法西斯力量的同情和支持"
+        },
+        {
+          "key": "D",
+          "text": "中国人民空前的民族觉醒和民族团结"
+        }
+      ],
+      "answer": "ACD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c06-multiple-012",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第六章 中华民族的抗日战争",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "1945年4月23日至6月11日，中国共产党第七次全国代表大会在延安举行。中共七大的主要内容包括（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "制定了党的政治路线"
+        },
+        {
+          "key": "B",
+          "text": "决定在全党范围内开展整风运动"
+        },
+        {
+          "key": "C",
+          "text": "将毛泽东思想规定为党的一切工作的指针"
+        },
+        {
+          "key": "D",
+          "text": "总结了党的建设的历史经验，把党在长期奋斗中形成的优良传统作风概括为三大作风"
+        }
+      ],
+      "answer": "ACD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c06-multiple-013",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第六章 中华民族的抗日战争",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "中国共产党在抗日民族统一战线中的策略总方针是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "发展进步势力"
+        },
+        {
+          "key": "B",
+          "text": "争取中间势力"
+        },
+        {
+          "key": "C",
+          "text": "孤立顽固势力"
+        },
+        {
+          "key": "D",
+          "text": "打击资产阶级"
+        }
+      ],
+      "answer": "ABC",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c06-multiple-014",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第六章 中华民族的抗日战争",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "抗日战争时期，不符合统一战线的口号是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "又联合又斗争"
+        },
+        {
+          "key": "B",
+          "text": "一切服从统一战线"
+        },
+        {
+          "key": "C",
+          "text": "发展进步势力"
+        },
+        {
+          "key": "D",
+          "text": "孤立中间势力"
+        }
+      ],
+      "answer": "BD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c06-multiple-015",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第六章 中华民族的抗日战争",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "抗日民族统一战线中的进步势力，主要有（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "工人"
+        },
+        {
+          "key": "B",
+          "text": "农民"
+        },
+        {
+          "key": "C",
+          "text": "民族资产阶级"
+        },
+        {
+          "key": "D",
+          "text": "城市小资产阶级"
+        }
+      ],
+      "answer": "ABD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c06-multiple-016",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第六章 中华民族的抗日战争",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "抗日民族统一战线正式形成的标志是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "西安事变和平解决"
+        },
+        {
+          "key": "B",
+          "text": "国民党五届三中全会"
+        },
+        {
+          "key": "C",
+          "text": "蒋介石在庐山发表谈话，承认中国共产党的合法地位"
+        },
+        {
+          "key": "D",
+          "text": "《中共中央为公布国共合作宣言》的发表"
+        }
+      ],
+      "answer": "CD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c06-multiple-017",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第六章 中华民族的抗日战争",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "以下对瓦窑堡会议的表述正确的有（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "明确提出党的抗日总方针是“逼蒋抗日”"
+        },
+        {
+          "key": "B",
+          "text": "提出了在抗日的条件下与民族资产阶级重建统一战线的新政策"
+        },
+        {
+          "key": "C",
+          "text": "批评了党内长期存在的“左”倾冒险主义、关门主义的错误倾向"
+        },
+        {
+          "key": "D",
+          "text": "中国共产党在新的历史时期即将到来时掌握了政治上的主动权"
+        }
+      ],
+      "answer": "BCD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c06-short-001",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第六章 中华民族的抗日战争",
+      "type": "short",
+      "typeLabel": "简答题",
+      "stem": "为什么说中国的抗日战争是神圣的民族解放战争？",
+      "answer": "（1）从世界意义上看，世界反法西斯战争是人类历史上规模空前的战争，战火遍及亚洲、欧洲、非洲、大洋洲，有80多个国家和地区，约20亿人口卷入其中。中国的抗日战争是世界反法西斯战争的重要组成部分，是世界反法西斯战争的东方主战场。中国人民抗日战争的胜利，对世界各国夺取反法西斯战争胜利、维护世界和平的伟大事业产生了巨大影响。\n（2）从战争的性质上看，是一个民族反对另一个民族侵略、压迫、奴役的战争。日本侵略者肆意践踏中国的大好河山，屠杀中国军民，强行掠夺中国劳工，蹂躏和摧残妇女，甚至进行细菌战和化学战，制造了南京大屠杀等一系列灭绝人性的惨案，犯下了令人发指的罪行，使源远流长的中华文明遭到了惨重破坏，使中华民族蒙受了巨大损失。因此，中国进行的是正义的、进步的反侵略战争，是得道的；日本侵华是非正义的、野蛮的、侵略战争，是失道的。\n（3）从战争的结果上看，中国人民的抗日战争，是近代以来中华民族反抗外敌入侵第一次取得完全胜利的民族解放战争，雪洗了鸦片战争以来的民族耻辱，成为中国近现代历史的一个重要转折。中国人民彻底打败了日本侵略者，捍卫了中国的国家主权和领土完整，使中华民族避免遭受殖民奴役的厄运。",
+      "explanation": "",
+      "isReferenceAnswer": true
+    },
+    {
+      "id": "mch-c06-short-002",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第六章 中华民族的抗日战争",
+      "type": "short",
+      "typeLabel": "简答题",
+      "stem": "为什么说中国共产党是中国人民抗日战争的中流砥柱？",
+      "answer": "（1）中国共产党吹响了挽救民族危亡的第一声号角，举起了全民族奋起抗战的第一面旗帜，它积极倡导、促成、维护抗日统一战线，最大限度地动员全国军民共同抗战，成为凝聚全民族抗战力量的杰出组织者和鼓舞者。\n（2）以毛泽东为首的中国共产党人，进一步把马克思列宁主义基本原理同中国具体实践相结合，制定、实施了一套完整的坚持抗战和巩固抗日民族统一战线的理论、路线、策略和方针，提出了持久抗战的战略思想，对抗战胜利发挥了重要作用。\n（3）中国共产党通过游击战开辟敌后战场，建立抗日根据地，牵制和消灭了日军大量有生力量，特别是抗战进入相持阶段后，抗日根据地正面牵制和打击了侵华日军三分之二以上兵力，逐步成为全国抗战的主战场，不仅减轻了正面战场的压力，也为抗日战争的战略反攻准备了条件。\n（4）中国共产党领导的八路军、新四军和其他抗日武装力量，以自己最富于献身的爱国主义精神，不怕牺牲、浴血奋战的模范行动，支撑起全民族救亡图存的希望，成为夺取抗战胜利的民族先锋。",
+      "explanation": "",
+      "isReferenceAnswer": true
+    },
+    {
+      "id": "mch-c06-short-003",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第六章 中华民族的抗日战争",
+      "type": "short",
+      "typeLabel": "简答题",
+      "stem": "怎样评价国民党政府在抗日战争中执行的路线和正面战场的地位与作用？",
+      "answer": "（1）国民党政府执行的是片面抗战路线，即不敢放手发动和武装民众，实行单纯的政府和军队的抗战，这是一条反人民的路线，它的目的是要保证大地主大资产阶级的剥削利益和一党专政的政治制度。\n（2）国民党在战略战术上，没有采取积极防御的方针，而是实行“以空间换时间”的战略和单纯的阵地防御战，并存在利用暂时的抵御换取日方妥协的思想，因而导致正面战场的溃败，使大面积的国土沦入敌手。\n（3）国民党正面战场的广大爱国官兵面对凶残的日本侵略军，进行了英勇顽强的抵抗，表现了空前的爱国激情和不畏强暴、不怕流血牺牲的精神，给日本侵略者以沉重的打击，为抗战的胜利作出了贡献。\n（4）国民党正面战场起到了维系全国抗战的作用，但在抗战各个阶段中表现不同，其地位和作用也不同。抗战初期的战略防御阶段，国民党政府能够积极抗战；在抗战进入战略相持阶段，开始实行“消极抗战，积极反共”的方针，不断制造反共摩擦，在抗战中的地位、作用明显下降；在战略反攻阶段，虽坚持抗战，但对夺取抗战最后胜利的作用是有限的。",
+      "explanation": "",
+      "isReferenceAnswer": true
+    },
+    {
+      "id": "mch-c07-single-001",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第七章 为建立新中国而奋斗",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "1945年8月25日，中共中央在对时局的宣言中明确提出的口号是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "抗战、团结、进步"
+        },
+        {
+          "key": "B",
+          "text": "和平、民主、团结"
+        },
+        {
+          "key": "C",
+          "text": "向北发展、向南防御"
+        },
+        {
+          "key": "D",
+          "text": "打倒蒋介石、解放全中国"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c07-single-002",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第七章 为建立新中国而奋斗",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "1945年10月10日，国共两党在重庆谈判的基础上签署的文件是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "《为公布国共合作宣言》"
+        },
+        {
+          "key": "B",
+          "text": "《政府与中共代表会谈纪要》"
+        },
+        {
+          "key": "C",
+          "text": "《和平建国纲领》"
+        },
+        {
+          "key": "D",
+          "text": "《国内和平协定》"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c07-single-003",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第七章 为建立新中国而奋斗",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "1945年8月至10月，国共双方举行了确认和平建国基本方针的（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "西安谈判"
+        },
+        {
+          "key": "B",
+          "text": "重庆谈判"
+        },
+        {
+          "key": "C",
+          "text": "南京谈判"
+        },
+        {
+          "key": "D",
+          "text": "北平谈判"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c07-single-004",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第七章 为建立新中国而奋斗",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "在1947年6月底揭开人民解放战争战略进攻序幕的是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "晋冀鲁豫野战军千里跃进大别山"
+        },
+        {
+          "key": "B",
+          "text": "西北野战军粉碎敌人的重点进攻"
+        },
+        {
+          "key": "C",
+          "text": "晋察冀野战军攻占石家庄"
+        },
+        {
+          "key": "D",
+          "text": "东北野战军发起辽沈战役"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c07-single-005",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第七章 为建立新中国而奋斗",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "1947年10月10日，中国人民解放军总部发表宣言，提出的口号是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "向北发展、向南防御"
+        },
+        {
+          "key": "B",
+          "text": "打倒蒋介石、解放全中国"
+        },
+        {
+          "key": "C",
+          "text": "将革命进行到底"
+        },
+        {
+          "key": "D",
+          "text": "打过长江去、解放全中国"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c07-single-006",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第七章 为建立新中国而奋斗",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "1946年5月4日，中共中央发出了决定将减租减息政策改变为“耕者有其田”政策的（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "《井冈山土地法》"
+        },
+        {
+          "key": "B",
+          "text": "《兴国土地法》"
+        },
+        {
+          "key": "C",
+          "text": "《关于清算、减租及土地问题的指示》"
+        },
+        {
+          "key": "D",
+          "text": "《中国土地法大纲》"
+        }
+      ],
+      "answer": "C",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c07-single-007",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第七章 为建立新中国而奋斗",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "中国共产党在1947年7月至9月召开的全国土地会议上制定和通过了（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "《井冈山土地法》"
+        },
+        {
+          "key": "B",
+          "text": "《兴国土地法》"
+        },
+        {
+          "key": "C",
+          "text": "《关于清算、减租及土地问题的指示》"
+        },
+        {
+          "key": "D",
+          "text": "《中国土地法大纲》"
+        }
+      ],
+      "answer": "D",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c07-single-008",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第七章 为建立新中国而奋斗",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "1945年，在昆明发生了吹响国统区爱国学生运动第一声号角的（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "一二九运动"
+        },
+        {
+          "key": "B",
+          "text": "一二·一运动"
+        },
+        {
+          "key": "C",
+          "text": "一二三〇运动"
+        },
+        {
+          "key": "D",
+          "text": "五二〇运动"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c07-single-009",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第七章 为建立新中国而奋斗",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "1946年，北平学生发动的抗议驻华美军暴行的斗争运动是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "一二九运动"
+        },
+        {
+          "key": "B",
+          "text": "一二一运动"
+        },
+        {
+          "key": "C",
+          "text": "一二三〇运动"
+        },
+        {
+          "key": "D",
+          "text": "五二〇运动"
+        }
+      ],
+      "answer": "C",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c07-single-010",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第七章 为建立新中国而奋斗",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "1947年10月以后，国统区爱国学生运动的主要斗争口号是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "反饥饿"
+        },
+        {
+          "key": "B",
+          "text": "反内战"
+        },
+        {
+          "key": "C",
+          "text": "反迫害"
+        },
+        {
+          "key": "D",
+          "text": "反独裁"
+        }
+      ],
+      "answer": "C",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c07-single-011",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第七章 为建立新中国而奋斗",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "在1947年10月被国民党当局宣布为“为非法团体”并明令“严加取缔”的民主党派是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "中国民主同盟"
+        },
+        {
+          "key": "B",
+          "text": "中国民主建国会"
+        },
+        {
+          "key": "C",
+          "text": "中国民主促进会"
+        },
+        {
+          "key": "D",
+          "text": "中国国民党革命委员会"
+        }
+      ],
+      "answer": "A",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c07-single-012",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第七章 为建立新中国而奋斗",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "1949年1月，李济深等联合发表了拥护中共召开政治协商会议、成立联合政府主张的（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "《对目前时局的宣言》"
+        },
+        {
+          "key": "B",
+          "text": "《和平建国纲领》"
+        },
+        {
+          "key": "C",
+          "text": "《对时局的意见》"
+        },
+        {
+          "key": "D",
+          "text": "《国内和平协定》"
+        }
+      ],
+      "answer": "C",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c07-single-013",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第七章 为建立新中国而奋斗",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "1949年4月21日，毛泽东和朱德向人民解放军发布了（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "《对目前时局的宣言》"
+        },
+        {
+          "key": "B",
+          "text": "《中国人民解放军总部宣言》"
+        },
+        {
+          "key": "C",
+          "text": "《将革命进行到底》"
+        },
+        {
+          "key": "D",
+          "text": "《向全国进军的命令》"
+        }
+      ],
+      "answer": "D",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c07-single-014",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第七章 为建立新中国而奋斗",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "中国人民解放军占领南京、宣告国民党的反动统治覆灭是在（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "1949年4月20日"
+        },
+        {
+          "key": "B",
+          "text": "1949年4月21日"
+        },
+        {
+          "key": "C",
+          "text": "1949年4月22日"
+        },
+        {
+          "key": "D",
+          "text": "1949年4月23日"
+        }
+      ],
+      "answer": "D",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c07-single-015",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第七章 为建立新中国而奋斗",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "1949年6月30日，毛泽东发表了系统阐明中国共产党关于建立新中国主张的（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "《对目前时局的宣言》"
+        },
+        {
+          "key": "B",
+          "text": "《目前形势和我们的任务》"
+        },
+        {
+          "key": "C",
+          "text": "《将革命进行到底》"
+        },
+        {
+          "key": "D",
+          "text": "《论人民民主专政》"
+        }
+      ],
+      "answer": "D",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c07-single-016",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第七章 为建立新中国而奋斗",
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "在1949年9月制定的、正式确立中国共产党在全国执政地位的法律文献是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "《和平建国纲领》"
+        },
+        {
+          "key": "B",
+          "text": "《中国人民政治协商会议共同纲领》"
+        },
+        {
+          "key": "C",
+          "text": "《中央人民政府组织法》"
+        },
+        {
+          "key": "D",
+          "text": "《中华人民共和国宪法》"
+        }
+      ],
+      "answer": "B",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c07-multiple-001",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第七章 为建立新中国而奋斗",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "抗日战争胜利后，美国政府在选择对华政策时，首先便表示要“避免共产党完全控制中国”，其原因是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "为了让蒋介石政府成为其在亚洲的主要支持者，以此稳定其亚洲战线"
+        },
+        {
+          "key": "B",
+          "text": "“遏制苏联”，以防苏联影响其在亚洲的战略地位"
+        },
+        {
+          "key": "C",
+          "text": "维护其在中国的殖民主义利益"
+        },
+        {
+          "key": "D",
+          "text": "便于使战后中国成为其倾销商品、获取廉价原料和进行自由投资的场所"
+        }
+      ],
+      "answer": "ABCD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c07-multiple-002",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第七章 为建立新中国而奋斗",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "抗日战争胜利后的政治形势，总的来说，对中国人民实现建设新中国的目标是有利的，表现在（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "帝国主义遭到削弱"
+        },
+        {
+          "key": "B",
+          "text": "社会主义国家、民族解放运动的力量有了新的发展"
+        },
+        {
+          "key": "C",
+          "text": "中国人民的觉悟程度、组织程度空前提高"
+        },
+        {
+          "key": "D",
+          "text": "中国共产党在毛泽东思想的基础上达到了高度的团结"
+        }
+      ],
+      "answer": "ABCD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c07-multiple-003",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第七章 为建立新中国而奋斗",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "1945年8月25日，中共中央在对时局的宣言中明确提出的口号是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "独立"
+        },
+        {
+          "key": "B",
+          "text": "和平"
+        },
+        {
+          "key": "C",
+          "text": "民主"
+        },
+        {
+          "key": "D",
+          "text": "团结"
+        }
+      ],
+      "answer": "BCD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c07-multiple-004",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第七章 为建立新中国而奋斗",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "1946年1月10日政治协商会议在重庆开幕，出席会议的主要党派有（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "中国国民党"
+        },
+        {
+          "key": "B",
+          "text": "中国共产党"
+        },
+        {
+          "key": "C",
+          "text": "中国民主同盟"
+        },
+        {
+          "key": "D",
+          "text": "中国青年党"
+        }
+      ],
+      "answer": "ABCD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c07-multiple-005",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第七章 为建立新中国而奋斗",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "1947年3月至6月，中国人民解放军粉碎了国民党军队（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "对陕甘宁边区的重点进攻"
+        },
+        {
+          "key": "B",
+          "text": "对东北解放区的重点进攻"
+        },
+        {
+          "key": "C",
+          "text": "对中原解放区的重点进攻"
+        },
+        {
+          "key": "D",
+          "text": "对山东解放区的重点进攻"
+        }
+      ],
+      "answer": "AD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c07-multiple-006",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第七章 为建立新中国而奋斗",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "在1947年6月底揭开人民解放战争战略进攻序幕的是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "林、罗大军挺进东北"
+        },
+        {
+          "key": "B",
+          "text": "刘、邓大军主力挺进大别山"
+        },
+        {
+          "key": "C",
+          "text": "陈、粟大军主力挺进苏鲁豫皖地区"
+        },
+        {
+          "key": "D",
+          "text": "陈、谢兵团挺进豫西"
+        }
+      ],
+      "answer": "BCD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c07-multiple-007",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第七章 为建立新中国而奋斗",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "全国解放战争时期，在国民党统治区爆发的爱国学生运动有（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "一二九运动"
+        },
+        {
+          "key": "B",
+          "text": "一二·一运动"
+        },
+        {
+          "key": "C",
+          "text": "一二三〇运动"
+        },
+        {
+          "key": "D",
+          "text": "五二〇运动"
+        }
+      ],
+      "answer": "BCD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c07-multiple-008",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第七章 为建立新中国而奋斗",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "1948年4月30日，中共中央在纪念五一国际劳动节的口号中提出的主张包括（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "召开政治协商会议"
+        },
+        {
+          "key": "B",
+          "text": "召集人民代表大会"
+        },
+        {
+          "key": "C",
+          "text": "成立民主联合政府"
+        },
+        {
+          "key": "D",
+          "text": "制定和平建国纲领"
+        }
+      ],
+      "answer": "ABC",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c07-multiple-009",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第七章 为建立新中国而奋斗",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "1948年9月12日至1949年1月31日，中国人民解放军发动的三大战略决战是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "辽沈战役"
+        },
+        {
+          "key": "B",
+          "text": "淮海战役"
+        },
+        {
+          "key": "C",
+          "text": "平津战役"
+        },
+        {
+          "key": "D",
+          "text": "渡江战役"
+        }
+      ],
+      "answer": "ABC",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c07-multiple-010",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第七章 为建立新中国而奋斗",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "1949年3月召开的中共七届二中全会的主要内容是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "规定了全国胜利后应当采取的基本政策"
+        },
+        {
+          "key": "B",
+          "text": "分析了中国由农业国转变为工业国的任务"
+        },
+        {
+          "key": "C",
+          "text": "指明了向社会主义社会转变的发展方向"
+        },
+        {
+          "key": "D",
+          "text": "提出了“两个务必”的要求"
+        }
+      ],
+      "answer": "ABCD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c07-multiple-011",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第七章 为建立新中国而奋斗",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "1947年7月至9月，中国共产党在河北省平山县召开全国土地会议，制定和通过了《中国土地法大纲》，明确规定（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "废除封建性及半封建性剥削的土地制度"
+        },
+        {
+          "key": "B",
+          "text": "实现“耕者有其田”的土地制度"
+        },
+        {
+          "key": "C",
+          "text": "将党在抗日战争时期实行的减租减息政策改变为实现“耕者有其田”的政策"
+        },
+        {
+          "key": "D",
+          "text": "乡村中一切地主的土地及公地，由乡村农会接收"
+        }
+      ],
+      "answer": "ABD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c07-multiple-012",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第七章 为建立新中国而奋斗",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "在党的七届二中全会上，毛泽东提出了“两个务必”的思想，指的是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "务必保持中国共产党在国家政权中的领导地位"
+        },
+        {
+          "key": "B",
+          "text": "务必使同志们继续地保持谦虚、谨慎、不骄、不躁的作风"
+        },
+        {
+          "key": "C",
+          "text": "务必使同志们继续地保持艰苦奋斗的作风"
+        },
+        {
+          "key": "D",
+          "text": "务必坚持走社会主义道路"
+        }
+      ],
+      "answer": "BC",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c07-multiple-013",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第七章 为建立新中国而奋斗",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "中国新民主主义革命胜利的主要原因是（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "中国共产党的正确领导"
+        },
+        {
+          "key": "B",
+          "text": "广大人民群众的广泛参加和大力支持"
+        },
+        {
+          "key": "C",
+          "text": "反革命势力的分化瓦解"
+        },
+        {
+          "key": "D",
+          "text": "国际无产阶级和人民群众的支持"
+        }
+      ],
+      "answer": "ABD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c07-multiple-014",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第七章 为建立新中国而奋斗",
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "中国新民主主义革命胜利的基本经验是坚持（  ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "建立广泛的统一战线"
+        },
+        {
+          "key": "B",
+          "text": "群众路线"
+        },
+        {
+          "key": "C",
+          "text": "加强共产党自身的建设"
+        },
+        {
+          "key": "D",
+          "text": "坚持革命的武装斗争"
+        }
+      ],
+      "answer": "ACD",
+      "explanation": "",
+      "isReferenceAnswer": false
+    },
+    {
+      "id": "mch-c07-short-001",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第七章 为建立新中国而奋斗",
+      "type": "short",
+      "typeLabel": "简答题",
+      "stem": "抗战胜利后，国民党政府为什么会陷入全民的包围中并迅速走向崩溃？",
+      "answer": "（1）从根本上说，国民党政府实行内战、独裁和卖国的政策，维护大地主大资产阶级的一党专政，妄图把中国拉回到殖民地、半殖民地的黑暗前途，违背历史发展规律，违背全国人民的公意，必然遭到全国人民反对。\n（2）国民党政府的官员们的贪污腐败、大发国难财，严重丧失人心。抗战后期在大后方已经民怨沸腾，抗战胜利时，国民党政府派出的官员到原沦陷区接收时，便已把接收变成了“劫收”，对他抱有很大希望的原沦陷区人民，也很快对他感到极端的失望。\n（3）国民党政府违背全国人民迫切要求休养生息、和平建国的意愿，执行反人民的内战政策，公然发动全面内战，造成人心的向背。\n（4）国民党反动统治很快出现军事上、政治上、经济上的全面危机，使它迅速走向失败、崩溃是不可避免的。军事上，到全面内战的第三年，人民解放军发动战略决战，国民党军队主力基本被消灭。政治上，蒋介石召开伪国大，制定伪宪法，玩弄“改组政府”把戏，并残酷镇压人民，制造多起流血惨案，使其政治欺骗迅速破产。经济上，为了筹措内战经费，国民党政府横征暴敛，残酷掠夺，导致恶性通货膨胀，民族工商业倒闭，农村经济破产，人民生活恶化。\n这样，国民党政府的倒行逆施迫使全国各阶层人民团结起来，同它作你死我活的斗争，伴随国民党军事、政治、经济危机四起，国统区爱国民主运动迅速高涨，并形成反蒋的第二条战线，有力配合人民解放军的作战，使它陷入全国人民包围之中，其统治迅速崩溃。",
+      "explanation": "",
+      "isReferenceAnswer": true
+    },
+    {
+      "id": "mch-c07-short-002",
+      "subjectId": "modern-chinese-history",
+      "chapter": "第七章 为建立新中国而奋斗",
+      "type": "short",
+      "typeLabel": "简答题",
+      "stem": "如何认识民主党派的历史作用？中国共产党领导的多党合作、政治协商的格局是怎样形成的？",
+      "answer": "（1）各民主党派虽然政治纲领不尽相同，但都主张爱国，主张民主，反对独裁。在抗战中，对反抗日本帝国主义侵略，对国统区抗日民主运动的发展都起了积极作用。抗战胜利后，民主党派作为“第三方面”力量，与共产党一起，反对国民党的内战独裁政策，为争取和平民主而努力奋斗。\n（2）各民主党派成立时，中国共产党就与他们建立了不同程度的合作关系，并在斗争实践中逐步发展了这种关系。在共同反对国民党独裁统治的斗争中，中国共产党不仅鼓励、支持各民主党派的斗争，而且对它们某些不妥的意见进行批评，诚恳地帮助它们进步，这使得中共与民主党派的关系更加融洽，合作方式不断发展完善。\n（3）国民党坚持一党独裁，迫害民主党派、进步人士，使得民主党派人士逐步转到新民主主义革命立场上，特别是1949年1月22日，民主党派和无党派人士55人发表《对时局的意见》，表示愿意接受中国共产党的领导，拥护建立人民民主的新中国，使中国共产党领导的多党合作、政治协商的格局初步形成。\n（4）中国共产党邀请民主党派“积极参政，共同建设新中国”。1949年9月，各民主党派积极参加了中国人民政治协商会议。这标志着各民主党派正式接受了中国共产党领导和人民共和国，确认了社会主义的正确性，各民主党派成为人民民主专政的参政党。中国共产党领导的多党合作、政治协商的格局基本形成，这一具有中国特色的政治制度在此基础上也基本形成。",
       "explanation": "",
       "isReferenceAnswer": true
     }
